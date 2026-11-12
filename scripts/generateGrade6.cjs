@@ -114,7 +114,7 @@ const grade6Units = [
         tefekkurInsight: "Elinize sıcak bir çaydanlık değdiğinde düşünmeye vakit kalmadan milisaniyeler içinde elinizi çektiren omurilik refleksi; sizi sizden daha çok düşünen bir Rahîm-i Zülcelal'in emniyet sigortasıdır.",
         tableRows: [
           ["Nöronların saniyede 120 metre hızla elektriksel ve kimyasal mesaj taşıması", "Vücut sarayındaki en ileri teknoloji haberleşme ağı", "Trilyonlarca kablonun karışmadan hedef organa bağlanması mucizedir."],
-          ["Omurilik soğanının solunum, yutma ve kalp atışını kontrol etmesi", "Hayati fonksiyonların insanın unutkan iradesine bırakılmaması", "Nefes almayı hatırlamak zorunda kalsaydık uyurken ölürdük."],
+          ["Omurilik soğanının solunum, yutma ve kalp atışını kontrol etmesi", "Hayati fonksiyonların insanın unutkan iradesine bırakılmaması", "İnsan uykudayken bile solunumun ve kalbin aksamadan çalışması, bedenimizin ne kadar emin ve şefkatli bir himaye altında korunduğunu gösterir."],
           ["İnsülin ve glukagonun kan şekerini miligram hassasiyetinde tutması", "Kandaki yakıtın dengede tutulması için konulmuş kimyasal terazi", "Pankreas bir fabrikanın yapamadığı kimyayı sessizce icra eder."]
         ],
         conclusion: "Sinirlerimiz ve hormonlarımız, beden mülkümüzün her an ilahî bir şefkat ve dikkatle idare edildiğinin canlı delilleridir."
@@ -215,7 +215,7 @@ const grade6Units = [
         fenConcept: "Bir maddenin birim hacmindeki kütlesine yoğunluk (özkütle) denir (Yoğunluk = Kütle / Hacim, d = m/V). Birimi g/cm³'tür. Saf maddeler için ayırt edici bir özelliktir. Yoğunluğu sıvının yoğunluğundan küçük olan cisimler yüzer, eşit olanlar askıda kalır, büyük olanlar batar. Suyun yoğunluğu +4°C'de en büyük değerine (1 g/cm³) ulaşır.",
         tefekkurInsight: "Binlerce tonluk çelik bir geminin yoğunluk prensibiyle su üstünde kuş gibi yüzmesi, insanın aklına bu fizik mizanını kavrama kabiliyeti verilerek denizlerin ona musahhar kılınmasıdır.",
         tableRows: [
-          ["Buzun yoğunluğunun sudan küçük olması (d_buz = 0.9 g/cm³)", "Göllerde buzun su üstünde yüzüp alt tarafta 4°C'lik hayat havuzu bırakması", "Bu harika kanun olmasaydı kışın bütün göl ve denizler dipten donar, balıklar ölürdü."],
+          ["Buzun yoğunluğunun sudan küçük olması (d_buz = 0.9 g/cm³)", "Göllerde buzun su üstünde yüzüp alt tarafta 4°C'lik hayat havuzu bırakması", "Bu harika kanun sayesinde buz suyun üstünde kalkan gibi kalır; alt taraftaki hayat havuzunda balıklar ve su canlıları kış boyunca emniyetle yaşar."],
           ["Zeytinyağının suyun üstüne çıkması", "Birbiri içinde çözünmeyen sıvıların yoğunluk sırasına dizilmesi", "Tabiatta zerrelerin bile ağırlık ve hacim mizanıyla tanzim edildiğini gösterir."],
           ["Kütle ve hacim oranının saf maddelerde daima sabit kalması", "Maddenin atomik paketlenmesindeki şaşmaz geometrik nizam", "Madde miktarı artsa da yoğunluk değişmez; kanun sabittir."]
         ],
@@ -234,10 +234,10 @@ const grade6Units = [
         shortDesc: "Elektrik enerjisini ileten ve iletmeyen maddeler, katı ve sıvı iletkenler ve insan sağlığının korunması.",
         imageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7m6l5k4j3i2h1g0_iletken-yalitkan.png",
         fenConcept: "Elektrik enerjisini üzerinden geçiren maddelere iletken madde (bakır, alüminyum, demir, altın, tuzlu su, asitli su), geçirmeyen maddelere yalıtkan madde (plastik, kauçuk, cam, porselen, saf su, şekerli su, hava) denir. Elektrik kablolarının içi iletken bakırla kaplanırken, dışı bizi çarpmalardan korumak için yalıtkan plastikle kaplanır.",
-        tefekkurInsight: "Eğer her madde iletken olsaydı elektrik prizlerine dokunamaz, yıldırım düştüğünde tüm yeryüzü kavrulurdu; her şey yalıtkan olsaydı elektrik hiçbir yere taşınamazdı.",
+        tefekkurInsight: "Maddelerin iletken ve yalıtkan olarak dengeli yaratılması sayesinde, elektrik enerjisi hayatımızı kolaylaştırırken aynı zamanda emniyetle ve güvenle kullanılabilmektedir.",
         tableRows: [
           ["Bakır ve metallerin iletken yaratılması", "Enerjinin santrallerden evlerimize kilometrelerce taşınması nimeti", "Metallerin elektron yapısı bu hızlı iletim için özel tasarlanmıştır."],
-          ["Plastik ve havanın yalıtkan olması", "İnsanları elektrik çarpmalarından ve yangınlardan koruyan kalkan", "Yalıtkanlık olmasaydı hiçbir elektronik cihazı elimizde tutamazdık."],
+          ["Plastik ve havanın yalıtkan olması", "İnsanları elektrik çarpmalarından ve tehlikelerden koruyan emniyet kalkanı", "Yalıtkanlık olmasaydı elektrikli aletleri güvenle kullanamazdık."],
           ["Saf suyun yalıtkan, tuzlu suyun iletken olması", "İyonların varlığıyla suyun kimliğinin değişmesi mucizesi", "Tabiatta maddelerin bir araya gelerek yeni vazifeler üstlenmesi."]
         ],
         conclusion: "İletkenlik ve yalıtkanlık özellikleri; enerjinin hem faydalı hem de emniyetli bir şekilde insanlığın hizmetine verilmesini sağlayan ikili bir rahmettir."
@@ -288,7 +288,7 @@ const grade6Units = [
         tefekkurInsight: "Kainat insana bir miras değil, gelecek nesillere ulaştırılacak tertemiz bir emanettir. İnsanın hırsı yüzünden havanın ve suların kirletilmesi, yaratılış gayesine ve emanet şuuruna aykırıdır.",
         tableRows: [
           ["Ağaçların karbondioksiti emip oksijen üretmesi", "Yeryüzü akciğerlerinin fabrikanın dumanını temizleme hizmeti", "Bir ağacın kloroplastı, insanın kurduğu dev filtrelerden daha hikmetlidir."],
-          ["Fabrika atıklarının nehirlere dökülmesinin hayatı yok etmesi", "İnsanın kendi eliyle fesat ve tahribat çıkarması uyarısı", "Tabiata zulmeden sonunda kendi nefesine ve suyuna zehir katar."],
+          ["Nehirlerin ve su kaynaklarının temiz tutulması", "Yeryüzü sofrasındaki tüm canlılara saygı ve şefkatin ifadesi", "Tabiatı korumak, kendi sağlığımızı ve geleceğimizi korumaktır."],
           ["Yenilenebilir enerji (güneş, rüzgar) kullanımının artırılması", "Kainatın tabii ve temiz kaynaklarıyla uyum içinde yaşama şuuru", "Güneş her gün temiz ve tükenmez bir enerjiyle doğmaktadır."]
         ],
         conclusion: "Çevre ahlakı, kainattaki ilahî düzene saygı duymak ve yeryüzü misafirhanesini kirletmeden gelecek nesillere devretmektir."

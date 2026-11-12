@@ -124,7 +124,7 @@ const grade8Units = [
         tableRows: [
           ["Bakterilere insan geni aktarılıp insülin ürettirilmesi", "Farklı canlıların aynı genetik kodu okuyabilmesi (evrensel genetik dil)", "Bütün canlıların Yaratıcısının tek olduğunun biyokimyasal delilidir."],
           ["Hastalıkların gen tedavisi ile iyileştirilmesi gayreti", "İnsanın ilimle tabiat eczanesini ve şifa yollarını keşfetmesi", "İlmin insanlığa merhamet ve hizmet vesilesi kılınması."],
-          ["Fıtrata müdahale eden tehlikeli genetik oynamalar (GDO riski)", "İlahî dengeleri bozmanın felaket getireceği şuuru", "İlim ahlak ve hikmetle kontrol edilmezse insanlığa zehir olur."]
+          ["Biyoteknolojik çalışmaların ahlak ve vicdan süzgecinden geçmesi", "Tabiattaki fıtrî dengeleri koruma bilinci ve insanlığa fayda üretme gayesi", "İlim ve teknoloji ahlak ve hikmet rehberliğinde yürütüldüğünde tüm insanlığa deva ve şifa vesilesi olur."]
         ],
         conclusion: "Biyoteknoloji, Yaratıcının canlılara koyduğu muazzam genetik programı okuyup insanlığa fayda sağlama emaneti ve ahlakî imtihanıdır."
       })
@@ -207,7 +207,7 @@ const grade8Units = [
         shortDesc: "Asitler (ekşi, H+ iyonu, pH < 7), bazlar (acı, OH- iyonu, pH > 7), belirteçler, nötralleşme tepkimesi ve asit yağmurları.",
         imageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5l4k3j2i1h0g9f8_asit-baz.jpg",
         fenConcept: "Sulu çözeltilerine H+ (hidrojen) iyonu veren maddelere asit (limon, sirke, HCl, pH 0-7), OH- (hidroksit) iyonu verenlere baz (sabun, çamaşır suyu, NaOH, pH 7-14) denir. Asitler turnusolu kırmızıya, bazlar maviye çevirir. Asit ile baz tepkimeye girerek tuz ve su oluşturur (nötralleşme). Fosil yakıtlardan çıkan SO2 ve NO2 gazları havadaki su buharıyla birleşerek asit yağmurlarına sebep olur.",
-        tefekkurInsight: "Bedenimizdeki kanın pH değerinin 7.35 ile 7.45 arasında milimetrik olarak sabit tutulması; 0.1 puanlık bir sapmanın bile ölüme yol açtığı düşünüldüğünde, hayatımızın ne kadar hassas bir dengede yaşatıldığını gösterir.",
+        tefekkurInsight: "Bedenimizdeki kanın pH değerinin 7.35 ile 7.45 arasında milimetrik olarak sabit tutulması; 0.1 puanlık en ufak bir sapmaya dahi izin verilmeden hayatımızın ne kadar hassas ve şefkatli bir ilimle korunduğunu gösterir.",
         tableRows: [
           ["Midedeki asit (HCl) ile pankreastaki bazik salgının dengesi", "Beden sarayındaki kimyasal zıtların birbirini nötrleyerek koruması", "Yakıcı asit ile baz birleşerek hayat suyu ve tuzu meydana getirir."],
           ["Kanın pH'ının 7.4'te sabit tutulması (tampon sistemler)", "Hayatın sürdürülmesi için takdir edilmiş en hassas kimyasal mizan", "Rastgelelik bu kadar dar bir aralıkta denge kuramaz."],
@@ -297,7 +297,7 @@ const grade8Units = [
         tefekkurInsight: "Bitkilerin gündüzleri karbondioksiti yutup canlılara hayat veren oksijeni salması; hayvanların ve insanların ise oksijeni alıp bitkilere karbondioksit üflemesi; iki alemin birbirine adeta nefes vererek yaşatıldığı harika bir yardımlaşma tablosudur.",
         tableRows: [
           ["Fotosentezin yeşil yaprakta kimya mühendislerini hayran bırakan teknolojisi", "Güneş ışığının şekere dönüştürüldüğü mikroskobik ilahî laboratuvar", "İnsanoğlu henüz yapay bir yaprak kadar verimli fotosentez yapamamıştır."],
-          ["Fotosentez ile solunum arasındaki kusursuz gaz dengesi", "Atmosferdeki %21 oksijen ve %0.04 karbondioksit oranının korunması", "Denge bozulsaydı birkaç asırda atmosfer zehirli bir gaza dönerdi."],
+          ["Fotosentez ile solunum arasındaki kusursuz gaz dengesi", "Atmosferdeki %21 oksijen ve %0.04 karbondioksit oranının korunması", "Bitkilerin fotosentez faaliyeti sayesinde atmosferimiz asırlardır daima taze ve nefes alınabilir kalmaktadır."],
           ["Solunumda glikozun mitokondride yakılarak ATP enerjisi üretilmesi", "Beden sarayındaki her hücrenin kendi yakıtını tıkır tıkır yakması", "Hücresel enerji üretimi hayret verici bir biyomühendisliktir."]
         ],
         conclusion: "Fotosentez ve solunum, yeryüzünün ciğerleri ile canlıların nefesini birbirine bağlayan ilahî bir hayat döngüsüdür."
@@ -311,8 +311,8 @@ const grade8Units = [
         fenConcept: "Canlılar için gerekli maddelerin (su, karbon, oksijen, azot) canlı ve cansız çevre arasında sürekli dolaşmasına madde döngüsü denir. Azot döngüsünde şimşek, yıldırım ve baklagil köklerindeki azot bağlayıcı bakteriler gaz halindeki azotu toprağa bağlar. Fosil yakıtların aşırı tüketimi karbon döngüsünü bozarak küresel ısınmaya yol açar. Kloroflorokarbon (CFC) gazları Güneş'in zararlı UV ışınlarını süzen ozon tabakasını inceltir.",
         tefekkurInsight: "Bugün içtiğimiz bir bardak suyun, binlerce yıl önce yaşamış insanların içtiği ve gökyüzüne buharlaşıp arıtılarak bize geri döndürülen suyla aynı olması; kainattaki tükenmez temizlik ve sonsuz döngü mucizesidir.",
         tableRows: [
-          ["Yıldırım ve şimşeklerin havadaki azotu toprağa gübre olarak indirmesi", "Korkutucu gök gürültüsünün arkasında saklı şefkatli bir ilahî tarım faaliyeti", "Gök gürlemesi bile yeryüzü ekinlerine azot ikram etmektedir."],
-          ["Ozon tabakasının (O3) zararlı ultraviyole ışınlarını süzmesi", "Yeryüzü canlılarını radyasyondan koruyan göksel bir güneş gözlüğü ve tavan", "Ozon kalkanı olmasaydı yeryüzünde canlı dokular kavrulurdu."],
+          ["Yıldırım ve şimşeklerin havadaki azotu toprağa gübre olarak indirmesi", "Gökyüzünün heybetli sesleri arkasında saklı bereketli bir ilahî tarım faaliyeti", "Gök gürlemesi bile yeryüzü ekinlerine azot ikram etmektedir."],
+          ["Ozon tabakasının (O3) zararlı ultraviyole ışınlarını süzmesi", "Yeryüzü canlılarını radyasyondan koruyan göksel bir koruma kalkanı ve tavan", "Ozon tabakası sayesinde yeryüzündeki tüm canlılar emniyet ve huzurla yaşamını sürdürür."],
           ["Su döngüsüyle tuzlu denizlerin tatlı yağmur sularına tebdili", "Güneş ve bulutların çalıştırıldığı devasa buharlaşma ve arıtma tesisi", "Deniz suyu buharlaşırken tuzu bırakır; semadan şifa suyu iner."]
         ],
         conclusion: "Madde döngüleri, yeryüzü sarayının kaynaklarının tükenmeden milyonlarca yıldır tazelenmesini sağlayan ilahî iktisat ve intizam çarklarıdır."
@@ -347,7 +347,7 @@ const grade8Units = [
         fenConcept: "Maddeler proton ve elektron dengesine göre pozitif, negatif veya nötr olurlar. Aynı yükler iter, zıt yükler çeker. İki bulut arasındaki elektriksel boşalmaya şimşek, bulut ile yer arasındaki elektriksel boşalmaya yıldırım denir. Yıldırımın binalara zarar vermeden toprağa aktarılması için paratoner (yıldırımsavar) kullanılır.",
         tefekkurInsight: "Gök kubbede binlerce voltluk elektrik yükü taşıyan devasa bulutların gürlemesi ve yıldırımların çakması; hem Yaratıcının sonsuz celal ve kudretini hatırlatır, hem de toprağa azot bağlayan bir rahmet vesilesidir.",
         tableRows: [
-          ["Yıldırımın toprağa düşerken azotu gübre yapması", "Korkutan şimşeğin arkasında gizli şefkat ve rızık bereketi", "Celal içinde cemal tecellisinin açık bir tablosu."],
+          ["Yıldırımın toprağa düşerken azotu gübre yapması", "Gökyüzünü aydınlatan şimşeğin arkasında gizli rahmet ve rızık bereketi", "Heybet perdesi altında tecelli eden sonsuz rahmetin açık bir tablosu."],
           ["Paratoner ile yıldırımın emniyetle toprağa akıtılması", "İnsana verilen aklın tabiat kuvvetlerinden korunma vesilesi olması", "Fizik kanunlarını bilmek emniyet getirir."],
           ["Statik elektriğin otomobil boyamada ve baca filtrelerinde kullanılması", "Küçücük bir elektrik yükünün endüstriyel temizlikte istihdamı", "Kainatta hiçbir özellik amaçsız yaratılmamıştır."]
         ],

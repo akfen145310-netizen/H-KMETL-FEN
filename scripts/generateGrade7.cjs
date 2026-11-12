@@ -38,7 +38,7 @@ const grade7Units = [
         hikmetliTitle: "Uzayda Neler Var? Galaksiler, Yıldızlar ve Sonsuzluk Aynası",
         shortDesc: "Yıldızların oluşumu (bulutsu/nebula), kara delikler, galaksi çeşitleri ve ışık yılı mesafeleri.",
         imageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2h1g0f9e8d7c6b5_uzayda-neler-var.jpg",
-        fenConcept: "Uzayda bulutsular (nebula: yıldızların doğum yeri), yıldızlar, gezegenler, kara delikler ve galaksiler yer alır. Yıldızlar da doğar, yaşar ve ölür (süpernova, nötron yıldızı veya kara delik). Samanyolu Galaksisi sarmal yapıdadır. Uzaydaki devasa mesafeler ışık yılı (ışığın 1 yılda aldığı yol: yaklaşık 9.46 trilyon km) ile ölçülür.",
+        fenConcept: "Uzayda bulutsular (nebula: yıldızların doğum yeri), yıldızlar, gezegenler, kara delikler ve galaksiler yer alır. Yıldızlar da bir döngü içinde var olur, parlar ve evrelerini tamamlar (süpernova, nötron yıldızı veya kara delik). Samanyolu Galaksisi sarmal yapıdadır. Uzaydaki devasa mesafeler ışık yılı (ışığın 1 yılda aldığı yol: yaklaşık 9.46 trilyon km) ile ölçülür.",
         tefekkurInsight: "Milyarlarca galaksi ve her galakside yüz milyarlarca yıldızın varlığı; sonsuz kudret ve azameti tefekkür ettirerek insanı hayret secdesine davet eder.",
         tableRows: [
           ["Bulutsulardan yıldızların doğması", "Kainatın her an yeni yıldızlarla donatılan diri bir fabrika olması", "Madde başıboş değil, her an ilahî inşa ve tekamül altındadır."],
@@ -99,7 +99,7 @@ const grade7Units = [
         tefekkurInsight: "Yediğimiz sert bir ekmeğin ve etin asitler ve enzimlerle parçalanıp gözümüze fer, kasımıza kuvvet olacak şekilde moleküllerine ayrılması; beden mutfağındaki ilahî kimyagerin harika sanatıdır.",
         tableRows: [
           ["Tükürükteki amilaz enziminin ekmeği ağızda parçalaması", "Daha ilk lokmada başlayan şefkatli kimyasal karşılama", "Beden sarayına giren misafir lokma hürmetle çözülür."],
-          ["Mide asidinin (HCl) mideyi delmemesi için mukus salgısı", "Yakıcı asidin ortasında mide duvarının korunmasındaki rahmet", "Zehir ile panzehir aynı kapta emniyetle tutulmaktadır."],
+          ["Mide asidinin (HCl) mideyi delmemesi için mukus salgısı", "Yakıcı asidin ortasında mide duvarının korunmasındaki rahmet", "Güçlü bir asit ile koruyucu tabaka aynı bedende kusursuz bir emniyetle dengelenmiştir."],
           ["İnce bağırsaktaki milyonlarca villusun emilim yüzeyini futbol sahası kadar genişletmesi", "Rızkın tek bir kırıntısının bile ziyan edilmeden kana geçirilmesi", "İktisat ve verimliliğin zirve mimarisi."]
         ],
         conclusion: "Sindirim sistemi, yeryüzü sofrasındaki rızıkları beden hücrelerine yakıt yapan muazzam bir kimya fabrikası ve şükür vesilesidir."
@@ -126,7 +126,7 @@ const grade7Units = [
         shortDesc: "Burun, yutak, gırtlak, soluk borusu, bronşlar, bronşioller ve alveoller; diyafram kası ve gaz alışverişi.",
         imageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7e6d5c4b3a2z1y0_solunum-sistemi.png",
         fenConcept: "Solunum sistemi hücreler için gerekli oksijeni havadan alıp kanda biriken karbondioksiti vücuttan uzaklaştırır. Burunda hava nemlendirilir, ısıtılır ve kıllarla süzülür. Soluk borusundaki kıkırdak halkalar borunun kapanmasını engeller. Akciğerlerdeki 300 milyon alveolde gaz alışverişi gerçekleşir. Diyafram kası nefes alma ve vermede hayati rol oynar.",
-        tefekkurInsight: "Aldığımız her nefeste hayat verici iki nimet gizlidir: Biri nefesi almak, diğeri ise zehirli karbondioksiti verip ferahlamaktır. İnsan her nefeste iki defa şükre mecburdur.",
+        tefekkurInsight: "Aldığımız her nefeste hayat verici iki nimet gizlidir: Biri taze oksijeni almak, diğeri ise kullanılmış karbondioksiti verip ferahlamaktır. İnsan her nefeste iki defa şükre mecburdur.",
         tableRows: [
           ["Burun içindeki mukus ve kılcal damarların havayı ısıtması ve filtrelemesi", "Havanın ciğerlere tam kıvamında ve tertemiz ulaştırılması", "Klima ve filtre mühendisliğinin en mükemmel fıtri numunesi."],
           ["Soluk borusunun 'C' şeklindeki kıkırdak halkaları", "Soluk yolunun hiçbir zaman tıkanıp kapanmaması teminatı", "Boru kapansaydı birkaç dakikada boğulma gerçekleşirdi."],
@@ -147,7 +147,7 @@ const grade7Units = [
           ["Süzülen sıvının %99'unun vücuda geri emilmesi", "Kainattaki israfsızlık ve bedendeki su dengesinin korunması", "Geri emilim olmasaydı insan günde onlarca kova su içmek zorunda kalırdı."],
           ["Deri, akciğer ve karaciğerin de boşaltıma yardımcı olması", "Beden sarayını temiz tutmak için el birliğiyle çalışan organlar", "Kainattaki Kuddüs (tertemiz kılan) isminin bedenimizdeki tecellisi."]
         ],
-        conclusion: "Boşaltım sistemi, kanımızı her an arıtıp beden şehrini zehirlerden koruyan şefkatli bir temizlik fabrikasıdır."
+        conclusion: "Boşaltım sistemi, kanımızı her an arıtıp beden şehrini zararlı atıklardan koruyan şefkatli bir temizlik ve filtre fabrikasıdır."
       })
     ]
   },
@@ -215,7 +215,7 @@ const grade7Units = [
         fenConcept: "Aynı tür taneciklerden oluşan maddelere saf madde denir. Elementler aynı tür atomlardan oluşur, sembollerle gösterilir (H, O, Fe, Na vb.) ve fiziksel/kimyasal yollarla daha basit maddelere ayrılamaz. Bileşikler en az iki farklı elementin kendi özelliklerini kaybederek belirli oranlarda birleşmesiyle oluşur, formüllerle gösterilir (H2O, NaCl, CO2 vb.).",
         tefekkurInsight: "Yanıcı hidrojen gazı ile yakıcı oksijen gazının birleşerek söndürücü ve hayat verici suyu (H2O) meydana getirmesi; zıt özelliklerin bambaşka bir rahmet şerbetine dönüştürülmesidir.",
         tableRows: [
-          ["Elementlerin kendi özelliklerini kaybedip bileşik oluşturması", "Varlıkların kendi benliklerinden vazgeçip yepyeni hayırlı hizmetlere koşması", "Tuzdaki sodyum zehirli, klor zehirlidir; ikisi birleşince sofraların tuzu olur."],
+          ["Elementlerin kendi özelliklerini kaybedip bileşik oluşturması", "Varlıkların kendi benliklerinden vazgeçip yepyeni hayırlı hizmetlere koşması", "Tek başlarına yakıcı ve tahriş edici sodyum ve klor, bir araya gelerek sofralarımızın hayat kaynağı tuzu olur."],
           ["Bileşiklerdeki sabit oranlar kanunu (H2O'da 2 hidrojen, 1 oksijen)", "Kimyadaki matematiksel adalet ve değişmez mizan", "Rastgele oranlarla hayat suyu oluşamaz; ölçü hassastır."],
           ["Evrendeki 118 elementin alfabenin harfleri gibi olması", "Bu harflerle trilyonlarca farklı madde ve canlının yazılması", "Tek bir alfabeden kainat kitabının yazılışı Yaratıcı'nın vahdaniyetini gösterir."]
         ],
@@ -230,7 +230,7 @@ const grade7Units = [
         fenConcept: "İki veya daha fazla maddenin kendi kimyasal özelliklerini kaybetmeden rastgele oranlarda bir araya gelmesiyle oluşan maddelere karışım denir. Her yerinde aynı özelliği gösteren karışımlara homojen karışım (çözelti: hava, tuzlu su, gazoz), göstermeyenlere heterojen karışım (salata, ayran, çorba) denir. Çözünme hızı sıcaklık artışı, karıştırma ve temas yüzeyinin artırılmasıyla (pudra şekeri) artar.",
         tefekkurInsight: "Havanın %78 azot ve %21 oksijen gibi homojen bir gaz karışımı olması, her nefeste dengeli oksijen almamızı sağlayan devasa bir ilahî karışımdır.",
         tableRows: [
-          ["Havanın gaz çözeltisi olarak her yerde aynı oranda bulunması", "Zengin-fakir herkesin aynı dengeli havayı soluması nimeti", "Gazlar ayrışsaydı oksijen altta birikir, ilk kıvılcımda dünya yanardı."],
+          ["Havanın gaz çözeltisi olarak her yerde aynı oranda bulunması", "Zengin-fakir herkesin aynı dengeli havayı soluması nimeti", "Gazların mükemmel karışımı sayesinde oksijen oranı daima emniyetli ve hayat verici düzeyde kalır."],
           ["Suyun evrensel bir çözücü kılınması", "Maddelerin suda çözünerek canlı bedenine ve toprağa karışması", "Su çözücü olmasaydı bitkiler topraktan mineral alamazdı."],
           ["Karışımlarda maddelerin kimliğini koruması", "Birliktelik içinde dahi her zerrenin kendi fıtratını muhafaza etmesi", "Eşyanın hakikatinin korunması ilkesi."]
         ],
@@ -288,8 +288,8 @@ const grade7Units = [
         tefekkurInsight: "Güneş'in nükleer fırınında üretilen ışığın, bir yeşil yaprakta ekmeğe ve ete dönüşerek insan sofrasına ulaşması; milyarlarca kilometre öteden sofralarımıza uzanan ilahî bir ikram elidir.",
         tableRows: [
           ["Bitkilerin fotosentezle Güneş ışığını depolaması", "Yeryüzü sofrasının ilk aşçılarının dilsiz bitkiler olması", "Bitkiler olmasaydı hiçbir hayvan ve insan beslenemezdi."],
-          ["Ayrıştırıcıların ölü bedenleri toprağa katarak zinciri yenilemesi", "Kainattaki temizlik ve sonsuz geri dönüşüm memurları", "Ayrıştırıcılar olmasaydı yeryüzü leşlerle kaplanır, hayat dururdu."],
-          ["Enerji piramidinde biyolojik birikimin (zehir) yukarı çıktıkça artması", "İnsanın tabiatı kirlettiğinde en büyük zararı yine kendisinin göreceği ikazı", "Kainattaki adalet mekanizması insanın hatasını yüzüne çarpar."]
+          ["Ayrıştırıcıların organik maddeleri toprağa katarak zinciri yenilemesi", "Kainattaki temizlik ve sonsuz geri dönüşüm memurları", "Ayrıştırıcılar sayesinde yeryüzü daima pırıl pırıl, temiz ve taptaze bir bahçe olarak kalır."],
+          ["Enerji piramidinde biyolojik birikimin (zararlı kimyasalların) yukarı çıktıkça artması", "Tabiatı korumanın aslında insanın kendi sağlığını koruması olduğu gerçeği", "Kainattaki ekolojik dengeye hürmet etmek tüm canlıların ortak vazifesidir."]
         ],
         conclusion: "Besin zinciri, bütün canlıların tek bir sofrada birbirine muhtaç kılınarak rızıklandırıldığı muazzam bir ilahî dayanışma kanunudur."
       }),

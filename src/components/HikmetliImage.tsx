@@ -54,16 +54,16 @@ export const HikmetliImage: React.FC<HikmetliImageProps> = ({ src, alt, title, c
       )}
 
       {/* Modern Hikmetli Fen educational badge */}
-      <div className="p-3 bg-white/95 border-t border-primary-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-        <div className="text-primary-900 font-medium italic text-left flex items-center gap-1.5">
-          <Sparkles className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+      <div className="p-3 bg-[#e8f7f9] border-t-2 border-cyan-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+        <div className="text-red-700 font-bold text-left flex items-center gap-1.5">
+          <Sparkles className="w-3.5 h-3.5 text-red-600 shrink-0" />
           <span>{displayAlt}</span>
         </div>
 
-        <div className="flex items-center gap-2 text-2xs text-primary-900 bg-amber-50/90 px-3 py-1 rounded-lg border border-amber-200/90 shrink-0">
-          <span className="font-semibold text-primary-950">Hikmetli Fen Bilimleri</span>
-          <span className="text-primary-300">|</span>
-          <span className="text-amber-900 font-medium">Özgün Eğitim İllüstrasyonu</span>
+        <div className="flex items-center gap-2 text-2xs text-stone-900 bg-white px-3 py-1 rounded-lg border border-cyan-300 shrink-0 shadow-xs">
+          <span className="font-bold text-stone-950">Hikmetli Fen Bilimleri</span>
+          <span className="text-cyan-400 font-bold">|</span>
+          <span className="text-red-700 font-semibold">Özgün Eğitim İllüstrasyonu</span>
         </div>
       </div>
     </div>

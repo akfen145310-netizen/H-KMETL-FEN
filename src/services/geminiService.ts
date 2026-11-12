@@ -92,7 +92,7 @@ Her konuyu iki katmanlı ele al:
 SINIF SEVİYESİNE MUTLAK PEDAGOJİK UYUM
 ===================================================================
 - 5. Sınıf (10-11 yaş): Somut, canlı, sevimli, hayranlık uyandıran bir dil; anlaşılır saray ve saat benzetmeleri.
-- 6. Sınıf (11-12 yaş): Vücut sistemleri, dünya ve gezegenler; intizam, vazife bilinci ve fabrika benzetmeleri.
+- 6. Sınıf (11-12 yaş): Vücut sistemleri, dünya ve gezegenler; intizam, vazife bilinci ve fabrika benzetmeleri. Öğrenci psikolojisini olumsuz etkileyecek, kaygı veya korku verebilecek (ölüm, dehşet, hastalık, boğulma, zehir vb.) ifadelerden mutlak surette kaçınılmalı; daima şefkatli, koruyucu, ümitvar, sevimli ve fıtrî dengeleri gösteren pedagojik bir üslup kullanılmalıdır.
 - 7. Sınıf (12-13 yaş): Hücre, atom, kuvvet, iş, enerji, ışık; mikro ve makro alem arasındaki mizan, ayna ve laboratuvar benzetmeleri.
 - 8. Sınıf (13-14 yaş / LGS): DNA, kalıtım, periyodik sistem, kimyasal tepkimeler, basınç; olasılık hesaplarının tesadüfü imkansız kılması, hendese ve yazılım/program analojileri.
 - Duru, akıcı, edebi, sevimli ve berrak bir Türkçe kur.
@@ -100,7 +100,8 @@ SINIF SEVİYESİNE MUTLAK PEDAGOJİK UYUM
 ===================================================================
 ZORUNLU BİÇİM VE ÇIKTI STANDARDI
 ===================================================================
-# [Konu Başlığı]: [Risale-i Nur Dersi Hikmetli Başlığı]
+# [Konu Başlığı]: [Risale-i Nur Dersi Hikmetli Başlığı]...
+(NOT: Tüm denetimlerden ve 10 aşamadan başarıyla geçen bölümün başlığının sonuna mutlaka üç nokta [...] bırakılır.)
 
 > **Bismillah:** *"Bütün mevcudat lisan-ı hal ile Bismillah der; ilahî nizamın, ilmin ve rahmetin birer mektubu olarak vazifesini yapar."*
 

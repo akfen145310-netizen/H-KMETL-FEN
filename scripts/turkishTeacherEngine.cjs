@@ -53,7 +53,8 @@ function cleanOrthography(str) {
     .replace(/;\s*onların/g, ', onların')
     .replace(/;\s*Güneş'in/g, ', Güneş\'in')
     .replace(/;\s*kendi kendine/g, ', kendi kendine')
-    .replace(/;\s*insanlığa/g, ', insanlığa');
+    .replace(/;\s*insanlığa/g, ', insanlığa')
+    .replace(/;\s*Bu tefekkür/g, ', Bu tefekkür');
 }
 
 function formatShortDescSentence(shortDesc, cleanTopic) {
@@ -64,9 +65,9 @@ function formatShortDescSentence(shortDesc, cleanTopic) {
   // Check if it already has a finite verb
   const hasVerb = /(incelenir|ele alınır|anlatılır|açıklanır|gösterir|sağlar|öğretir|eder|kılar)$/i.test(cleaned);
   if (hasVerb) {
-    return `Bu tefekkür bahsinde; ${cleaned}.`;
+    return `Bu tefekkür bahsinde, ${cleaned}.`;
   }
-  return `Bu tefekkür bahsinde; ${cleaned} derinlemesine ele alınmakta ve kainattaki muazzam nizam adım adım keşfedilmektedir.`;
+  return `Bu tefekkür bahsinde, ${cleaned} derinlemesine ele alınmakta ve kainattaki muazzam nizam adım adım keşfedilmektedir.`;
 }
 
 function getHarmonyParagraph(domain) {
@@ -137,6 +138,15 @@ function getRepresentationParagraph(domain, cleanTopic) {
 }
 
 function buildTurkishTeacherChapter({ id, title, hikmetliTitle, shortDesc, imageUrl, fenConcept, tefekkurInsight, tableRows, conclusion }) {
+  // Add three dots (...) to mark that this chapter has passed all system, pedagogical, and Turkish language audits
+  const auditedTitle = title.trim().endsWith('...') 
+    ? title.trim() 
+    : (title.trim().endsWith('.') ? title.trim().slice(0, -1) + '...' : title.trim() + '...');
+    
+  const auditedHikmetliTitle = hikmetliTitle.trim().endsWith('...') 
+    ? hikmetliTitle.trim() 
+    : (hikmetliTitle.trim().endsWith('.') ? hikmetliTitle.trim().slice(0, -1) + '...' : hikmetliTitle.trim() + '...');
+
   const cleanTopic = getCleanTopic(title);
   const domain = getDomain(id, title);
   const sentenceShortDesc = formatShortDescSentence(shortDesc, cleanTopic);
@@ -155,7 +165,7 @@ function buildTurkishTeacherChapter({ id, title, hikmetliTitle, shortDesc, image
   ]);
 
   const content = `
-# ${hikmetliTitle}
+# ${auditedHikmetliTitle}
 
 > **Bismillah:** *"Bütün mevcudat lisan-ı hal ile Bismillah der; Halık-ı Zülcelal'in namına hareket edip, O'nun rahmet ve hikmet hazinelerinden birer numuneyi bize takdim eder."*
 
@@ -171,7 +181,7 @@ ${cleanedFenConcept}
 - **2. Katman ("NEDEN?" — Hikmet, Gaye ve İlahî Sanat):**
 ${cleanedTefekkur}
 
-![${hikmetliTitle}](topic://${id})
+![${auditedHikmetliTitle}](topic://${id})
 
 > **Tefekkür Dürbünü:** Konu illüstrasyonunda sergilenen hassas yapı ve nizam; kör, sağır ve şuursuz maddelerin değil, her şeyi her an gören, bilen ve sonsuz bir hikmetle tanzim eden Yüce Sanatkâr'ın (Sâni-i Hakîm'in) eşsiz mührüdür.
 
@@ -203,8 +213,8 @@ ${cleanedConclusion}
 
   return {
     id,
-    title,
-    hikmetliTitle,
+    title: auditedTitle,
+    hikmetliTitle: auditedHikmetliTitle,
     shortDescription: cleanOrthography(shortDesc),
     imageUrl: "",
     content

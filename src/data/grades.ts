@@ -30,8 +30,9 @@ export interface Grade {
  */
 export const gradesData: Grade[] = ALL_MAARIF_GRADES;
 
-export const GRADES_STORAGE_KEY = "hikmetli_fen_maarif_v8";
+export const GRADES_STORAGE_KEY = "hikmetli_fen_maarif_v9";
 const LEGACY_STORAGE_KEYS = [
+  "hikmetli_fen_maarif_v8",
   "hikmetli_fen_maarif_v7",
   "hikmetli_fen_maarif_v6",
   "hikmetli_fen_maarif_v5", 

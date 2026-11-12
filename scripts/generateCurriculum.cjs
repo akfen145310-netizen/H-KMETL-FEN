@@ -126,7 +126,7 @@ const grade5Units = [
         fenConcept: "Hücre, canlıların canlılık özelliği gösteren en küçük yapı birimidir. Hücre zarı, sitoplazma ve çekirdek olmak üzere üç ana kısımdan oluşur. Sitoplazmada mitokondri (enerji), ribozom (protein), kloroplast (fotosentez), koful (depo) gibi hayati organeller görev yapar. Bitki ve hayvan hücreleri arasında kloroplast, hücre duvarı ve sentriyoller gibi farklar vardır.",
         tefekkurInsight: "Gözle görülemeyecek kadar minik bir hücrenin içinde binlerce fabrikanın, enerji santrallerinin ve bilgi kütüphanelerinin kusursuz bir intizamla çalışması, Sanatkâr-ı Ezelî'nin sonsuz ilmini gösterir.",
         tableRows: [
-          ["Hücre zarının seçici geçirgenliği", "Şehre giren çıkan maddeleri tanıyan şuurlu bir gümrük kapısı", "Cansız moleküller neyin faydalı neyin zehirli olduğunu kendi kendine bilemez."],
+          ["Hücre zarının seçici geçirgenliği", "Şehre giren çıkan maddeleri tanıyan şuurlu bir gümrük kapısı", "Cansız moleküller neyin faydalı neyin zararlı olduğunu kendi kendine ayırt edemez; hücre zarı bu seçiciliği şaşmaz bir ilimle yerine getirir."],
           ["Mitokondrinin enerji (ATP) üretmesi", "Mikroskobik beden santralinin gece gündüz canlılığa güç vermesi", "Açığa çıkan enerji canlılığın devamı için kusursuz tanzim edilmiştir."],
           ["Çekirdekteki DNA yönetim merkezi", "Milyarlarca harflik hayat programının mikronluk çekirdeğe şifrelenmesi", "Kitap varsa yazar vardır; bu muazzam kod tesadüfen yazılamaz."]
         ],
@@ -228,7 +228,7 @@ const grade5Units = [
         fenConcept: "Isı bir enerji türüdür; birimi Joule veya Kalori'dir ve kalorimetre kabı ile hesaplanır. Sıcaklık ise bir enerji değil, taneciklerin ortalama kinetik enerjisinin bir ölçüsüdür; termometre ile ölçülür ve birimi Derece Celsius'tur (°C). Isı alışverişi her zaman sıcak maddeden soğuk maddeye doğru gerçekleşir.",
         tefekkurInsight: "Isının daima sıcaktan soğuğa doğru kendiliğinden akması, kainattaki denge ve adaleti sağlayan, zenginden fakire ikram gibi bir termodinamik rahmet kanunudur.",
         tableRows: [
-          ["Isı enerjisinin sıcaktan soğuğa akması", "Tabiatta aşırı uçların dengelenmesi ve sıcaklık eşitliği gayesi", "Soğuktan sıcağa aksaydı sıcak daha yanar, soğuk daha donardı."],
+          ["Isı enerjisinin sıcaktan soğuğa akması", "Tabiatta aşırı uçların dengelenmesi ve sıcaklık eşitliği gayesi", "Bu fıtrî kanun sayesinde aşırı sıcaklar yumuşar, soğuklar ılımanlaşır."],
           ["Termometredeki sıvının düzenli genleşmesi", "Sıcaklığın matematiksel olarak tespit edilebilmesi lütfu", "Maddenin genleşme kanunu insana teşhis ve teknoloji imkanı verir."],
           ["Canlıların vücut sıcaklığının sabit tutulması", "Beden sarayındaki enzimlerin çalışması için takdir edilen hassas ayar", "37°C'den bir iki derece sapma dahi hayatı tehdit eder."]
         ],
@@ -244,7 +244,7 @@ const grade5Units = [
         tefekkurInsight: "Suyun buharlaşıp göğe yükselmesi, bulut olup taşınması ve yağmur olarak yeryüzüne inmesi; hâl değişim kanunları sayesinde kurulan devasa bir ilahî arıtma ve sulama tesisidir.",
         tableRows: [
           ["Buharlaşmanın her sıcaklıkta gerçekleşmesi", "Yeryüzündeki suların ve çamaşırların her mevsim kuruyup yenilenmesi", "Sadece 100°C'de buharlaşsaydı denizlerden buhar çıkmaz, yağmur yağmazdı."],
-          ["Suyun donarken hacminin büyümesi (özgül anomali)", "Göl ve denizlerin üstten donarak dipteki balıkların korunması", "Diğer maddeler gibi büzülseydi denizler dipten donar, deniz hayatı biterdi."],
+          ["Suyun donarken hacminin büyümesi (özgül anomali)", "Göl ve denizlerin üstten donarak dipteki balıkların korunması", "Suyun bu mucizevi yaratılışı sayesinde göller üstten donar, alttaki su canlıları kış boyunca huzurla ve emniyetle yaşar."],
           ["Hâl değiştirirken sıcaklığın sabit kalması", "Ortamın ani sıcaklık şoklarından korunması", "Eriyen kar ve buzlar havanın aniden ısınmasını veya soğumasını frenler."]
         ],
         conclusion: "Hâl değişimleri, suyun ve havanın yeryüzü sofrasına tertemiz ve arıtılmış olarak yeniden sunulmasını sağlayan ilahî bir döngüdür."
