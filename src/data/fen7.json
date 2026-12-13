@@ -1,0 +1,1801 @@
+[
+ {
+  "id": "s7u1",
+  "sira": 1,
+  "baslik": "Uzay Çağı",
+  "emoji": "🚀",
+  "konular": [
+   {
+    "id": "s7u1k1",
+    "baslik": "Uzay Araştırmaları İçin Geliştirilen Teknolojiler",
+    "kodlar": [
+     "FB.7.1.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "İnsan neden uzaya gider?",
+      "metin": "İnsanlar yüzyıllardır gökyüzüne bakıp **Güneş'in, Ay'ın ve yıldızların** ne olduğunu merak etti. Uzay araştırmaları hem bu merakı gidermek hem de Dünya'daki yaşamı kolaylaştırmak için yapılır. Hava durumu tahmini, navigasyon, televizyon yayını ve internet bağlantısı uzay teknolojilerine dayanır. Bu teknolojileri anlamak için önce araçları özelliklerine göre tanımalı, sonra benzerlik ve farklarını bulmalıyız.",
+      "gorsel": {
+       "dosya": "s7u1k1-d12a.jpg",
+       "alt": "Teleskopla gökyüzünü izleyen aile"
+      }
+     },
+     {
+      "baslik": "Fırlatma aracı (roket) ve yörünge",
+      "metin": "Uzaya çıkmak için çok büyük bir kuvvet gerekir; bu işi **roketler (fırlatma araçları)** yapar. Roket, uyduyu ya da uzay aracını istenen yüksekliğe taşıyıp bırakır. Cismin başka bir gök cisminin çevresinde izlediği yola **yörünge** denir. Yörüngedeki araç Dünya'ya doğru düşmeye devam eder ama çok büyük yatay hızı yüzünden yere çarpmaz; Dünya'nın çevresinde döner.",
+      "gorsel": {
+       "dosya": "s7u1k1-roket.jpg",
+       "alt": "Fırlatma rampasından yükselen roket"
+      }
+     },
+     {
+      "baslik": "Yapay uydular",
+      "metin": "Yapay uydu, insanların yaptığı ve Dünya'nın (ya da başka bir gök cisminin) çevresinde yörüngede dönen araçtır. Kullanım amacına göre ayrılır:\n- **Haberleşme uyduları:** TV, telefon ve internet sinyali taşır.\n- **Gözlem (uzaktan algılama) uyduları:** Dünya'nın yüzeyini görüntüler; orman, tarım, afet izleme.\n- **Meteoroloji uyduları:** Bulut ve fırtınaları izler.\n- **Konum belirleme (navigasyon) uyduları:** Telefondaki harita uygulamalarının konumunu sağlar.\nUydular insansızdır ve Dünya'nın kontrol merkezinden yönetilir.",
+      "gorsel": {
+       "dosya": "s7u1k1-uydu.jpg",
+       "alt": "Dünya yörüngesinde güneş panelli yapay uydu"
+      }
+     },
+     {
+      "baslik": "Teleskoplar ve uzay teleskopları",
+      "metin": "Teleskop, uzak gök cisimlerinden gelen ışığı toplayarak onları daha net görmemizi sağlar. Yerdeki teleskopların görüntüsü atmosfer, bulut ve şehir ışıkları yüzünden bozulabilir. **Uzay teleskopları** (örneğin Hubble ve James Webb) atmosferin dışında olduğu için çok daha net görüntü alır. Bazı teleskoplar görünür ışığı, bazıları ise **radyo dalgalarını** ya da kızılötesi ışığı algılar. Radyo teleskoplar büyük çanak antenlere benzer.",
+      "gorsel": {
+       "dosya": "s7u1k1-teleskop.jpg",
+       "alt": "Uzay boşluğunda aynalı uzay teleskobu"
+      }
+     },
+     {
+      "baslik": "Uzay sondaları ve gezgin araçlar",
+      "metin": "Uzay sondası, Dünya yörüngesini terk edip uzak gök cisimlerine ya da Güneş Sistemi'nin dışına giden insansız araçtır; ölçümlerini radyo sinyalleriyle Dünya'ya yollar. Voyager sondaları buna örnektir. **Gezgin araçlar (rover)** ise başka bir gezegenin ya da Ay'ın yüzeyine inip tekerlekleriyle ilerler; kayaç ve toprak inceler. Mars'taki Perseverance bir gezgin araçtır.",
+      "gorsel": {
+       "dosya": "s7u1k1-gezgin.jpg",
+       "alt": "Mars yüzeyinde altı tekerlekli gezgin araç"
+      }
+     },
+     {
+      "baslik": "Uzay istasyonu ve insanlı görevler",
+      "metin": "Uzay istasyonu, astronotların uzun süre yaşayıp deney yaptığı, Dünya yörüngesindeki büyük bir laboratuvardır. Uluslararası Uzay İstasyonu (ISS) yaklaşık 400 km yükseklikte, Dünya'nın çevresini yaklaşık 90 dakikada bir tur atar ve 2000 yılından beri kesintisiz insanlı kullanılır. Uzay istasyonunda astronotlar ağırlıksız gibi hisseder; bunun nedeni yerçekiminin olmaması değil, istasyonla birlikte sürekli serbest düşmeleridir.",
+      "gorsel": {
+       "dosya": "s7u1k1-istasyon.jpg",
+       "alt": "Dünya yörüngesindeki uzay istasyonu"
+      }
+     },
+     {
+      "baslik": "Türkiye'nin uzay yolculuğu",
+      "metin": "Türkiye Uzay Ajansı (TUA) 2018'de kuruldu. Türkiye; Türksat haberleşme uyduları, RASAT, Göktürk ve İMECE gibi gözlem uyduları geliştirdi veya işletti. Doğu Anadolu Gözlemevi (DAG) ve TÜBİTAK Ulusal Gözlemevi (Antalya) yüksek rakımlı, ışık kirliliğinden uzak yerlerde kurulmuş gözlemevleridir. 2024'te Alper Gezeravcı Türkiye'nin ilk astronotu olarak ISS'te görev yaptı.\n\n**Karşılaştırma ipucu:** Araçları şu başlıklara göre karşılaştırın: nerede bulunur, insanlı mı insansız mı, ne ölçer, Dünya'ya geri döner mi?",
+      "gorsel": {
+       "dosya": "s7u1k1-d12b.jpg",
+       "alt": "Türk bayraklı uydu yörüngede"
+      }
+     },
+     {
+      "baslik": "Roketin bölümleri",
+      "metin": "Roketler uyduları ve uzay araçlarını taşır. Yakıtın yanmasıyla oluşan gazlar aşağı itilir, roket yukarı hareket eder.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u1k1-F1.jpg",
+       "alt": "Roketin bölümleri"
+      }
+     },
+     {
+      "baslik": "Uydu türleri",
+      "metin": "Yapay uydular haberleşme, hava tahmini, konum bulma ve Dünya gözlemi gibi işlerde kullanılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u1k1-F2.jpg",
+       "alt": "Uydu türleri"
+      }
+     },
+     {
+      "baslik": "Uzay giysisi",
+      "metin": "Uzay giysisi astronotu soğuktan, sıcaktan, radyasyondan korur ve solunum için oksijen sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u1k1-F3.jpg",
+       "alt": "Uzay giysisi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u1k2",
+    "baslik": "Uzay Gözlem Araçları ve Bilimsel Modeller",
+    "kodlar": [
+     "FB.7.1.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Bilimsel model nedir?",
+      "metin": "Bilimsel model; doğrudan gözlemlenmesi zor, çok büyük ya da çok küçük bir olayı anlamak ve açıklamak için hazırlanan **temsildir**. Bir çizim, maket, bilgisayar canlandırması ya da zihinsel bir tasarım model olabilir. Model gerçeğin birebir kopyası olmak zorunda değildir; amaç, olayın önemli yönlerini göstermesidir.",
+      "gorsel": {
+       "dosya": "s7u1k2-e1a.jpg",
+       "alt": "Masa üstünde Güneş sistemi modeli"
+      }
+     },
+     {
+      "baslik": "Model nasıl oluşturulur?",
+      "metin": "İyi bir model şu adımlarla geliştirilir:\n- Hangi gözlem aracını anlatmak istediğimizi belirleriz (örneğin teleskop).\n- Aracın görevini ve ana parçalarını listeleriz.\n- Bu parçaları temsil edecek bir maket veya çizim hazırlarız.\n- Modeli kullanarak tahminde bulunur ve deneriz.\n- Elimizdeki gözlemlerle uyumunu kontrol ederiz.",
+      "gorsel": {
+       "dosya": "s7u1k2-e1b.jpg",
+       "alt": "Dünya-Ay modeli kuran öğrenciler"
+      }
+     },
+     {
+      "baslik": "Teleskop türleri ve çalışma fikri",
+      "metin": "**Kırıcı teleskop**, ışığı mercekle toplar; **yansıtıcı teleskop** büyük bir aynayla toplar ve ışığı odağa yansıtır; **radyo teleskop** ise gök cisimlerinden gelen radyo dalgalarını çanak antenle toplar. Ne kadar büyük bir yüzey ışığı toplarsa, o kadar sönük cisim görülebilir. Büyütme tek başına yeterli değildir; asıl önemli olan, toplanan ışık miktarıdır.",
+      "gorsel": {
+       "dosya": "s7u1k2-teleskopturleri.jpg",
+       "alt": "Mercekli ve aynalı teleskop"
+      }
+     },
+     {
+      "baslik": "Uzay gözlem araçları",
+      "metin": "Hubble gibi uzay teleskopları atmosfer dışında olduğundan net görüntü verir. James Webb Uzay Teleskobu ise kızılötesi ışığı algılayarak gaz ve toz bulutlarının ardındaki genç yıldızları ve çok uzak galaksileri inceler. Yer gözlem uyduları Dünya'nın yüzeyine, sondalar ise uzak cisimlere yakından bakar. Her aracın tasarımı, ölçmek istediği ışınıma göre değişir.",
+      "gorsel": {
+       "dosya": "s7u1k2-e1c.jpg",
+       "alt": "Gözlemevinde büyük teleskop"
+      }
+     },
+     {
+      "baslik": "Model yeni kanıtlarla yenilenir",
+      "metin": "Bilim insanları modelleri doğru kabul edip bırakmaz; **yeni gözlem ya da ölçüm** modelle uyuşmuyorsa modeli değiştirir veya geliştirir. Örneğin Galileo'nun 1609'da gökyüzüne çevirdiği teleskop, Jüpiter'in uydularını gösterdi ve yeni modellerin gelişmesine yol açtı. Yeni teleskoplar yeni kanıtlar topladıkça yıldız ve galaksi modelleri de güncellenir.",
+      "gorsel": {
+       "dosya": "s7u1k2-e1d.jpg",
+       "alt": "Dünya merkezli eski model ve Güneş merkezli yeni model"
+      }
+     },
+     {
+      "baslik": "Modelin sınırları",
+      "metin": "Her model gerçeğin yalnızca bir kısmını gösterir. Karton bir teleskop modeli, ışığın nasıl toplandığını gösterebilir ama gerçek teleskobun gücünü göstermez. Bu yüzden model kullanırken **neyi temsil ettiğini ve neyi temsil etmediğini** bilmemiz gerekir."
+     },
+     {
+      "baslik": "Kırıcı ve yansıtıcı teleskop",
+      "metin": "Mercekli teleskop ışığı merceklerle kırar; aynalı teleskop ışığı aynalarla yansıtır ve büyük teleskoplarda tercih edilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u1k2-F1.jpg",
+       "alt": "Kırıcı ve yansıtıcı teleskop"
+      }
+     },
+     {
+      "baslik": "Dünya merkezli ve Güneş merkezli model",
+      "metin": "Bilimsel modeller yeni gözlemlerle değişir. Dünya merkezli modelin yerini zamanla Güneş merkezli model almıştır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u1k2-F2.jpg",
+       "alt": "Dünya merkezli ve Güneş merkezli model"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u1k3",
+    "baslik": "Uzay Araştırmalarının Yol Açabileceği Problemler",
+    "kodlar": [
+     "FB.7.1.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Her teknolojinin bir bedeli olabilir",
+      "metin": "Uzay araştırmaları büyük faydalar sağlar ama bazı problemlere de yol açabilir. Bilimsel düşünen biri önce **problemi tanımlar**, sonra nedenlerini araştırır, çözüm önerilerini kanıtlarla karşılaştırır ve sonunda bir karar verir. Bu konuda amaç, uzay çalışmalarını suçlamak değil; riskleri tanıyıp akıllıca çözüm üretmektir.",
+      "gorsel": {
+       "dosya": "s7u1k3-e2a.jpg",
+       "alt": "Kalkışta büyük duman bulutu çıkaran roket"
+      }
+     },
+     {
+      "baslik": "Uzay çöpü",
+      "metin": "Ömrünü tamamlamış uydular, roketlerin kullanılmış parçaları ve çarpışmalardan oluşan kırıntılar **uzay çöpüdür**. Bu parçalar Dünya yörüngesinde saniyede yaklaşık 7-8 kilometre hızla döner. Bu kadar hızlı hareket ettiği için küçük bir vida bile çalışan bir uyduya ya da uzay istasyonuna ciddi zarar verebilir. Çöp arttıkça çarpışma riski ve yeni çöp oluşma ihtimali de artar.",
+      "gorsel": {
+       "dosya": "s7u1k3-copler.jpg",
+       "alt": "Yörüngede dolanan uzay çöpleri"
+      }
+     },
+     {
+      "baslik": "Işık kirliliği ve kalabalık gökyüzü",
+      "metin": "Şehirlerin gereğinden fazla ve yukarı doğru saçılan aydınlatması gökyüzünün parlamasına neden olur; buna **ışık kirliliği** denir. Bu parlaklık sönük yıldızların ve galaksilerin görülmesini zorlaştırır. Gözlemevleri bu yüzden şehirlerden uzak, yüksek yerlere kurulur. Ayrıca çok sayıda küçük uydu, gece gözlemlerinde parlak çizgiler bırakarak gözlemleri bozabilir.",
+      "gorsel": {
+       "dosya": "s7u1k3-isikkirliligi.jpg",
+       "alt": "Şehir ışıkları altında ve kırsalda gökyüzü"
+      }
+     },
+     {
+      "baslik": "Çevre ve kaynak sorunları",
+      "metin": "Roket fırlatmaları yakıt tüketir ve atmosfere gaz ile partikül salar. Uzay görevleri çok pahalı olabilir; bu para başka ihtiyaçlar için de kullanılabilir. Başka gezegenlere gönderilen araçlarla oralara Dünya'dan mikroplar taşınırsa, o gezegende yaşam arayışı yanıltıcı olabilir; bu yüzden araçlar sıkı temizlikten geçirilir.",
+      "gorsel": {
+       "dosya": "s7u1k3-e2b.jpg",
+       "alt": "Okyanusa düşen kullanılmış roket parçası"
+      }
+     },
+     {
+      "baslik": "İnsan sağlığı",
+      "metin": "Uzun süre ağırlıksız ortamda kalan astronotlarda kemik yoğunluğu ve kas gücü azalabilir. Bu yüzden astronotlar istasyonda her gün egzersiz yapar. Uzay radyasyonu da başka bir risktir; astronotların maruz kaldığı radyasyon sürekli izlenir ve korunma önlemleri alınır.",
+      "gorsel": {
+       "dosya": "s7u1k3-e2c.jpg",
+       "alt": "Uzay istasyonunda koşu bandında egzersiz yapan astronot"
+      }
+     },
+     {
+      "baslik": "Problemlere çözüm üretme",
+      "metin": "Çözüm önerileri şunlardır:\n- Uydulara ömrü bittiğinde alçak yörüngeye inip atmosferde yanması için yakıt ayırmak.\n- Yeniden kullanılabilir roketler kullanmak.\n- Işık kirliliğini azaltmak için aydınlatmayı aşağı yönlü ve korumalı yapmak.\n- Ülkelerin uzay çöpü verilerini paylaşması ve ortak kurallar belirlemesi.\n- Uzay çöpünü yakalayan araçlar geliştirmek.\nHer çözümün maliyeti, riski ve uygulanabilirliği değerlendirilmelidir.",
+      "gorsel": {
+       "dosya": "s7u1k3-e2d.jpg",
+       "alt": "Dikey inen yeniden kullanılabilir roket"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u1k4",
+    "baslik": "Yıldızların Yaşamı",
+    "kodlar": [
+     "FB.7.1.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Yıldız nedir?",
+      "metin": "Yıldızlar; çok büyük miktarda gaz (çoğunlukla hidrojen ve helyum) içeren, **kendi ışığını yayan** devasa gök cisimleridir. Güneş de bir yıldızdır. Yıldızlar çok uzak olduğu için gökyüzünde noktalar gibi görünür. Gezegenler ve Ay ise kendi ışığını yaymaz; Güneş'in ışığını yansıtır.",
+      "gorsel": {
+       "dosya": "s7u1k4-e3a.jpg",
+       "alt": "Yıldızlarla dolu gece gökyüzü"
+      }
+     },
+     {
+      "baslik": "Yıldızlar nasıl ışık verir?",
+      "metin": "Yıldızın çekirdeği çok yüksek sıcaklık ve basınçtadır. Burada **hidrojen atomları birleşerek helyuma dönüşür** (nükleer füzyon). Bu sırada çok büyük enerji açığa çıkar ve ışık ile ısı olarak yayılır. Yani yıldız, odun gibi yanmaz; çekirdeğindeki nükleer tepkimelerle enerji üretir.",
+      "gorsel": {
+       "dosya": "s7u1k4-e3b.jpg",
+       "alt": "Güneş yüzeyinde parlayan sıcak gaz"
+      }
+     },
+     {
+      "baslik": "Yıldızın doğuşu",
+      "metin": "Yıldızlar **nebula (bulutsu)** adı verilen devasa gaz ve toz bulutlarında doğar. Kütle çekimi bulutu küçük kümeler hâlinde toplar; toplanan madde sıkışıp ısınır ve bir **öncül yıldız (protoyıldız)** oluşur. Çekirdeğin sıcaklığı yeterince artınca füzyon başlar ve yıldız parlamaya başlar.",
+      "gorsel": {
+       "dosya": "s7u1k4-bulutsu.jpg",
+       "alt": "Bulutsu içinde doğan yıldızlar"
+      }
+     },
+     {
+      "baslik": "Ana kol evresi",
+      "metin": "Yıldız hayatının büyük bölümünü **ana kol** evresinde geçirir. Bu evrede yıldızın içindeki çekim kuvveti ile füzyonun dışa doğru yarattığı basınç dengededir. Güneş yaklaşık 4,6 milyar yaşındadır ve ana kol evresinin ortalarındadır; toplam ömrü yaklaşık 10 milyar yıl olarak tahmin edilir.",
+      "gorsel": {
+       "dosya": "s7u1k4-gunes.jpg",
+       "alt": "Kendi ışığını üreten bir yıldız: Güneş"
+      }
+     },
+     {
+      "baslik": "Ömür ve kütle ilişkisi",
+      "metin": "Yıldızın yaşam süresi **kütlesine** bağlıdır. Kütlesi büyük yıldızlar yakıtlarını çok hızlı harcar ve kısa yaşar (milyonlarca yıl). Küçük kütleli yıldızlar ise yakıtlarını yavaş harcar ve çok uzun yaşar. Yani büyük yıldız uzun yaşar sanılsa da gerçekte tersi doğrudur.",
+      "gorsel": {
+       "dosya": "s7u1k4-e3c.jpg",
+       "alt": "Küçük kütleli yıldız uzun, büyük kütleli yıldız kısa ömürlüdür"
+      }
+     },
+     {
+      "baslik": "Yıldızın ölümü: iki farklı yol",
+      "metin": "**Güneş gibi küçük-orta kütleli yıldızlarda:** yakıt azalınca yıldız şişip soğuyarak **kırmızı dev** olur; dış katmanlarını uzaya saçar ve geriye sıcak, küçük bir **beyaz cüce** kalır.\n**Büyük kütleli yıldızlarda:** yıldız **kırmızı süperdev** olur, sonra **süpernova** denilen büyük bir patlamayla ölür. Geriye çok yoğun bir **nötron yıldızı** ya da **kara delik** kalabilir.\nSüpernova ve ölen yıldızlar, yıldızlarda oluşan elementleri uzaya saçar; yeni yıldız, gezegen ve canlılar bu maddelerden oluşabilir.",
+      "gorsel": {
+       "dosya": "s7u1k4-oz5.svg",
+       "alt": "Yıldızların kütlesine göre ölüm yollarını gösteren akış şeması: küçük-orta kütleli yıldızlar kırmızı devden beyaz cüceye, büyük kütleli yıldızlar kırmızı süperdev ve süpernovadan nötron yıldızı veya kara deliğe dönüşür."
+      }
+     },
+     {
+      "baslik": "Yıldızların yaşam döngüsü",
+      "metin": "Yıldızlar bulutsularda doğar. Küçük kütleli yıldızlar beyaz cüce olarak, büyük kütleli yıldızlar süpernova patlamasıyla yaşamını tamamlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u1k4-F1.jpg",
+       "alt": "Yıldızların yaşam döngüsü"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u1k5",
+    "baslik": "Yıldız, Galaksi ve Evren",
+    "kodlar": [
+     "FB.7.1.5"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Büyüklük sıralaması",
+      "metin": "Gök cisimleri küçükten büyüğe şöyle sıralanır: **uydu ve gezegenler → Güneş Sistemi → yıldızlar → galaksi → galaksi kümeleri → evren**. Her basamak bir öncekini içine alır. Dünya, Güneş Sistemi'nin içinde; Güneş Sistemi, Samanyolu galaksisinin içinde; Samanyolu da evrenin içindedir.",
+      "gorsel": {
+       "dosya": "s7u1k5-oz0.svg",
+       "alt": "Gök cisimlerinin küçükten büyüğe iç içe kapsama şeması: uydu ve gezegen, Güneş Sistemi, yıldızlar, galaksi, galaksi kümeleri ve evren."
+      }
+     },
+     {
+      "baslik": "Yıldız ve Güneş Sistemi",
+      "metin": "Yıldız, kendi ışığını yayan devasa gaz küresidir. Güneş bizim yıldızımızdır. **Güneş Sistemi;** Güneş, çevresinde dolanan gezegenler, uydular, cüce gezegenler ve küçük cisimlerden oluşur. Gezegenler ve Ay kendi ışığını yaymaz; Güneş'in ışığını yansıtır.",
+      "gorsel": {
+       "dosya": "s7u1k5-e4a.jpg",
+       "alt": "Güneş ve gezegenleri: Güneş sistemi bir yıldız sistemidir"
+      }
+     },
+     {
+      "baslik": "Galaksi nedir?",
+      "metin": "Galaksi; milyarlarca yıldızın, gaz ve toz bulutlarının ve gezegen sistemlerinin **kütle çekimiyle bir arada tutulduğu** dev sistemdir. Bizim galaksimiz **Samanyolu**'dur ve sarmal şekildedir. Çapı yaklaşık 100 000 ışık yılıdır. Galaksiler şekillerine göre sarmal, eliptik ve düzensiz olarak sınıflandırılabilir. Samanyolu'na komşu olan Andromeda de bir galaksidir.",
+      "gorsel": {
+       "dosya": "s7u1k5-galaksi.jpg",
+       "alt": "Sarmal kollu bir galaksi"
+      }
+     },
+     {
+      "baslik": "Evren",
+      "metin": "Evren; tüm galaksileri, yıldızları, gezegenleri, gazı, tozu ve uzayın kendisini kapsayan en büyük bütündür. Gözlemlenebilir evrende yüz milyarlarca galaksi olduğu tahmin edilir. Gözlemler, uzak galaksilerin bizden uzaklaştığını ve evrenin genişlediğini gösterir.",
+      "gorsel": {
+       "dosya": "s7u1k5-e4b.jpg",
+       "alt": "Derin uzayda galaksiler"
+      }
+     },
+     {
+      "baslik": "Işık yılı",
+      "metin": "Gök cisimleri arasındaki uzaklıklar o kadar büyüktür ki kilometreyle ifade etmek zordur. Bu yüzden **ışık yılı** kullanılır. Işık yılı bir **zaman değil, uzunluk (mesafe) birimidir:** ışığın bir yılda aldığı yoldur ve yaklaşık 9,46 trilyon kilometredir. Örneğin Güneş'ten sonra bize en yakın yıldız sistemi yaklaşık 4,2 ışık yılı uzaktadır. Bir yıldızı gördüğümüzde, aslında ışığın yıldızdan ayrıldığı andaki hâlini görürüz.",
+      "gorsel": {
+       "dosya": "s7u1k5-e3d.jpg",
+       "alt": "Dünya'dan uzak yıldıza uzanan ışık: 1 ışık yılı"
+      }
+     },
+     {
+      "baslik": "Takımyıldızlar",
+      "metin": "Gökyüzündeki yıldızlar insanlar tarafından belirli şekillere benzetilmiş ve gruplanmıştır; bunlara **takımyıldız** denir. Büyükayı, Küçükayı, Kassiopeia (Kraliçe) ve Avcı (Orion) bunlara örnektir. Takımyıldızdaki yıldızlar Dünya'dan bakınca yan yana görünür ama gerçekte Dünya'dan çok farklı uzaklıklarda olabilir. Kutup Yıldızı Küçükayı'nın yıldızlarından biridir ve Büyükayı yardımıyla bulunabilir.",
+      "gorsel": {
+       "dosya": "s7u1k5-buyukayi.jpg",
+       "alt": "Büyük Ayı takımyıldızı"
+      }
+     },
+     {
+      "baslik": "Orion takımyıldızı",
+      "metin": "Takımyıldızlar gökyüzünde bir şekle benzetilen yıldız gruplarıdır. Aynı takımyıldızdaki yıldızlar aslında birbirinden çok uzakta olabilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u1k5-F1.jpg",
+       "alt": "Orion takımyıldızı"
+      }
+     },
+     {
+      "baslik": "Samanyolu ve Güneş Sistemi'nin yeri",
+      "metin": "Güneş Sistemi, Samanyolu Galaksisi'nin sarmal kollarından birinde yer alır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u1k5-F2.jpg",
+       "alt": "Samanyolu ve Güneş Sistemi'nin yeri"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s7u2",
+  "sira": 2,
+  "baslik": "Kuvvet ve Enerjiyi Keşfedelim",
+  "emoji": "⚡",
+  "konular": [
+   {
+    "id": "s7u2k1",
+    "baslik": "Kuvvet ve İş",
+    "kodlar": [
+     "FB.7.2.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Günlük hayattaki \"iş\" ile fizikteki \"iş\"",
+      "metin": "Günlük hayatta ders çalışmaya ya da bir şeyi uzun süre tutup yorulmaya da \"iş\" deriz. Fizikte ise **iş**, bir cisme uygulanan kuvvetin o cismi kuvvet doğrultusunda yer değiştirmesiyle ilgilidir. Bu yüzden duvarı itip yorulmak, duvar hareket etmediği için fiziksel anlamda iş yapmak değildir.",
+      "gorsel": {
+       "dosya": "s7u2k1-duvar.jpg",
+       "alt": "Duvarı iten ama yerinden oynatamayan adam"
+      }
+     },
+     {
+      "baslik": "İşin iki koşulu",
+      "metin": "Fiziksel anlamda iş yapılabilmesi için:\n- Cisme **kuvvet** uygulanmalı,\n- Cisim **kuvvetin doğrultusunda yer değiştirmeli**.\nBunlardan biri eksikse iş yapılmaz. Örneğin elinizde çanta tutarak bekliyorsanız kuvvet uyguluyorsunuz ama yer değiştirme olmadığı için iş yapılmaz. Çantayı yatay yürüyerek taşırken ise uyguladığınız yukarı yönlü kuvvet, hareket yönüne dik olduğundan bu kuvvet iş yapmaz.",
+      "gorsel": {
+       "dosya": "s7u2k1-kutu.jpg",
+       "alt": "Kuvvet yönünde kutuyu iten çocuk"
+      }
+     },
+     {
+      "baslik": "İşin hesaplanması",
+      "metin": "Kuvvet ile yer değiştirme aynı doğrultudaysa iş şu formülle bulunur:\n**İş = Kuvvet × Yer değiştirme** (W = F · x)\nİşin birimi **joule (J)**'dür. 1 N'luk kuvvetin cismi kendi doğrultusunda 1 m yer değiştirmesiyle yaptığı iş 1 J'dür. Örneğin 20 N'luk kuvvetle bir kutu 5 m itilirse yapılan iş 20 × 5 = 100 J olur.",
+      "gorsel": {
+       "dosya": "s7u2k1-oz2.svg",
+       "alt": "Düz zeminde 20 N'luk yatay kuvvetle 5 metre itilen kutu üzerinde yapılan işin W = F · x = 100 J olarak hesaplanmasını gösteren şema."
+      }
+     },
+     {
+      "baslik": "İş hangi faktörlere bağlıdır?",
+      "metin": "Yapılan iş **uygulanan kuvvete** ve **yer değiştirmeye** bağlıdır. Kuvvet sabitken yer değiştirme iki katına çıkarsa iş de iki katına çıkar; yer değiştirme sabitken kuvvet artarsa iş de artar. Bu bir **doğru orantıdır**. Zamana, cismin hızına veya kişinin ne kadar yorulduğuna bağlı değildir.",
+      "gorsel": {
+       "dosya": "s7u2k1-canta.jpg",
+       "alt": "Çantayı tutarak yatay yürüyen öğrenci"
+      }
+     },
+     {
+      "baslik": "İş örnekleri",
+      "metin": "İş yapılan durumlar: yükü yukarı kaldırmak, kutuyu yatay itmek, yayı germek.\nİş yapılmayan durumlar: duvarı itmek, hareketsiz çanta tutmak, çantayı yatay taşırken yukarı kuvvet uygulamak.\nBir durumu incelerken iki soru sorun: \"Kuvvet var mı?\" ve \"Cisim kuvvet doğrultusunda yer değiştirdi mi?\"",
+      "gorsel": {
+       "dosya": "s7u2k1-kaldirma.jpg",
+       "alt": "Kitabı rafa kaldıran çocuk"
+      }
+     },
+     {
+      "baslik": "Kuvvet ve enerji ilişkisi",
+      "metin": "İş yapılırken enerji aktarılır veya dönüşür. Bir cisim üzerinde iş yapıldığında o cismin enerjisi artar. Örneğin bir yükü yukarı kaldırdığınızda yapılan iş, yükün potansiyel enerjisini artırır. Böylece iş, enerjinin bir cisimden diğerine aktarılma yolu olarak da düşünülebilir.",
+      "gorsel": {
+       "dosya": "s7u2k1-e4c.jpg",
+       "alt": "Ağır kutuyu iten çocuk: iş yapmak enerji ister"
+      }
+     },
+     {
+      "baslik": "İş yapılıyor mu?",
+      "metin": "Fen bilimlerinde iş için kuvvet uygulanmalı ve cisim kuvvet doğrultusunda yol almalıdır. Duvarı itmek ve çantayı yatay taşımak iş sayılmaz.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u2k1-F1.jpg",
+       "alt": "İş yapılıyor mu?"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u2k2",
+    "baslik": "Kinetik ve Potansiyel Enerji",
+    "kodlar": [
+     "FB.7.2.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Enerji nedir?",
+      "metin": "Enerji, iş yapabilme yeteneğidir. İş yapıldıkça enerji bir cisimden diğerine aktarılır ya da başka bir türe dönüşür. Enerjinin birimi iş ile aynı olan **joule (J)**'dür. Bu konuda mekanik enerjinin iki çeşidini inceleriz: kinetik ve potansiyel enerji.",
+      "gorsel": {
+       "dosya": "s7u2k2-e4d.jpg",
+       "alt": "Rüzgâr türbini, koşan çocuk ve yanan ampul"
+      }
+     },
+     {
+      "baslik": "Kinetik enerji (hareket enerjisi)",
+      "metin": "Hareket hâlindeki cisimlerin sahip olduğu enerjiye **kinetik enerji** denir. Koşan çocuk, akan su, rüzgâr ve giden araba kinetik enerjiye sahiptir. Kinetik enerji iki şeye bağlıdır:\n- **Kütle:** Hızı aynı olan iki cisimden kütlesi büyük olanın kinetik enerjisi daha büyüktür.\n- **Hız:** Kütlesi aynı olan iki cisimden hızı büyük olanın kinetik enerjisi daha büyüktür.\nDuran cismin kinetik enerjisi sıfırdır.",
+      "gorsel": {
+       "dosya": "s7u2k2-bisiklet.jpg",
+       "alt": "Hızla giden bisikletli"
+      }
+     },
+     {
+      "baslik": "Potansiyel enerji (konum enerjisi)",
+      "metin": "Cismin konumundan ya da durumundan dolayı sahip olduğu depolanmış enerjiye **potansiyel enerji** denir. İki türü vardır:\n- **Çekim potansiyel enerjisi:** Yerden yüksekte olan cisimlerin sahip olduğu enerjidir. Cismin **kütlesi** ve **yerden yüksekliği** arttıkça artar.\n- **Esneklik potansiyel enerjisi:** Sıkıştırılmış ya da gerilmiş yay, lastik ve ok yayı gibi esnek cisimlerde depolanır. Sıkıştırma ya da germe miktarı arttıkça artar.",
+      "gorsel": {
+       "dosya": "s7u2k2-saksi.jpg",
+       "alt": "Yüksekteki saksı"
+      }
+     },
+     {
+      "baslik": "Karşılaştırma: benzerlikler",
+      "metin": "Kinetik ve potansiyel enerji:\n- Her ikisi de mekanik enerji türleridir.\n- İkisi de iş yapabilme yeteneğidir.\n- İkisi de joule (J) ile ölçülür.\n- Bir cisimde aynı anda bulunabilir (örneğin uçan kuş).\n- Birbirine dönüşebilir.",
+      "gorsel": {
+       "dosya": "s7u2k2-f6a.jpg",
+       "alt": "Havada süzülen kartal: kinetik ve potansiyel enerji birlikte"
+      }
+     },
+     {
+      "baslik": "Karşılaştırma: farklılıklar",
+      "metin": "- Kinetik enerji **harekete** bağlıdır; potansiyel enerji **konuma veya duruma** bağlıdır.\n- Kinetik enerji kütle ve hıza bağlıdır; çekim potansiyel enerjisi kütle ve yüksekliğe, esneklik potansiyel enerjisi ise esneklik miktarına bağlıdır.\n- Kinetik enerji hareket eden cisimlerde görülür; potansiyel enerji hareketsiz bir cisimde de depolanmış olabilir.",
+      "gorsel": {
+       "dosya": "s7u2k2-f6b.jpg",
+       "alt": "Gerilmiş yay ve yokuştan yuvarlanan top"
+      }
+     },
+     {
+      "baslik": "Günlük hayat örnekleri",
+      "metin": "Çatıdaki kiremit yüksekte olduğu için potansiyel enerjiye sahiptir; düştüğünde bu enerji kinetik enerjiye dönüşür. Gerilmiş ok yayı esneklik potansiyel enerjisi depolar ve bırakıldığında oku hızla fırlatır. Bu nedenle yüksekten düşen ağır cisimler daha fazla zarar verebilir: düşen cisim yere çarpmadan önce büyük bir kinetik enerjiye ulaşmıştır.",
+      "gorsel": {
+       "dosya": "s7u2k2-e5a.jpg",
+       "alt": "Tepeden kayan kayakçı"
+      }
+     },
+     {
+      "baslik": "Kütle ve kinetik enerji",
+      "metin": "Aynı hızla hareket eden cisimlerden kütlesi büyük olanın kinetik enerjisi daha fazladır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u2k2-F1.jpg",
+       "alt": "Kütle ve kinetik enerji"
+      }
+     },
+     {
+      "baslik": "Sürat ve kinetik enerji",
+      "metin": "Kütleleri eşit cisimlerden sürati büyük olanın kinetik enerjisi daha fazladır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u2k2-F2.jpg",
+       "alt": "Sürat ve kinetik enerji"
+      }
+     },
+     {
+      "baslik": "Yükseklik ve potansiyel enerji",
+      "metin": "Kütleleri eşit cisimlerden yerden yüksekte olanın çekim potansiyel enerjisi daha fazladır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u2k2-F3.jpg",
+       "alt": "Yükseklik ve potansiyel enerji"
+      }
+     },
+     {
+      "baslik": "Esneklik potansiyel enerjisi",
+      "metin": "Esnek cisimler gerildiğinde ya da sıkıştırıldığında esneklik potansiyel enerjisi depolar. Bırakılınca bu enerji kinetik enerjiye dönüşür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u2k2-F4.jpg",
+       "alt": "Esneklik potansiyel enerjisi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u2k3",
+    "baslik": "Enerji Dönüşümleri ve Enerjinin Korunumu",
+    "kodlar": [
+     "FB.7.2.2",
+     "FB.7.2.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Enerji dönüşür",
+      "metin": "Enerji bir türden başka bir türe dönüşebilir. Güneş paneli ışık enerjisini elektrik enerjisine, ampul elektrik enerjisini ışık ve ısıya, dinamo hareket enerjisini elektrik enerjisine, pil kimyasal enerjiyi elektrik enerjisine çevirir. Besinlerdeki kimyasal enerji de vücudumuzda hareket ve ısıya dönüşür.",
+      "gorsel": {
+       "dosya": "s7u2k3-e5b.jpg",
+       "alt": "Barajda suyun döndürdüğü türbin"
+      }
+     },
+     {
+      "baslik": "Kinetik ve potansiyel enerji birbirine dönüşür",
+      "metin": "Yukarı atılan top yükselirken hızı azalır: kinetik enerjisi azalır, çekim potansiyel enerjisi artar. En üst noktada hızı sıfır olur, potansiyel enerjisi en büyüktür. Düşerken bu enerji tekrar kinetik enerjiye dönüşür. Sarkaç, lunapark treni ve kaykay rampasında da aynı dönüşüm görülür: en alçak noktada kinetik enerji en büyük, en yüksek noktada potansiyel enerji en büyüktür.",
+      "gorsel": {
+       "dosya": "s7u2k3-salincak.jpg",
+       "alt": "Salıncakta enerji dönüşümü"
+      }
+     },
+     {
+      "baslik": "Mekanik enerji",
+      "metin": "Kinetik ve potansiyel enerjinin toplamına **mekanik enerji** denir. Sürtünmenin ihmal edildiği sistemlerde mekanik enerji sabit kalır: potansiyel enerji azalırken kinetik enerji o kadar artar. Örneğin bir cismin yüksekte 100 J potansiyel enerjisi varsa, yere inerken Ep + Ek toplamı 100 J olarak kalır.",
+      "gorsel": {
+       "dosya": "s7u2k3-oz2.svg",
+       "alt": "Sürtünmesiz bir sistemde en üstte 100 J Ep + 0 J Ek, ortada 50 J Ep + 50 J Ek ve en altta 0 J Ep + 100 J Ek olarak toplam mekanik enerjinin 100 J sabit kaldığını gösteren grafik."
+      }
+     },
+     {
+      "baslik": "Sürtünme ve ısı",
+      "metin": "Gerçek hayatta sürtünme vardır. Sürtünme olduğunda mekanik enerjinin bir kısmı **ısı** ve **ses** enerjisine dönüşür. Mekanik enerji azalır gibi görünür, ancak enerji yok olmaz; sadece başka bir türe dönüşür. Ellerinizi birbirine sürtünce ısınmanız buna bir örnektir.",
+      "gorsel": {
+       "dosya": "s7u2k3-surtunme.jpg",
+       "alt": "Ellerini sürterek ısıtan çocuk"
+      }
+     },
+     {
+      "baslik": "Enerjinin korunumu",
+      "metin": "**Enerji yoktan var edilemez, vardan yok edilemez; yalnızca bir türden başka bir türe dönüşür veya bir cisimden diğerine aktarılır.** Buna enerjinin korunumu ilkesi denir. Bir sistemdeki tüm enerji türleri toplandığında toplam her zaman aynı kalır. Günlük hayatta \"enerji tükendi\" ifadesi aslında kullanışlı enerjinin dağılıp yararsız ısıya dönüştüğünü anlatır.",
+      "gorsel": {
+       "dosya": "s7u2k3-e5c.jpg",
+       "alt": "Zıpladıkça alçalan top"
+      }
+     },
+     {
+      "baslik": "Enerji tasarrufu neden önemli?",
+      "metin": "Enerji korunsa da kaynakları (kömür, doğal gaz, petrol) sınırlıdır. Kullandığımız enerjinin bir kısmı ısı olarak çevreye dağılır ve tekrar toplanamaz. Bu yüzden gereksiz tüketimi azaltmak, verimli cihazlar kullanmak ve yenilenebilir enerji kaynaklarına yönelmek gerekir.",
+      "gorsel": {
+       "dosya": "s7u2k3-e5d.jpg",
+       "alt": "Işığı kapatan el ve LED ampul"
+      }
+     },
+     {
+      "baslik": "Paraşüt ve hava direnci",
+      "metin": "Hava direnci harekete zıt yönde etki eder. Paraşüt yüzey alanını artırarak hava direncini büyütür ve iniş yavaşlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u2k3-F1.jpg",
+       "alt": "Paraşüt ve hava direnci"
+      }
+     },
+     {
+      "baslik": "Lunapark treni",
+      "metin": "Tepeden inen trenin potansiyel enerjisi kinetik enerjiye dönüşür. Sürtünme yüzünden enerjinin bir kısmı ısıya dönüşür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u2k3-F2.jpg",
+       "alt": "Lunapark treni"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s7u3",
+  "sira": 3,
+  "baslik": "Vücudumuzdaki Sistemler",
+  "emoji": "🫀",
+  "konular": [
+   {
+    "id": "s7u3k1",
+    "baslik": "Sindirim Sistemi",
+    "kodlar": [
+     "FB.7.3.1",
+     "FB.7.3.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Sindirim neden gerekli?",
+      "metin": "Yediğimiz besinlerdeki nişasta, protein ve yağ gibi yapılar çok büyüktür; hücrelerimiz bunları olduğu gibi kullanamaz. **Sindirim**, besinlerin kana geçebilecek kadar küçük parçalara ayrılmasıdır. Küçülen besin parçalarının kana geçmesine ise **emilim** denir. Sindirim sistemi, ağızdan anüse kadar uzanan bir **sindirim kanalı** ile bu kanala yardım eden organlardan oluşur.",
+      "gorsel": {
+       "dosya": "s7u3k1-organlar.jpg",
+       "alt": "Sindirim sistemi organları"
+      }
+     },
+     {
+      "baslik": "Mekanik ve kimyasal sindirim",
+      "metin": "Sindirim iki yolla olur:\n- **Mekanik sindirim:** Besinin yapısı değişmeden parçalanması ve karıştırılmasıdır. Dişlerle çiğnemek ve midenin besini yoğurması buna örnektir.\n- **Kimyasal sindirim:** Besinin **enzimler** yardımıyla kimyasal olarak daha küçük yapılara ayrılmasıdır. Enzimler, sindirim özsularında bulunan ve tepkimeleri hızlandıran maddelerdir.",
+      "gorsel": {
+       "dosya": "s7u3k1-agiz.jpg",
+       "alt": "Ağızda dişlerle parçalanan besin"
+      }
+     },
+     {
+      "baslik": "Ağız, yutak ve yemek borusu",
+      "metin": "Sindirim ağızda başlar. Dişler besini öğütür, dil lokmayı karıştırır, **tükürük** besini nemlendirir. Tükürükteki enzim nişastanın sindirimini başlatır. Lokma yutaktan geçip **yemek borusuna** girer. Yemek borusunda sindirim olmaz; kaslarının dalga gibi kasılıp gevşemesiyle (peristaltik hareket) lokma mideye iletilir. Bu yüzden baş aşağı bile yutkunabiliriz.",
+      "gorsel": {
+       "dosya": "s7u3k1-e6a.jpg",
+       "alt": "Ağız, yutak ve yemek borusu"
+      }
+     },
+     {
+      "baslik": "Mide",
+      "metin": "Mide, kaslı yapıda bir kesedir. Kasları besini yoğurur (mekanik sindirim). Midenin salgıladığı **mide özsuyu**, asit ve proteinleri parçalayan enzim içerir; proteinlerin sindirimi burada başlar. Besin burada lapa kıvamına gelir ve az az ince bağırsağa geçer.",
+      "gorsel": {
+       "dosya": "s7u3k1-f6c.jpg",
+       "alt": "Yemek borusu, mide ve ince bağırsak"
+      }
+     },
+     {
+      "baslik": "İnce bağırsak ve yardımcı organlar",
+      "metin": "İnce bağırsak, sindirimin büyük bölümünün tamamlandığı ve **emilimin** en çok gerçekleştiği yerdir. Buraya iki önemli yardımcı organdan salgı gelir:\n- **Karaciğer** safra üretir; **safra kesesi** safrayı depolar. Safra enzim içermez; yağı küçük damlacıklara ayırarak yağın sindirimini kolaylaştırır.\n- **Pankreas**, karbonhidrat, protein ve yağı sindiren enzimler içeren pankreas özsuyunu üretir.\nKaraciğer, safra kesesi ve pankreasın içinden besin geçmez. İnce bağırsağın iç yüzeyi kıvrımlı ve **bağırsak tüyleri** (villus) ile kaplıdır; bu yapı yüzey alanını artırarak emilimi hızlandırır.",
+      "gorsel": {
+       "dosya": "s7u3k1-villus.jpg",
+       "alt": "İnce bağırsakta villuslar"
+      }
+     },
+     {
+      "baslik": "Kalın bağırsak ve atılım",
+      "metin": "Sindirilemeyen artıklar kalın bağırsağa geçer. Kalın bağırsak bu artıklardan **suyu ve bazı mineralleri** emer. Geriye kalan katı atık **dışkı** olarak anüsten atılır. Dışkının atılması bir sindirim artığının atılmasıdır; boşaltım sisteminin görevi değildir.",
+      "gorsel": {
+       "dosya": "s7u3k1-e6b.jpg",
+       "alt": "Kalın bağırsak"
+      }
+     },
+     {
+      "baslik": "Sindirim sistemi sağlığı",
+      "metin": "Sağlıklı bir sindirim için:\n- Besinleri iyice çiğneyin, düzenli öğün yiyin.\n- Lifli besinleri (sebze, meyve, tam tahıl) ve suyu ihmal etmeyin.\n- Yemekten önce ve tuvaletten sonra ellerinizi yıkayın; sebze ve meyveleri yıkayın.\n- Son kullanma tarihi geçmiş veya kötü saklanmış besinleri tüketmeyin.\n- Aşırı yağlı, şekerli ve işlenmiş gıdaları sınırlayın.\nBilgi ararken Sağlık Bakanlığı, üniversite hastaneleri gibi güvenilir kaynakları tercih edin ve bulduğunuz bilgiyi ikinci bir kaynakla doğrulayın.",
+      "gorsel": {
+       "dosya": "s7u3k1-lifli.jpg",
+       "alt": "Sebze, meyve, tam tahıllı ekmek ve su"
+      }
+     },
+     {
+      "baslik": "Diş çeşitleri",
+      "metin": "Kesici dişler besini koparır, köpek dişleri parçalar, azı dişleri öğütür. Bu mekanik sindirimdir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u3k1-F1.jpg",
+       "alt": "Diş çeşitleri"
+      }
+     },
+     {
+      "baslik": "Karaciğer ve pankreas",
+      "metin": "Karaciğer safra salgısı üretir ve safra kesesinde depolanır. Pankreas sindirim enzimleri üretir. İkisi de salgılarını ince bağırsağa gönderir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u3k1-F2.jpg",
+       "alt": "Karaciğer ve pankreas"
+      }
+     },
+     {
+      "baslik": "Mekanik ve kimyasal sindirim",
+      "metin": "Mekanik sindirimde besin fiziksel olarak küçülür. Kimyasal sindirimde enzimler besinleri hücre zarından geçebilecek küçük yapı birimlerine ayırır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u3k1-F3.jpg",
+       "alt": "Mekanik ve kimyasal sindirim"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u3k2",
+    "baslik": "Dolaşım Sistemi",
+    "kodlar": [
+     "FB.7.3.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Dolaşım sistemi ne işe yarar?",
+      "metin": "Vücudumuzdaki milyarlarca hücrenin oksijene, besine ve atıkların uzaklaştırılmasına ihtiyacı vardır. Dolaşım sistemi bu maddeleri **kan** aracılığıyla taşır. Ayrıca hormonları taşır, vücut ısısının dengelenmesine ve mikroplara karşı korunmaya yardımcı olur. Sistem **kalp**, **damarlar** ve **kandan** oluşur.",
+      "gorsel": {
+       "dosya": "s7u3k2-d12d.jpg",
+       "alt": "Kalp ve atardamar-toplardamarlar"
+      }
+     },
+     {
+      "baslik": "Kalp",
+      "metin": "Kalp, kalın kaslardan oluşan ve pompa gibi çalışan bir organdır. Göğsün ortasında, hafifçe sola eğik biçimde bulunur. İçinde dört odacık vardır: sağ ve sol **kulakçık**, sağ ve sol **karıncık**. Sağ ve sol taraf bir duvarla ayrıldığından oksijence zengin ve fakir kan birbirine karışmaz. Odacıklar arasında ve çıkış yerlerinde bulunan **kapakçıklar**, kanın geri kaçmasını önler.",
+      "gorsel": {
+       "dosya": "s7u3k2-kalp.jpg",
+       "alt": "Kalbin dört odacığı"
+      }
+     },
+     {
+      "baslik": "Damarlar",
+      "metin": "Kan üç tür damarda dolaşır:\n- **Atardamar:** Kanı kalpten vücuda doğru taşır. Duvarı kalın ve esnektir; nabız atardamarda hissedilir.\n- **Toplardamar:** Kanı kalbe getirir. Duvarı daha incedir ve içinde kanın geri akmasını önleyen kapakçıklar bulunur.\n- **Kılcal damar:** Çok ince damarlardır; duvarları tek hücre kalınlığındadır. Hücrelerle kan arasında oksijen, besin ve atık alışverişi burada olur.",
+      "gorsel": {
+       "dosya": "s7u3k2-damarlar.jpg",
+       "alt": "Atardamar, toplardamar ve kılcal damar"
+      }
+     },
+     {
+      "baslik": "Kan ve kan hücreleri",
+      "metin": "Kanın sıvı kısmına **plazma** denir; besin, hormon ve atıkları çözünmüş halde taşır. Plazmada üç tür yapı yüzer:\n- **Alyuvarlar:** Hemoglobin sayesinde oksijen taşır; kana kırmızı rengini verir.\n- **Akyuvarlar:** Mikroplara karşı vücudu savunur.\n- **Kan pulcukları (trombositler):** Yaralanmada kanın pıhtılaşmasına yardım eder.",
+      "gorsel": {
+       "dosya": "s7u3k2-kan.jpg",
+       "alt": "Alyuvar, akyuvar ve kan pulcukları"
+      }
+     },
+     {
+      "baslik": "Küçük ve büyük kan dolaşımı",
+      "metin": "Kan iki devre yapar:\n- **Küçük kan dolaşımı:** Sağ karıncıktan akciğerlere gider, akciğerde oksijen alır ve sol kulakçığa döner.\n- **Büyük kan dolaşımı:** Sol karıncıktan tüm vücuda gider, oksijenini hücrelere verir ve sağ kulakçığa döner.\nAkciğerlere giden damar bir atardamar olduğu halde oksijence fakir kan taşır; akciğerden dönen damar ise toplardamar olduğu halde oksijence zengin kan taşır. Bu yüzden atardamar ve toplardamar ayrımı kanın oksijen miktarına değil yönüne bakılarak yapılır.",
+      "gorsel": {
+       "dosya": "s7u3k2-oz4.svg",
+       "alt": "Küçük kan dolaşımının sağ karıncıktan akciğerlere ve sol kulakçığa, büyük kan dolaşımının ise sol karıncıktan vücuda ve sağ kulakçığa uzandığını gösteren şema."
+      }
+     },
+     {
+      "baslik": "Nabız ve kalp atışı",
+      "metin": "Kalp her kasıldığında atardamarlarda bir basınç dalgası oluşur; buna **nabız** denir. Dinlenirken nabız düşük, egzersiz sırasında yüksektir; çünkü kaslar daha çok oksijen ve besine ihtiyaç duyar. Nabzı bilek veya boyun yanındaki atardamar üzerinde ölçebiliriz.",
+      "gorsel": {
+       "dosya": "s7u3k2-nabiz.jpg",
+       "alt": "Bilekten nabız ölçme"
+      }
+     },
+     {
+      "baslik": "Büyük kan dolaşımı",
+      "metin": "Büyük kan dolaşımında temiz kan sol karıncıktan vücuda gider, kirli kan sağ kulakçığa döner.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u3k2-F2.jpg",
+       "alt": "Büyük kan dolaşımı"
+      }
+     },
+     {
+      "baslik": "Kılcal damarlar",
+      "metin": "Kılcal damarlar çok ince çeperli olduğundan madde alışverişi kılcal damarlarla hücreler arasında olur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u3k2-F3.jpg",
+       "alt": "Kılcal damarlar"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u3k3",
+    "baslik": "Kan Bağışı ve Dolaşım Sistemi Sağlığı",
+    "kodlar": [
+     "FB.7.3.4",
+     "FB.7.3.5"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Kan bağışı nedir, neden gerekir?",
+      "metin": "Kan bağışı, sağlıklı bir kişinin kanından belirli bir miktarını gönüllü olarak ve karşılık beklemeden ihtiyacı olan hastalar için vermesidir. Ameliyat, kaza, doğum, kanser ve kan hastalıkları gibi durumlarda hastalara kan gerekebilir. Kan şu anda laboratuvarda yapay olarak üretilemez; ihtiyaç ancak bağışçılar sayesinde karşılanır.",
+      "gorsel": {
+       "dosya": "s7u3k3-kanbagisi.jpg",
+       "alt": "Kan bağışı yapan yetişkin"
+      }
+     },
+     {
+      "baslik": "Kan bağışı güvenli midir?",
+      "metin": "Bağıştan önce kişiye sağlık görüşmesi yapılır ve basit kontroller uygulanır. Bağışta tek kullanımlık steril malzemeler kullanıldığı için bağışçıya hastalık bulaşmaz. Vücut bağışlanan kanı bir süre içinde yeniler. Yaş ve sağlık durumu gibi koşullar vardır; 18 yaşından küçükler bağış yapamaz ve hastalığı olan biri bağıştan önce mutlaka sağlık görevlisine danışmalıdır.",
+      "gorsel": {
+       "dosya": "s7u3k3-e7a.jpg",
+       "alt": "Kapalı paketinden çıkarılan steril iğne"
+      }
+     },
+     {
+      "baslik": "Kimler kan bağışı yapabilir?",
+      "metin": "Kan bağışı yapabilmek için şu şartlar aranır:\n- **Yaş:** 18-65 yaş arasında olmak.\n- **Kilo:** En az **50 kilogram** olmak.\n- **Genel sağlık:** Sağlıklı olmak; bağış günü ateşli bir hastalık (grip, nezle gibi) geçirmiyor olmak.\n- **Kan değerleri:** Kansızlık (anemi) olmamak; kandaki hemoglobin miktarının yeterli olması.\n- **Tansiyon ve nabız:** Tansiyonun ve nabzın normal sınırlarda olması. Bunlar bağıştan hemen önce ölçülür.\n- **Bulaşıcı hastalık:** Kanla bulaşan hastalıkları (Hepatit B, Hepatit C, AIDS gibi) geçirmemiş olmak. Bu kişiler hiçbir zaman bağış yapamaz.\n- **Hamilelik:** Hamile ve emziren kadınlar bağış yapamaz.\n- **Aç olmamak:** Bağıştan önce beslenmiş ve sıvı almış olmak; bağıştan sonra dinlenmek.\n- **İki bağış arası:** Vücudun kanı yenilemesi için erkekler en erken **3 ayda (90 gün)**, kadınlar en erken **4 ayda (120 gün)** bir bağış yapabilir.\n\nBağıştan önce sağlık görevlisi kısa bir görüşme yapar; bu şartları taşımayan kişi o gün bağış yapamaz. Böylece hem bağışçının hem de kanı alacak hastanın sağlığı korunur."
+     },
+     {
+      "baslik": "Kan grupları ve uyum",
+      "metin": "İnsanlarda kan grupları vardır (A, B, AB ve 0 gibi). Her kan her hastaya verilemez; bağıştan önce kan grubu belirlenir ve hastayla uyum kontrol edilir. Bu yüzden her kan grubundan bağışçıya ihtiyaç duyulur.",
+      "gorsel": {
+       "dosya": "s7u3k3-e7b.jpg",
+       "alt": "A, B, AB ve 0 kan grubu torbaları"
+      }
+     },
+     {
+      "baslik": "Toplumsal dayanışma",
+      "metin": "Kan bağışı, tanımadığımız bir insana yaşam hediye etmektir. Bir bağış, gerektiğinde kan bileşenlerine ayrılıp birden fazla hastaya yarar sağlayabilir. Herkesin 'başkası yapar' diye düşünmesi stoğun azalmasına neden olur; bu bir mantık çelişkisidir. Türk Kızılay gibi kurumlar bağış kampanyaları düzenler.",
+      "gorsel": {
+       "dosya": "s7u3k3-d11c.jpg",
+       "alt": "Kan bağışı aracının önünde sıra bekleyenler"
+      }
+     },
+     {
+      "baslik": "Dolaşım sistemini koruma",
+      "metin": "Kalp ve damarları korumak için:\n- Dengeli beslen; tuz ve doymuş yağı ölçülü tüket.\n- Düzenli hareket et ve ideal kiloyu koru.\n- Sigara, alkol ve diğer bağımlılık yapıcı maddelerden uzak dur.\n- Yeterli uyu, stresle baş etmeyi öğren.\n- Sağlık kontrollerini aksatma; tansiyonun yüksek olup olmadığını öğren.",
+      "gorsel": {
+       "dosya": "s7u3k3-e8d.jpg",
+       "alt": "Bisiklet süren ve koşan çocuklar"
+      }
+     },
+     {
+      "baslik": "Güvenilir bilgiye ulaşma ve doğrulama",
+      "metin": "Sağlık bilgisi ararken önce kimden geldiğine bak: Sağlık Bakanlığı, üniversite hastaneleri ve uzman hekimler güvenilir kaynaklardır. Mucize iddiaları taşıyan sosyal medya paylaşımlarına şüpheyle yaklaş. Bir bilgiyi en az iki bağımsız ve güvenilir kaynakta kontrol ederek doğrula; bulduğun bilgiyi kaynağıyla birlikte kaydet."
+     }
+    ]
+   },
+   {
+    "id": "s7u3k4",
+    "baslik": "Solunum Sistemi",
+    "kodlar": [
+     "FB.7.3.6",
+     "FB.7.3.7"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Solunum sisteminin görevi",
+      "metin": "Hücrelerimizin enerji elde etmesi için oksijene ihtiyacı vardır. Enerji üretilirken karbon dioksit oluşur ve bu gazın vücuttan atılması gerekir. **Solunum sistemi**, vücuda oksijen alır ve karbon dioksiti dışarı verir. Bu gaz alışverişi akciğerlerde olur; oksijen kana, karbon dioksit havaya geçer.",
+      "gorsel": {
+       "dosya": "s7u3k4-e6c.jpg",
+       "alt": "Ormanda derin nefes alan genç"
+      }
+     },
+     {
+      "baslik": "Hava yolu",
+      "metin": "Havanın izlediği yol:\n- **Burun:** Havayı süzer, ısıtır ve nemlendirir.\n- **Yutak:** Hava ve besinin ortak yoludur.\n- **Gırtlak:** Ses tellerini içerir. Yutkunurken gırtlak kapağı soluk borusunu kapatır.\n- **Soluk borusu:** Kıkırdak halkalarla açık tutulur; iç yüzeyindeki titrek tüyler ve mukus tozu tutar.\n- **Bronşlar ve bronşçuklar:** Soluk borusu ikiye ayrılarak akciğerlere girer, dallanarak küçülür.\n- **Akciğerler:** Gaz alışverişinin yapıldığı organlardır.",
+      "gorsel": {
+       "dosya": "s7u3k4-organlar.jpg",
+       "alt": "Solunum sistemi organları"
+      }
+     },
+     {
+      "baslik": "Alveoller ve gaz alışverişi",
+      "metin": "Bronşçukların uçlarında milyonlarca küçük hava kesesi bulunur; bunlara **alveol** denir. Alveolleri çevreleyen kılcal damarlarla alveol arasında gaz alışverişi olur. Oksijen alveolden kana, karbon dioksit kandan alveole **difüzyon** yoluyla (çok olan yerden az olan yere) geçer. Çok sayıda alveol, gaz alışverişi için geniş bir yüzey sağlar.",
+      "gorsel": {
+       "dosya": "s7u3k4-alveol.jpg",
+       "alt": "Alveolde gaz alışverişi"
+      }
+     },
+     {
+      "baslik": "Soluk alma ve verme",
+      "metin": "Akciğerlerde kas yoktur; hava hareketini **diyafram** ve **kaburga kasları** sağlar.\n- **Soluk alma:** Diyafram kasılıp düzleşir, kaburgalar yukarı ve öne hareket eder. Göğüs boşluğu genişler, basınç düşer ve hava içeri girer.\n- **Soluk verme:** Diyafram gevşeyip yukarı çıkar, kaburgalar aşağı iner. Göğüs boşluğu daralır ve hava dışarı çıkar.",
+      "gorsel": {
+       "dosya": "s7u3k4-oz3.svg",
+       "alt": "Soluk almada diyaframın kasılıp düzleşmesi ve kaburgaların yukarı-öne hareketiyle göğüs boşluğunun genişlemesini; soluk vermede ise diyaframın gevşeyip yukarı çıkmasıyla göğüs boşluğunun daralmasını gösteren şema."
+      }
+     },
+     {
+      "baslik": "Alınan ve verilen hava",
+      "metin": "Soluduğumuz havanın yaklaşık %21'i oksijen, %0,04'ü karbon dioksittir. Verdiğimiz havada ise yaklaşık %16 oksijen ve %4 karbon dioksit vardır. Yani verilen havada da oksijen bulunur; alınan oksijenin yalnızca bir kısmı kullanılır. Verilen hava nemlidir; soğuk bir yüzeye üflersek buğu oluşur.",
+      "gorsel": {
+       "dosya": "s7u3k4-e6d.jpg",
+       "alt": "Soğuk havada nefesi buhar olarak görünen çocuk"
+      }
+     },
+     {
+      "baslik": "Solunum sağlığı",
+      "metin": "Solunum sistemini korumak için:\n- Sigara içme ve sigara dumanı olan ortamlardan uzak dur.\n- Kapalı ortamları sık sık havalandır.\n- Kirli havada maske kullan; soğuk algınlığı olanlar öksürürken ağızlarını kapatsın.\n- Düzenli spor yap, derin ve düzenli nefes al.\n- Şüpheli belirtilerde (uzun süren öksürük, nefes darlığı) doktora başvur.",
+      "gorsel": {
+       "dosya": "s7u3k4-park.jpg",
+       "alt": "Parkta temiz havada koşan çocuk"
+      }
+     },
+     {
+      "baslik": "Burun ve soluk borusundaki koruyucular",
+      "metin": "Burundaki kıllar ve mukus havayı süzer, ısıtır ve nemlendirir; soluk borusundaki tüycükler tozları dışarı atar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u3k4-F2.jpg",
+       "alt": "Burun ve soluk borusundaki koruyucular"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u3k5",
+    "baslik": "Boşaltım Sistemi",
+    "kodlar": [
+     "FB.7.3.8",
+     "FB.7.3.9"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Boşaltım nedir?",
+      "metin": "Hücreler çalışırken zararlı veya fazla maddeler oluşur: üre, karbon dioksit, fazla su ve tuz gibi. Bu maddelerin vücuttan uzaklaştırılmasına **boşaltım** denir. Dışkı sindirimin artığıdır; boşaltım ürünü değildir.",
+      "gorsel": {
+       "dosya": "s7u3k5-f6d.jpg",
+       "alt": "Böbrek, üreter ve idrar kesesi"
+      }
+     },
+     {
+      "baslik": "Boşaltıma katılan organlar",
+      "metin": "Boşaltımın ana organları **böbreklerdir**. Ancak başka organlar da boşaltıma katkıda bulunur:\n- **Böbrek:** Kanı süzerek idrar oluşturur.\n- **Akciğer:** Karbon dioksiti ve su buharını dışarı verir.\n- **Deri:** Ter bezleriyle su, tuz ve az miktarda üre atar; aynı zamanda vücut sıcaklığının dengelenmesine yardım eder.",
+      "gorsel": {
+       "dosya": "s7u3k5-e7c.jpg",
+       "alt": "Boşaltıma katılan organlar: deri, akciğer, böbrek"
+      }
+     },
+     {
+      "baslik": "İdrar yolları",
+      "metin": "Boşaltım sistemi şunlardan oluşur:\n- **Böbrekler:** Kanı süzen iki fasulye şeklinde organdır; karın boşluğunun arka bölümündedir.\n- **Üreter (idrar borusu):** İdrarı böbrekten mesaneye taşır.\n- **Mesane (idrar torbası):** İdrarı geçici olarak depolar.\n- **İdrar kanalı:** İdrarı vücut dışına atar.\nBöbreğe kan getiren böbrek atardamarı, kanı süzülmüş olarak taşıyan böbrek toplardamarı da bu sistemle birlikte çalışır.",
+      "gorsel": {
+       "dosya": "s7u3k5-organlar.jpg",
+       "alt": "Boşaltım sistemi organları"
+      }
+     },
+     {
+      "baslik": "Böbrekte süzme",
+      "metin": "Böbreklerde **nefron** adı verilen milyonlarca küçük süzme birimi vardır. Kan süzülürken üre, fazla su ve tuz süzüntüye geçer; glikoz ve vücut için gerekli maddeler ise kana geri alınır. Geriye kalan sıvı **idrar** olarak toplanır. Böylece böbrek hem atıkları uzaklaştırır hem de vücudun su ve tuz dengesini ayarlar.",
+      "gorsel": {
+       "dosya": "s7u3k5-bobrek.jpg",
+       "alt": "Böbreğin boyuna kesiti"
+      }
+     },
+     {
+      "baslik": "Su dengesi",
+      "metin": "Vücut su kaybını terleme, solunum ve idrarla yapar. Sıcak havada veya sporda çok terleyen kişilerde idrar miktarı azalır ve koyulaşır. Bol su içen kişide ise idrar daha seyrek ve açık renkli olur. Böbrek, suyu vücudun ihtiyacına göre tutar veya atar.",
+      "gorsel": {
+       "dosya": "s7u3k5-e7d.jpg",
+       "alt": "Sıcakta terleyip su içen çocuk"
+      }
+     },
+     {
+      "baslik": "Boşaltım sisteminin sağlığı",
+      "metin": "Böbrekleri korumak için:\n- Gün içinde yeterli su iç.\n- Tuzu ve işlenmiş gıdaları ölçülü tüket.\n- İdrarı uzun süre tutma; tuvalet hijyenine dikkat et.\n- Doktor önerisi olmadan ağrı kesici ve ilaç kullanma.\n- Sigara ve alkolden uzak dur.\n- Şüpheli belirtilerde (idrarda kan, ağrı, yanma) doktora başvur.\nBöbrek yetmezliğinde **diyaliz** makinesi kanın süzülmesi görevini üstlenir. Tek böbrekle de sağlıklı yaşanabilir.",
+      "gorsel": {
+       "dosya": "s7u3k5-su.jpg",
+       "alt": "Su içen çocuk"
+      }
+     },
+     {
+      "baslik": "Atık maddeleri atan organlar",
+      "metin": "Akciğerler karbondioksit ve su buharını, deri teri, böbrekler idrarı vücuttan atar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u3k5-F1.jpg",
+       "alt": "Atık maddeleri atan organlar"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s7u4",
+  "sira": 4,
+  "baslik": "Işığın Kırılması ve Mercekler",
+  "emoji": "🔍",
+  "konular": [
+   {
+    "id": "s7u4k1",
+    "baslik": "Işığın Kırılması",
+    "kodlar": [
+     "FB.7.4.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Işık nasıl yayılır?",
+      "metin": "Işık, aynı ortamda düz bir doğru boyunca yayılır. Işığın ilerlediği yolu gösteren çizgiye **ışın** denir. Hava, su ve cam gibi şeffaf maddelere **ortam** diyoruz. Işık, bir ortamdan başka bir ortama geçtiğinde yolunu değiştirebilir.",
+      "gorsel": {
+       "dosya": "s7u4k1-pencere.jpg",
+       "alt": "Pencereden düz çizgiler hâlinde giren ışık"
+      }
+     },
+     {
+      "baslik": "Kırılma nedir?",
+      "metin": "Işığın bir ortamdan başka bir ortama geçerken **yön değiştirmesine kırılma** denir. Kırılmanın nedeni, ışığın ortamlarda farklı hızlarla ilerlemesidir. Işığın yoğun ortamda hızı azalır. Kırılmayı anlatırken şu terimleri kullanırız: ortamları ayıran **yüzey**, yüzeye dik çizilen **normal**, normal ile gelen ışın arasındaki **geliş açısı**, normal ile kırılan ışın arasındaki **kırılma açısı**.",
+      "gorsel": {
+       "dosya": "s7u4k1-oz1.svg",
+       "alt": "Işık ışınının az yoğun hava ortamından çok yoğun su ortamına geçerken normale yaklaşarak kırılmasını; yüzey, normal, geliş açısı ve kırılma açısı etiketleriyle gösteren ışın şeması."
+      }
+     },
+     {
+      "baslik": "Az yoğun ve çok yoğun ortam",
+      "metin": "Işık için hava, suya göre daha az yoğun; su ise cama göre daha az yoğun bir ortamdır. Kırılmanın yönü ışığın hangi ortamdan hangisine geçtiğine bağlıdır:\n- **Az yoğun ortamdan çok yoğun ortama** (hava -> su) geçerken ışın **normale yaklaşır**.\n- **Çok yoğun ortamdan az yoğun ortama** (su -> hava) geçerken ışın **normalden uzaklaşır**.\n- Işık yüzeye **dik (normal boyunca)** gelirse yön değiştirmez, kırılmadan devam eder.\n- Işık aynı ortamda ilerlerken kırılmaz.",
+      "gorsel": {
+       "dosya": "s7u4k1-oz2.svg",
+       "alt": "Az yoğun ortamdan çok yoğun ortama geçerken ışının normale yaklaştığını, çok yoğun ortamdan az yoğun ortama geçerken normalden uzaklaştığını, dik gelince kırılmadığını gösteren üçlü şema."
+      }
+     },
+     {
+      "baslik": "Günlük hayatta kırılma",
+      "metin": "- Su dolu bardağa daldırılan kalem, su yüzeyinde kırık görünür.\n- Havuzun tabanı olduğundan daha sığ görünür.\n- Gölde bir balık gerçek yerinden daha yüzeye yakın görünür.\n- Camdan bardağın içindeki pipet yukarıdan eğik görünür.\nBu görüntüler, cisimden gelen ışınların sudan havaya geçerken kırılmasından kaynaklanır. Gözümüz ışının geldiği yönde uzantıdaki yerde cismi görür.",
+      "gorsel": {
+       "dosya": "s7u4k1-kalem.jpg",
+       "alt": "Su dolu bardakta kırık görünen kalem"
+      }
+     },
+     {
+      "baslik": "Kırılma ve yansıma farkı",
+      "metin": "Yansımada ışık, bir yüzeye çarpıp aynı ortama geri döner. Kırılmada ise ışık yeni ortama geçer ve yönünü değiştirir. Aynada gördüğümüz görüntü yansıma ile, bardakta kırık görünen kalem ise kırılma ile oluşur.",
+      "gorsel": {
+       "dosya": "s7u4k1-yansimakirilma.jpg",
+       "alt": "Aynada yansıma ve suya geçerken kırılma"
+      }
+     },
+     {
+      "baslik": "Kırılma ve gökkuşağı",
+      "metin": "Gökkuşağı, güneş ışığının yağmur damlalarında kırılması ve renklerine ayrılmasıyla oluşur. Beyaz ışık birçok renkten oluşur ve her rengin kırılma miktarı biraz farklıdır.",
+      "gorsel": {
+       "dosya": "s7u4k1-prizma.jpg",
+       "alt": "Prizmada renklere ayrılan beyaz ışık"
+      }
+     },
+     {
+      "baslik": "Havuz derin görünür mü sığ mı?",
+      "metin": "Işık sudan havaya geçerken kırıldığı için havuz tabanı olduğundan daha yakın, havuz daha sığ görünür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u4k1-F1.jpg",
+       "alt": "Havuz derin görünür mü sığ mı?"
+      }
+     },
+     {
+      "baslik": "Kırılmanın gözlendiği durumlar",
+      "metin": "Işık farklı ortamlara geçerken kırılır. Pipetin kırık görünmesi ve serap kırılmaya örnektir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u4k1-F2.jpg",
+       "alt": "Kırılmanın gözlendiği durumlar"
+      }
+     },
+     {
+      "baslik": "Normal doğrultusu",
+      "metin": "Işık az yoğun ortamdan çok yoğun ortama geçerken normale yaklaşarak kırılır. Dik gelen ışın kırılmadan geçer.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u4k1-F3.jpg",
+       "alt": "Normal doğrultusu"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u4k2",
+    "baslik": "Mercekler",
+    "kodlar": [
+     "FB.7.4.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Mercek nedir?",
+      "metin": "Mercek, ışığı kırarak geçiren, yüzeyi eğri (küresel) şeffaf bir cisimdir. Genellikle cam veya plastikten yapılır. Işık merceğe girerken ve çıkarken kırıldığı için ışınların yolu değişir.",
+      "gorsel": {
+       "dosya": "s7u4k2-cesitler.jpg",
+       "alt": "İnce kenarlı ve kalın kenarlı mercek"
+      }
+     },
+     {
+      "baslik": "Mercek çeşitleri",
+      "metin": "Mercekler kenar ve orta kalınlığına göre ikiye ayrılır:\n- **İnce kenarlı (yakınsak) mercek:** Ortası kenarlarından kalındır. Kendisine paralel gelen ışınları bir noktada toplar.\n- **Kalın kenarlı (ıraksak) mercek:** Ortası kenarlarından incedir. Kendisine paralel gelen ışınları dağıtır.",
+      "gorsel": {
+       "dosya": "s7u4k2-oz1.svg",
+       "alt": "İnce kenarlı merceğin paralel gelen ışınları bir noktada topladığını, kalın kenarlı merceğin ise paralel gelen ışınları dağıttığını gösteren karşılaştırma şeması."
+      }
+     },
+     {
+      "baslik": "Merceğin kısımları",
+      "metin": "Merceğin ortasından geçen ve ona dik olan doğruya **asal eksen** denir. Asal eksenin merceği kestiği noktaya **optik merkez** denir. Optik merkezden geçen ışın kırılmadan doğrultusunu korur. İnce kenarlı mercekte asal eksene paralel gelen ışınlar merceğin diğer yanında **odak noktasında** toplanır. Odak noktası ile optik merkez arasındaki uzaklığa **odak uzaklığı** denir. Kalın kenarlı mercekte paralel ışınlar dağılır; bu ışınların geriye uzantıları mercek önündeki bir noktada kesişir.",
+      "gorsel": {
+       "dosya": "s7u4k2-oz2.svg",
+       "alt": "Merceğin asal ekseni, optik merkezi, odak noktası ve odak uzaklığını gösteren ışın çizimi."
+      }
+     },
+     {
+      "baslik": "Mercek çeşitlerini nasıl ayırt ederiz?",
+      "metin": "- **Şekline bakarak:** Ortası kalınsa ince kenarlıdır, ortası inceyse kalın kenarlıdır.\n- **Işık demetiyle:** Paralel ışınları bir noktada topluyorsa ince kenarlı, dağıtıyorsa kalın kenarlıdır. Bunun için güneş ışığı yerine el feneri ve yarıklı karton kullanılmalıdır.\n- **Görüntüye bakarak:** Yazıya yakın tutulduğunda yazıyı büyütüyorsa ince kenarlı, küçültüyorsa kalın kenarlıdır.",
+      "gorsel": {
+       "dosya": "s7u4k2-toplardagitir.jpg",
+       "alt": "İnce kenarlı mercek toplar, kalın kenarlı dağıtır"
+      }
+     },
+     {
+      "baslik": "Işığı daha çok kıran mercek",
+      "metin": "Merceğin yüzeyi ne kadar bombeli ise ışığı o kadar çok kırar; odak uzaklığı da o kadar kısa olur. Daha kısa odak uzaklığına sahip ince kenarlı mercek, ışığı daha yakın bir noktada toplar.",
+      "gorsel": {
+       "dosya": "s7u4k2-siskin.jpg",
+       "alt": "Şişkin mercek ışığı daha yakında toplar"
+      }
+     },
+     {
+      "baslik": "Mercek bilgisinin sınırları",
+      "metin": "Bu ünitede mercekleri ışığı toplayan ya da dağıtan cisimler olarak inceliyoruz. Görüntü oluşumunun ayrıntıları ileriki sınıflarda ele alınacaktır. Mercek deneylerinde güneş ışığını bir noktaya odaklayıp kâğıt yakmak gibi tehlikeli denemeler yapılmaz.",
+      "gorsel": {
+       "dosya": "s7u4k2-g4d.jpg",
+       "alt": "Mercekle güneş ışığını kâğıda toplamak kâğıdı tutuşturabilir: tehlikeli"
+      }
+     },
+     {
+      "baslik": "İnce kenarlı mercek ışığı toplar",
+      "metin": "İnce kenarlı mercekler paralel ışınları kırarak odak noktasında toplar; bu yüzden yakınsak mercek de denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u4k2-F1.jpg",
+       "alt": "İnce kenarlı mercek ışığı toplar"
+      }
+     },
+     {
+      "baslik": "Kalın kenarlı mercek ışığı dağıtır",
+      "metin": "Kalın kenarlı mercekler paralel ışınları kırarak dağıtır; bu yüzden ıraksak mercek de denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u4k2-F2.jpg",
+       "alt": "Kalın kenarlı mercek ışığı dağıtır"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u4k3",
+    "baslik": "Merceklerin Günlük Hayattaki Kullanım Alanları",
+    "kodlar": [
+     "FB.7.4.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Mercekler hayatımızın içinde",
+      "metin": "Mercekler birçok araçta bulunur: büyüteç, gözlük, mikroskop, teleskop, dürbün, fotoğraf makinesi, projeksiyon ve kapı dürbünü gibi. Her araçta kullanılan mercek çeşidi, aracın amacına göre seçilir.",
+      "gorsel": {
+       "dosya": "s7u4k3-buyutec.jpg",
+       "alt": "Büyüteçle yazıyı büyütme"
+      }
+     },
+     {
+      "baslik": "Büyüteç, mikroskop ve teleskop",
+      "metin": "- **Büyüteç:** İnce kenarlı bir mercektir; yakın cisimleri büyük gösterir.\n- **Mikroskop:** Gözle görülemeyen çok küçük cisimleri incelemek için kullanılır; ince kenarlı mercekler içerir.\n- **Teleskop:** Uzaktaki gök cisimlerini incelemek için kullanılır; ince kenarlı mercekler içerir.\n- **Dürbün:** Uzaktaki cisimleri yakınmış gibi göstermek için kullanılır.",
+      "gorsel": {
+       "dosya": "s7u4k3-mikroskop.jpg",
+       "alt": "Mikroskop ve teleskop"
+      }
+     },
+     {
+      "baslik": "Fotoğraf makinesi ve göz",
+      "metin": "Fotoğraf makinesinde ince kenarlı bir mercek, ışığı toplayarak görüntüyü makinenin içindeki yüzeye (sensöre) düşürür. Gözümüzdeki göz merceği de ince kenarlı bir mercek gibi çalışır ve görüntüyü gözün arkasındaki **ağ tabakaya (retina)** düşürür. Bu yüzden fotoğraf makinesi ile göz arasında benzerlik kurulur.",
+      "gorsel": {
+       "dosya": "s7u4k3-oz2.svg",
+       "alt": "Fotoğraf makinesinde ince kenarlı merceğin ışığı sensöre, gözde ise göz merceğinin ışığı ağ tabakaya (retina) düşürmesini karşılaştıran şema."
+      }
+     },
+     {
+      "baslik": "Gözlükler",
+      "metin": "- **Miyop:** Uzaktaki cisimleri net göremeyen kişilerin kullandığı gözlük camları **kalın kenarlı** mercektir.\n- **Hipermetrop:** Yakındaki cisimleri net göremeyen kişilerin kullandığı gözlük camları **ince kenarlı** mercektir.\nGözlük camları doktor kontrolünde, kişinin görme kusuruna göre belirlenir.",
+      "gorsel": {
+       "dosya": "s7u4k3-gozluk.jpg",
+       "alt": "Gözlük takan öğrenci"
+      }
+     },
+     {
+      "baslik": "Kalın kenarlı mercek kullanan araçlar",
+      "metin": "Kapı dürbünü, güvenlik için dışarıyı geniş bir alanda ve küçük görmeyi sağlayan bir araçtır; kalın kenarlı mercek içerir. Miyop gözlükleri de kalın kenarlı mercek kullanır.",
+      "gorsel": {
+       "dosya": "s7u4k3-durbun.jpg",
+       "alt": "Kapı dürbünü"
+      }
+     },
+     {
+      "baslik": "Kullanım alanlarını sınıflandırma",
+      "metin": "Mercek kullanan araçları iki gruba ayırabiliriz:\n- **İnce kenarlı mercek kullananlar:** büyüteç, mikroskop, teleskop, fotoğraf makinesi, hipermetrop gözlüğü.\n- **Kalın kenarlı mercek kullananlar:** kapı dürbünü, miyop gözlüğü.\nTeleskop veya dürbünle asla Güneş'e doğrudan bakılmamalıdır; göz kalıcı biçimde zarar görebilir.",
+      "gorsel": {
+       "dosya": "s7u4k3-oz5.svg",
+       "alt": "Merceklerin kullanım alanlarını ince kenarlı (büyüteç, mikroskop, teleskop, fotoğraf makinesi, hipermetrop gözlüğü) ve kalın kenarlı (kapı dürbünü, miyop gözlüğü) olarak iki gruba ayıran şema."
+      }
+     },
+     {
+      "baslik": "Miyop ve hipermetrop göz",
+      "metin": "Miyop gözde görüntü ağ tabakanın önüne düşer, kalın kenarlı mercekle düzeltilir. Hipermetrop gözde arkasına düşer, ince kenarlı mercekle düzeltilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u4k3-F1.jpg",
+       "alt": "Miyop ve hipermetrop göz"
+      }
+     },
+     {
+      "baslik": "Mercekli araçlar",
+      "metin": "Büyüteç, dürbün, projeksiyon cihazı ve fotoğraf makinesi ince kenarlı mercekler kullanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u4k3-F2.jpg",
+       "alt": "Mercekli araçlar"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s7u5",
+  "sira": 5,
+  "baslik": "Maddenin Doğasına Yolculuk",
+  "emoji": "⚛️",
+  "konular": [
+   {
+    "id": "s7u5k1",
+    "baslik": "Maddenin Tanecikli Yapısı",
+    "kodlar": [
+     "FB.7.5.1",
+     "FB.7.5.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Madde taneciklerden oluşur",
+      "metin": "Etrafımızdaki her şey maddedir ve madde çok küçük taneciklerden oluşur. Maddeyi oluşturan bu taneciklerin en küçük yapı taşlarından biri **atomdur**. Atomlar o kadar küçüktür ki ışık mikroskobuyla bile göremeyiz; bu yüzden bilim insanları atomu **modeller** yardımıyla anlatır.",
+      "gorsel": {
+       "dosya": "s7u5k1-tanecik.jpg",
+       "alt": "Katı, sıvı ve gazda tanecik dizilişi"
+      }
+     },
+     {
+      "baslik": "Atomun temel parçacıkları",
+      "metin": "Atomda üç temel parçacık vardır:\n- **Proton (+):** Çekirdekte bulunur, pozitif yüklüdür.\n- **Nötron (nötr):** Çekirdekte bulunur, yüksüzdür.\n- **Elektron (−):** Çekirdeğin çevresinde bulunur, negatif yüklüdür.\nProton ve nötron atomun merkezindeki küçük ve yoğun **çekirdeği** oluşturur.",
+      "gorsel": {
+       "dosya": "s7u5k1-oz1.svg",
+       "alt": "Atomun merkezindeki çekirdekte pozitif yüklü proton (+) ve yüksüz nötronların, çekirdeğin çevresinde ise negatif yüklü elektronların (-) bulunduğunu gösteren şema."
+      }
+     },
+     {
+      "baslik": "Nötr atom ve parçacıklar arası ilişki",
+      "metin": "Bir atomda proton sayısı elektron sayısına eşitse pozitif ve negatif yükler birbirini dengeler; bu atoma **nötr atom** denir. Proton sayısı atomun kimliğidir: proton sayısı aynı olan atomlar aynı elementin atomudur. Örneğin 6 protonlu her atom karbon atomudur. Atomdaki elektron sayısı değişirse atom yüklü hâle gelir (iyon).",
+      "gorsel": {
+       "dosya": "s7u5k1-atom.jpg",
+       "alt": "Çekirdek ve elektronlarıyla atom modeli"
+      }
+     },
+     {
+      "baslik": "Atom modelleri zamanla değişti",
+      "metin": "Atomla ilgili bilgimiz bir anda ortaya çıkmadı; yeni kanıtlar bulundukça model geliştirildi.\n- **Dalton:** Atom, içi dolu ve bölünemeyen küredir.\n- **Thomson:** Atom, içine elektronların gömüldüğü pozitif bir kütledir (üzümlü kek benzetmesi).\n- **Rutherford:** Pozitif yük merkezde küçük bir çekirdekte toplanmıştır; atomun büyük kısmı boşluktur.\n- **Bohr:** Elektronlar çekirdek çevresinde belirli enerji düzeylerinde (katmanlarda) bulunur.\n- **Modern model:** Elektronların yeri tam bilinemez; bulunma olasılığının yüksek olduğu bölgeye elektron bulutu denir.",
+      "gorsel": {
+       "dosya": "s7u5k1-oz3.svg",
+       "alt": "Atom modellerinin tarihsel gelişimini gösteren şema: Dalton (dolu küre), Thomson (üzümlü kek), Rutherford (çekirdek ve boşluk), Bohr (katmanlar) ve Modern model (elektron bulutu)."
+      }
+     },
+     {
+      "baslik": "Bilim yeni kanıtlarla gelişir",
+      "metin": "Bir modelin değişmesi öncekinin 'saçma' olduğunu göstermez. Her model, o dönemdeki kanıtları açıklayan en iyi fikirdi. Yeni deneyler yapılınca model yenilendi. Bilimsel bilgi kanıta dayanır ve gerektiğinde değişebilir. Bilgi toplarken kaynağın güncel ve güvenilir olup olmadığını kontrol etmek önemlidir.",
+      "gorsel": {
+       "dosya": "s7u5k1-bilim.jpg",
+       "alt": "Mikroskopla gözlem yapan bilim insanı"
+      }
+     },
+     {
+      "baslik": "Atom modellerinin gelişimi",
+      "metin": "Atom modelleri yeni deney sonuçlarıyla değişmiştir. Bu, bilginin yeni kanıtlarla gelişebildiğini gösterir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k1-F1.jpg",
+       "alt": "Atom modellerinin gelişimi"
+      }
+     },
+     {
+      "baslik": "Elektron bulutu modeli",
+      "metin": "Günümüz modelinde elektronların yeri kesin bilinmez; bulunma olasılıklarının yüksek olduğu bölgelere elektron bulutu denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k1-F2.jpg",
+       "alt": "Elektron bulutu modeli"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u5k2",
+    "baslik": "Saf Maddeler",
+    "kodlar": [
+     "FB.7.5.3",
+     "FB.7.5.4",
+     "FB.7.5.5",
+     "FB.7.5.6",
+     "FB.7.5.7"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Molekül nedir?",
+      "metin": "Atomlar tek başına veya birbirine bağlanarak bulunur. Aynı ya da farklı atomların bir araya gelmesiyle oluşan, birlikte hareket eden yapıya **molekül** denir. Örneğin oksijen gazı iki oksijen atomundan (O₂), su ise iki hidrojen ve bir oksijen atomundan (H₂O) oluşan moleküldür. Moleküller modellerle (bilye, hamur, kürdan) gösterilebilir; yeni kanıt bulunursa model değiştirilir.",
+      "gorsel": {
+       "dosya": "s7u5k2-sumolekul.jpg",
+       "alt": "Top-çubuk modeliyle su molekülü"
+      }
+     },
+     {
+      "baslik": "Saf madde: element ve bileşik",
+      "metin": "Tek cins taneciklerden oluşan, içindeki taneciklerin hepsi aynı olan maddelere **saf madde** denir. Saf maddeler ikiye ayrılır:\n- **Element:** Yalnız bir cins atomdan oluşur (He, O₂, N₂, Fe gibi).\n- **Bileşik:** İki veya daha fazla farklı element atomunun belirli sayı oranlarıyla birleşmesiyle oluşur (H₂O, CO₂, NaCl, NH₃ gibi).\nBileşiğin özellikleri, onu oluşturan elementlerin özelliklerinden farklıdır.",
+      "gorsel": {
+       "dosya": "s7u5k2-molekuller.jpg",
+       "alt": "Element molekülü ve bileşik molekülü"
+      }
+     },
+     {
+      "baslik": "İlk 18 element ve sembolleri",
+      "metin": "Her elementin evrensel bir sembolü vardır; ilk harf büyük, varsa ikinci harf küçük yazılır. İlk 18 element: **H** hidrojen, **He** helyum, **Li** lityum, **Be** berilyum, **B** bor, **C** karbon, **N** azot, **O** oksijen, **F** flor, **Ne** neon, **Na** sodyum, **Mg** magnezyum, **Al** alüminyum, **Si** silisyum, **P** fosfor, **S** kükürt, **Cl** klor, **Ar** argon. Ezberlemek için kartlar, eşleştirme oyunları ve kodlama (kısa cümleler) kullanılabilir.",
+      "gorsel": {
+       "dosya": "s7u5k2-elementler.jpg",
+       "alt": "Alüminyum, bakır, kükürt ve demir"
+      }
+     },
+     {
+      "baslik": "Periyodik tablo: grup ve periyot",
+      "metin": "Periyodik tabloda elementler proton sayısına göre sıralanır. Yatay satırlara **periyot**, dikey sütunlara **grup** denir. Aynı gruptaki elementlerin birçok özelliği birbirine benzer; örneğin He, Ne ve Ar 18. grupta bulunur ve diğer elementlerle çok az tepkime verir (soygaz). Aynı periyottaki elementler ise yan yana sıralanır ve özellikleri soldan sağa doğru kademeli olarak değişir. İlk 18 elementin 1. periyotta 2, 2. periyotta 8, 3. periyotta 8 elementi vardır.",
+      "gorsel": {
+       "dosya": "s7u5k2-oz3.svg",
+       "alt": "İlk 18 elementin periyodik tablodaki 3 periyot (yatay satır) ve gruplar (dikey sütunlar) hâlindeki yerleşimini gösteren şema."
+      }
+     },
+     {
+      "baslik": "Bileşik formülü nasıl okunur?",
+      "metin": "Formül, bileşiğin hangi elementlerden ve kaç atomdan oluştuğunu gösterir. Sembolün sağ alt köşesindeki sayı o elementin atom sayısını verir; sayı yoksa 1 atom vardır. Örnekler:\n- **H₂O** (su): 2 hidrojen + 1 oksijen\n- **CO₂** (karbon dioksit): 1 karbon + 2 oksijen\n- **NaCl** (sofra tuzu): 1 sodyum + 1 klor\n- **NH₃** (amonyak): 1 azot + 3 hidrojen\n- **CH₄** (metan): 1 karbon + 4 hidrojen\n- **HCl** (hidrojen klorür): 1 hidrojen + 1 klor",
+      "gorsel": {
+       "dosya": "s7u5k2-formul.jpg",
+       "alt": "H2O ve CO2 molekül modelleri"
+      }
+     },
+     {
+      "baslik": "Günlük hayatta saf maddeler",
+      "metin": "Soluduğumuz oksijen (element), balonlarda kullanılan helyum (element), içtiğimiz saf su (bileşik), sofra tuzu (bileşik) ve doğal gazın ana bileşeni metan (bileşik) birer saf maddedir. Çevremizdeki maddeleri incelerken önce saf madde mi karışım mı olduğuna, sonra element mi bileşik mi olduğuna bakılır.",
+      "gorsel": {
+       "dosya": "s7u5k2-safmadde.jpg",
+       "alt": "Altın yüzük, tuz, saf su ve şeker"
+      }
+     },
+     {
+      "baslik": "Atom ve molekül",
+      "metin": "Aynı tür atomlardan oluşan moleküller element molekülü, farklı tür atomlardan oluşanlar bileşik molekülüdür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k2-F1.jpg",
+       "alt": "Atom ve molekül"
+      }
+     },
+     {
+      "baslik": "Element mi bileşik mi?",
+      "metin": "Tek tür atom içeren saf madde elementtir; farklı atomların belirli oranda birleşmesiyle bileşik oluşur. Birleşmeden bir arada bulunan maddeler karışımdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k2-F2.jpg",
+       "alt": "Element mi bileşik mi?"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u5k3",
+    "baslik": "Karışımlar",
+    "kodlar": [
+     "FB.7.5.8",
+     "FB.7.5.9"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Karışım nedir?",
+      "metin": "Birden fazla maddenin kimliklerini kaybetmeden bir araya gelmesiyle oluşan yapıya **karışım** denir. Karışımı oluşturan maddeler kendi özelliklerini korur ve belirli bir oranda olmak zorunda değildir. Salata, çorba, hava, deniz suyu ve kolalı su birer karışımdır.",
+      "gorsel": {
+       "dosya": "s7u5k3-a12a.jpg",
+       "alt": "Meyve salatası bir karışımdır"
+      }
+     },
+     {
+      "baslik": "Homojen karışımlar",
+      "metin": "Her yerinde aynı görünüme ve özelliğe sahip karışımlara **homojen karışım** veya **çözelti** denir. Gözle bakıldığında tek madde gibi görünür. Tuzlu su, şekerli su, hava ve alaşımlar (bronz, çelik) bu gruptadır. Berrak olması bir karışımın saf madde olduğunu göstermez; tuzlu su berrak görünür ama bir karışımdır.",
+      "gorsel": {
+       "dosya": "s7u5k3-oz1.svg",
+       "alt": "Homojen karışımda (tuzlu su) taneciklerin her yere eşit dağılıp tek görünüm verdiğini, heterojen karışımda (zeytinyağı-su) ise bileşenlerin ayrı görüldüğünü karşılaştıran şema."
+      }
+     },
+     {
+      "baslik": "Heterojen karışımlar",
+      "metin": "Her yerinde aynı görünüme sahip olmayan, bileşenlerinin ayrı ayrı seçilebildiği karışımlara **heterojen karışım** denir. Çamurlu su, zeytinyağı-su karışımı, salata ve kum-su karışımı heterojendir. Bu karışımlarda bileşenler bir süre sonra ayrılabilir.",
+      "gorsel": {
+       "dosya": "s7u5k3-a12b.jpg",
+       "alt": "Su-yağ ve su-kum: heterojen karışımlar"
+      }
+     },
+     {
+      "baslik": "Çözünme ve çözünme hızı",
+      "metin": "Bir maddenin başka bir maddenin içinde gözle seçilemeyecek kadar küçük parçacıklara ayrılarak dağılmasına **çözünme** denir. Çözünen madde (şeker) ile onu çözen madde (su) bir çözelti oluşturur. Çözünmenin ne kadar hızlı olduğuna **çözünme hızı** denir.",
+      "gorsel": {
+       "dosya": "s7u5k3-a12c.jpg",
+       "alt": "Suda çözünen şeker"
+      }
+     },
+     {
+      "baslik": "Çözünme hızını etkileyen faktörler",
+      "metin": "Çözünme hızı şu faktörlerle değişir:\n- **Sıcaklık:** Çözücünün sıcaklığı arttıkça çözünme genellikle hızlanır.\n- **Karıştırma:** Karıştırmak çözünen madde ile çözücünün temasını yeniler ve çözünmeyi hızlandırır.\n- **Temas yüzeyi:** Çözünen madde ne kadar küçük parçalara ayrılırsa (toz hâline gelirse) çözücü ile temas yüzeyi artar ve çözünme hızlanır.",
+      "gorsel": {
+       "dosya": "s7u5k3-a13d.jpg",
+       "alt": "Toz şeker ve küp şekerin çözünmesi"
+      }
+     },
+     {
+      "baslik": "Hipotez kurma ve kontrollü deney",
+      "metin": "Bilimsel hipotez, test edilebilir ve neden-sonuç içeren bir tahmindir: 'Su sıcaklığı arttıkça şeker daha kısa sürede çözünür.' Bu hipotezi sınamak için yalnızca bir faktör (bağımsız değişken) değiştirilir, diğerleri (su ve şeker miktarı, karıştırma, şekerin parça büyüklüğü) sabit tutulur.",
+      "gorsel": {
+       "dosya": "s7u5k3-a12d.jpg",
+       "alt": "Sıcak ve soğuk suda şekerin çözünmesi deneyi"
+      }
+     },
+     {
+      "baslik": "Çözelti, süspansiyon ve emülsiyon",
+      "metin": "Çözeltiler homojendir. Katının sıvıda dağıldığı süspansiyon ve sıvının sıvıda dağıldığı emülsiyon heterojen karışımlardır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k3-F1.jpg",
+       "alt": "Çözelti, süspansiyon ve emülsiyon"
+      }
+     },
+     {
+      "baslik": "Karıştırma ve çözünme hızı",
+      "metin": "Karıştırmak, sıcaklığı artırmak ve katıyı toz hâline getirmek çözünme hızını artırır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k3-F2.jpg",
+       "alt": "Karıştırma ve çözünme hızı"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u5k4",
+    "baslik": "Karışımların Ayrılması",
+    "kodlar": [
+     "FB.7.5.10"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Neden karışımları ayırırız?",
+      "metin": "Karışımlar fiziksel yöntemlerle bileşenlerine ayrılabilir; bu sırada maddelerin kimlikleri değişmez. Tuz üretiminden temizlik amaçlı su süzmeye, geri dönüşümde atık ayırmaya kadar birçok alanda karışımlar ayrılır. Ayırma yöntemi, bileşenlerin hangi özelliğinin farklı olduğuna göre seçilir.",
+      "gorsel": {
+       "dosya": "s7u5k4-a13a.jpg",
+       "alt": "Tuzlada buharlaştırmayla tuz elde etme"
+      }
+     },
+     {
+      "baslik": "Tanecik büyüklüğüne ve katı-sıvı farkına göre",
+      "metin": "- **Eleme:** Katı maddelerin tane büyüklüğü farkına dayanır (kum-çakıl, bulgur-pirinç).\n- **Süzme:** Sıvı içinde çözünmemiş katıyı süzgeç veya filtre kağıdıyla ayırır (çamurlu su, çay yaprağı).\n- **Ayıklama:** Elle ya da el aletiyle yapılan ayırma (pirinçten taş ayıklama).",
+      "gorsel": {
+       "dosya": "s7u5k4-a13b.jpg",
+       "alt": "Elekle kum ve çakılı ayırma"
+      }
+     },
+     {
+      "baslik": "Özel özelliklere göre",
+      "metin": "- **Mıknatısla ayırma:** Demir, nikel, kobalt gibi mıknatıs tarafından çekilen maddeleri ayırır.\n- **Yoğunluk farkı (ayırma hunisi):** Birbirine karışmayan sıvıları ayırır (zeytinyağı-su). Yoğunluğu az olan üstte toplanır.\n- **Buharlaştırma:** Çözeltiden çözücüyü uzaklaştırarak çözüneni elde eder (tuzlu sudan tuz).",
+      "gorsel": {
+       "dosya": "s7u5k4-oz2.svg",
+       "alt": "Özel özelliklere göre karışım ayırma yöntemlerini gösteren üçlü şema: mıknatısla demir çekme, ayırma hunisiyle zeytinyağı-su ayırma ve buharlaştırmayla tuz elde etme."
+      }
+     },
+     {
+      "baslik": "Karışım ayırma sırası",
+      "metin": "Birden fazla bileşenli karışımda adımlar mantıklı sırayla planlanır. Örneğin demir tozu, kum ve tuz karışımında: önce mıknatısla demir ayrılır; kalan kum-tuz karışımı suya konup süzülür (kum süzgeçte kalır); süzüntü buharlaştırılarak tuz elde edilir.",
+      "gorsel": {
+       "dosya": "s7u5k4-oz3.svg",
+       "alt": "Demir tozu, kum ve tuz karışımını ayırma sırasını gösteren üç adımlı şema: önce mıknatısla demiri ayırma, sonra su ekleyip süzerek kumu ayırma, son olarak buharlaştırarak tuzu elde etme."
+      }
+     },
+     {
+      "baslik": "Deney tasarlama ve veri analizi",
+      "metin": "Karışım ayırma deneyinde önce amaç belirlenir, sonra malzeme ve yöntem seçilir, adımlar planlanır. Ayırdığın maddelerin kütleleri ölçülüp başlangıç kütlesiyle karşılaştırılır. Küçük farklar ölçüm hatasından veya madde kaybından gelir; madde yok olmaz. Sonuçlar tablo hâlinde kaydedilir ve yorumlanır.",
+      "gorsel": {
+       "dosya": "s7u5k4-a13c.jpg",
+       "alt": "Huni ve süzgeçle süzme"
+      }
+     },
+     {
+      "baslik": "Ayırma hunisi",
+      "metin": "Birbiri içinde çözünmeyen ve yoğunlukları farklı sıvılar ayırma hunisiyle ayrılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k4-F1.jpg",
+       "alt": "Ayırma hunisi"
+      }
+     },
+     {
+      "baslik": "Mıknatısla ayırma",
+      "metin": "Mıknatıs demir, nikel ve kobalt gibi maddeleri çeker; bu özellik karışımdan bu maddeleri ayırmada kullanılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k4-F2.jpg",
+       "alt": "Mıknatısla ayırma"
+      }
+     },
+     {
+      "baslik": "Damıtma düzeneği",
+      "metin": "Kaynama noktaları farklı sıvılar ya da tuzlu su gibi çözeltiler damıtma ile ayrılır: buharlaşan sıvı soğutucuda yoğuşur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k4-F3.jpg",
+       "alt": "Damıtma düzeneği"
+      }
+     },
+     {
+      "baslik": "Yüzdürme",
+      "metin": "Yoğunlukları farklı katılar, onları çözmeyen bir sıvıya konarak yüzdürme ile ayrılabilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u5k4-F4.jpg",
+       "alt": "Yüzdürme"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s7u6",
+  "sira": 6,
+  "baslik": "Elektriklenme",
+  "emoji": "⚡",
+  "konular": [
+   {
+    "id": "s7u6k1",
+    "baslik": "Elektrik Yükleri ve Elektriklenme",
+    "kodlar": [
+     "FB.7.6.1",
+     "FB.7.6.2",
+     "FB.7.6.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Elektrik yükü nedir?",
+      "metin": "Maddeyi oluşturan atomlarda **pozitif (+) yüklü proton** ve **negatif (−) yüklü elektron** vardır. Cisimlerde proton ve elektron sayısı eşitse cisim **nötr**dür. Atomlarda çekirdekteki protonlar yerinden kolay oynamaz; elektronlar ise bir cisimden başka bir cisme geçebilir. Bu yüzden yük alışverişinde yer değiştiren parçacıklar elektronlardır.",
+      "gorsel": {
+       "dosya": "s7u6k1-yukler.jpg",
+       "alt": "Aynı yükler iter, zıt yükler çeker"
+      }
+     },
+     {
+      "baslik": "Yüklü cisim nasıl oluşur?",
+      "metin": "Bir cisim elektron verirse proton sayısı elektrondan fazla olur ve cisim **pozitif (+) yüklü** olur. Elektron alırsa elektron sayısı protondan fazla olur ve cisim **negatif (−) yüklü** olur. Proton ve elektron sayısı eşitse **nötr**dür. Cisimler **aynı cins yükle itişir, zıt cins yükle çekişir**. Yüklü cisimler nötr cisimleri de çekebilir.",
+      "gorsel": {
+       "dosya": "s7u6k1-tarak.jpg",
+       "alt": "Yüklü tarağın küçük kâğıt parçalarını çekmesi"
+      }
+     },
+     {
+      "baslik": "Sürtünme ile elektriklenme",
+      "metin": "İki farklı cisim birbirine sürtülürse bir cisimden diğerine elektron geçer; cisimlerden biri pozitif, diğeri negatif yüklenir ve yükleri eşit büyüklükte, zıt işaretlidir. Balonun saça veya yüne sürtülmesi, tarağın saça sürtülmesi buna örnektir. Sürtünmeyle yüklenen cisimler yalıtkan olabilir ve yükü uzun süre tutar.",
+      "gorsel": {
+       "dosya": "s7u6k1-balon.jpg",
+       "alt": "Saça sürtülen balonun saçları çekmesi"
+      }
+     },
+     {
+      "baslik": "Dokunma ve etki ile elektriklenme",
+      "metin": "**Dokunma ile elektriklenme:** Yüklü bir cisim nötr bir iletken cisme dokundurulursa elektron geçişi olur ve iki cisim de aynı cins yükle yüklenir. **Etki ile elektriklenme:** Yüklü bir cisim nötr bir iletkene dokunmadan yaklaştırılırsa nötr cisimdeki yükler yer değiştirir; yüklü cisme yakın uç zıt cins yüklenir, uzak uç aynı cins yüklenir. Yüklü cisim uzaklaşınca bu ayrışma ortadan kalkar (cisim kalıcı olarak yüklenmemiştir). Topraklama ile uzak uçtaki yükler yere akıtılırsa cisim kalıcı olarak yüklenebilir.",
+      "gorsel": {
+       "dosya": "s7u6k1-oz3.svg",
+       "alt": "Dokunma ile elektriklenmede yüklü çubuğun nötr küreye dokunmasıyla ikisinin de aynı cins yüklenmesini; etki ile elektriklenmede ise çubuk yaklaştırılınca yakın ucun zıt, uzak ucun aynı yüklenmesini gösteren şema."
+      }
+     },
+     {
+      "baslik": "Elektroskop",
+      "metin": "**Elektroskop**, bir cismin yüklü olup olmadığını anlamamıza yarayan basit bir araçtır. Metal topuz, çubuk ve ince metal yapraklardan oluşur. Yüklü bir cisim topuza dokundurulunca ya da yaklaştırılınca yapraklar aynı cins yükle yüklenir ve birbirini iter, yani açılır. Yük miktarı arttıkça açıklık artar. Yaprakların açıldığını görmek elektroskopun yüklendiğini gösterir.",
+      "gorsel": {
+       "dosya": "s7u6k1-oz4.svg",
+       "alt": "Elektroskopun metal topuz, çubuk ve yaprak kısımlarını; nötr durumda yaprakların kapalı, yüklendiğinde ise aynı yüklerin itmesiyle yaprakların açık olduğunu gösteren şema."
+      }
+     },
+     {
+      "baslik": "Doğada ve teknolojide elektriklenme",
+      "metin": "Yıldırım, bulutlarda biriken yüklerin boşalmasıdır. Yüksek binalara **paratoner** takılır; çünkü paratoner yıldırımın yükünü topraklama telinden yere iletir. Benzin tankerlerinin arkasına sarkan metal zincir, birikebilecek yükü yere aktarır ve kıvılcım riskini azaltır. Fotokopi makineleri ve elektrostatik boya işlemleri de elektriklenmeden yararlanır.",
+      "gorsel": {
+       "dosya": "s7u6k1-paratoner.jpg",
+       "alt": "Paratonere düşen yıldırım"
+      }
+     },
+     {
+      "baslik": "Bilgi toplarken doğrulama",
+      "metin": "Elektriklenme hakkında araştırma yaparken kitap, bilim sitesi, belgesel, uzman görüşü gibi araçlar belirlenir. Bulduğun bilgiyi en az iki bağımsız ve güvenilir kaynakla karşılaştırarak doğrula, sonra not al. Tek bir kaynağa güvenmek yanlış bilgi edinme riskini artırır."
+     },
+     {
+      "baslik": "Etki ile elektriklenme",
+      "metin": "Yüklü bir cisim iletkene yaklaştırıldığında iletkendeki yükler yer değiştirir; yakın tarafta zıt, uzak tarafta aynı yük toplanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u6k1-F1.jpg",
+       "alt": "Etki ile elektriklenme"
+      }
+     },
+     {
+      "baslik": "Elektroskopta yüklü ve nötr",
+      "metin": "Elektroskobun yaprakları aynı yükle yüklenince birbirini iter ve açılır. Nötr elektroskopta yapraklar kapalıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u6k1-F2.jpg",
+       "alt": "Elektroskopta yüklü ve nötr"
+      }
+     },
+     {
+      "baslik": "Dokunma ile elektriklenme",
+      "metin": "İletken cisimler dokundurulunca yük paylaşılır ve cisimler aynı cins yükle yüklenir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u6k1-F3.jpg",
+       "alt": "Dokunma ile elektriklenme"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s7u7",
+  "sira": 7,
+  "baslik": "Sürdürülebilir Yaşam ve Enerji",
+  "emoji": "🌱",
+  "konular": [
+   {
+    "id": "s7u7k1",
+    "baslik": "Besin Zinciri ve Enerji Akışı",
+    "kodlar": [
+     "FB.7.7.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Besin zinciri nedir?",
+      "metin": "Canlıların yiyecek ilişkisini ve enerjinin bir canlıdan diğerine nasıl aktarıldığını gösteren sıralamaya **besin zinciri** denir. Zincirdeki oklar **yenen canlıdan yiyen canlıya** doğru çizilir ve aynı zamanda enerjinin akış yönünü gösterir. Örnek: Ot → çekirge → kurbağa → yılan → kartal.",
+      "gorsel": {
+       "dosya": "s7u7k1-zincir.jpg",
+       "alt": "Ot, çekirge, kurbağa, yılan besin zinciri"
+      }
+     },
+     {
+      "baslik": "Zincirdeki canlılar",
+      "metin": "- **Üreticiler:** Fotosentezle besin üreten canlılardır (bitkiler, bazı alg ve bakteriler). Zincirin ilk halkasıdır.\n- **Tüketiciler:** Besinini başka canlılardan sağlar. **Otçul** (yalnız bitki yer), **etçil** (et yer) ve **hepçil** (hem bitki hem et yer) olabilir. Tüketiciler 1., 2., 3. derece tüketici diye sıralanır.\n- **Ayrıştırıcılar:** Bakteri ve mantarlar gibi ölü canlıları ve atıkları ayrıştırır; maddelerin doğaya geri dönmesini sağlar.",
+      "gorsel": {
+       "dosya": "s7u7k1-canlilar.jpg",
+       "alt": "Üretici, tüketici ve ayrıştırıcı"
+      }
+     },
+     {
+      "baslik": "Enerji akışı",
+      "metin": "Besin zincirinin enerji kaynağı **Güneş**tir. Üreticiler ışık enerjisini fotosentezle besinin içinde kimyasal enerjiye çevirir. Bu enerji tüketicilere aktarılır. Her basamakta enerjinin büyük kısmı solunum ve ısı yoluyla kullanılır ya da yitirilir; yaklaşık onda biri bir üst basamağa aktarılır. Bu nedenle enerji çembersel dönmez, tek yönlü akar.",
+      "gorsel": {
+       "dosya": "s7u7k1-oz2.svg",
+       "alt": "Güneş'ten gelen enerjinin üreticiden tüketicilere tek yönlü aktarıldığını, her basamakta büyük kısmının ısı ve solunumla kullanılıp yaklaşık onda birinin bir üst basamağa geçtiğini gösteren akış şeması."
+      }
+     },
+     {
+      "baslik": "Besin ağı ve ekoloji piramidi",
+      "metin": "Doğada bir canlı birden fazla canlıyla beslendiği için zincirler birbirine bağlanır ve **besin ağı** oluşur. Besin ağında bir canlı yok olursa diğer canlılar da etkilenir. Enerjinin ve canlı sayısının basamak basamak azalışı **ekoloji (ekolojik) piramidi** ile gösterilir: tabanda üreticiler, tepede üst tüketiciler yer alır.",
+      "gorsel": {
+       "dosya": "s7u7k1-oz3.svg",
+       "alt": "Tabanda üreticiler, üst basamaklarda sırasıyla 1. derece tüketici, 2. derece tüketici ve 3. tüketici yer alan ekoloji piramidi; yukarı doğru enerji ve canlı sayısının azaldığını gösterir."
+      }
+     },
+     {
+      "baslik": "Zehirli maddelerin birikmesi",
+      "metin": "Bazı zehirli maddeler (ağır metaller, bazı kimyasallar) canlı vücudunda atılamaz ve biriktikçe artar. Besin zincirinde yukarı çıkıldıkça canlıların vücudundaki zehirli madde miktarı da artar. Bu yüzden zincirin en üstündeki canlılar kirlilikten en çok etkilenenlerdir.",
+      "gorsel": {
+       "dosya": "s7u7k1-ilac.jpg",
+       "alt": "Tarlada ilaç püskürten traktör ve dere"
+      }
+     },
+     {
+      "baslik": "Dengenin korunması",
+      "metin": "Bir halkanın azalması veya yok olması diğer halkaları etkiler. Örneğin yılanlar aşırı avlanırsa fareler çoğalır, ekinlere zarar verir. Bu nedenle canlı türlerinin korunması ekosistem dengesi için önemlidir.",
+      "gorsel": {
+       "dosya": "s7u7k1-ekosistem.jpg",
+       "alt": "Dengeli bir orman ekosistemi"
+      }
+     },
+     {
+      "baslik": "Besin ağı",
+      "metin": "Bir ekosistemdeki besin zincirleri birbirine bağlanarak besin ağını oluşturur. Oklar enerjinin aktarıldığı yönü gösterir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u7k1-F1.jpg",
+       "alt": "Besin ağı"
+      }
+     },
+     {
+      "baslik": "Enerji kaybı",
+      "metin": "Besin zincirinde her basamakta enerjinin büyük kısmı ısı olarak kaybolur; üst basamaklara az enerji ulaşır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u7k1-F2.jpg",
+       "alt": "Enerji kaybı"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s7u7k2",
+    "baslik": "Sürdürülebilir Yaşam",
+    "kodlar": [
+     "FB.7.7.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Sürdürülebilir yaşam nedir?",
+      "metin": "**Sürdürülebilir yaşam**, bugünkü ihtiyaçlarımızı karşılarken gelecek nesillerin ihtiyaçlarını karşılama imkânını ortadan kaldırmamaktır. Doğal kaynakları (su, enerji, toprak, orman, hava) akıllıca kullanmayı, atıkları azaltmayı ve doğaya zarar vermemeyi içerir.",
+      "gorsel": {
+       "dosya": "s7u7k2-ev.jpg",
+       "alt": "Güneş panelli ve sebze bahçeli ev"
+      }
+     },
+     {
+      "baslik": "Yenilenebilir ve yenilenemez kaynaklar",
+      "metin": "- **Yenilenebilir kaynaklar:** Kısa sürede kendini yenileyebilen kaynaklardır (güneş, rüzgâr, akarsu enerjisi, biyokütle).\n- **Yenilenemez kaynaklar:** Çok uzun sürede oluşan, tükenebilen kaynaklardır (kömür, petrol, doğal gaz).\nSu döngüyle yenilense de içilebilir temiz su miktarı sınırlıdır; bu yüzden suyu da tasarruflu kullanmak gerekir.",
+      "gorsel": {
+       "dosya": "s7u7k2-enerji.jpg",
+       "alt": "Rüzgâr türbinleri ve kömür santrali"
+      }
+     },
+     {
+      "baslik": "Tasarruf nedir?",
+      "metin": "Tasarruf, ihtiyaçtan vazgeçmek değil, **gereksiz tüketimi azaltmaktır**. Örneğin diş fırçalarken musluğu kapatmak, boş odanın ışığını söndürmek, cihazları bekleme modunda bırakmamak, yemeği israf etmemek tasarruf davranışlarıdır. Küçük davranışlar çok sayıda insan tarafından yapıldığında büyük fark yaratır.",
+      "gorsel": {
+       "dosya": "s7u7k2-musluk.jpg",
+       "alt": "Musluğu kapatarak su tasarrufu"
+      }
+     },
+     {
+      "baslik": "Azalt, yeniden kullan, geri dönüştür",
+      "metin": "Atıkla mücadelede sıralama önemlidir: önce **azalt** (gereksiz almayarak), sonra **yeniden kullan** (kavanozları, kağıdın boş yüzünü), en son **geri dönüştür** (kâğıt, cam, plastik, metal). Geri dönüşüm ham madde ve enerji tasarrufu sağlar ama istediğimiz kadar tüketmenin gerekçesi değildir.",
+      "gorsel": {
+       "dosya": "s7u7k2-d11d.jpg",
+       "alt": "Bez çanta, cam şişe ve geri dönüşüm kutusu"
+      }
+     },
+     {
+      "baslik": "Kaynak kullanımına ilişkin problem çözme",
+      "metin": "Tasarruf sorununu çözmek için şu basamaklar izlenebilir: problemi tanımla, veri topla (sayaç okuma, ölçme, anket), veriyi analiz et, kanıta dayalı çözüm üret, uygula ve sonuçları paylaş. Örneğin okul su faturasını incelemek, en çok su kullanılan yerleri belirleyip çözüm geliştirmeyi sağlar."
+     },
+     {
+      "baslik": "Bireysel ve toplumsal sorumluluk",
+      "metin": "Sürdürülebilirlik hem bireylerin hem kurumların sorumluluğudur. Aile bütçesinde tasarruf, okul bahçesinde yağmur suyu toplama, mahallede kompost yapma gibi örnekler hem doğaya hem ekonomiye katkı sağlar.",
+      "gorsel": {
+       "dosya": "s7u7k2-fidan.jpg",
+       "alt": "Birlikte fidan diken öğrenciler"
+      }
+     },
+     {
+      "baslik": "Atık ayrıştırma kutuları",
+      "metin": "Atıkların türüne göre ayrı toplanması geri dönüşümü kolaylaştırır ve kaynak tasarrufu sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u7k2-F1.jpg",
+       "alt": "Atık ayrıştırma kutuları"
+      }
+     },
+     {
+      "baslik": "Kompost",
+      "metin": "Mutfak atıkları kompost yapılarak doğal gübreye dönüştürülebilir; böylece çöp miktarı azalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u7k2-F2.jpg",
+       "alt": "Kompost"
+      }
+     },
+     {
+      "baslik": "Damla sulama",
+      "metin": "Damla sulamada su yalnız bitkinin köküne verilir; tarımda su tasarrufu sağlanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s7u7k2-F3.jpg",
+       "alt": "Damla sulama"
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

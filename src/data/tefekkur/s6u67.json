@@ -1,0 +1,198 @@
+{
+  "s6u6k1": {
+    "baslik": "Yol Veren ve Yol Kesen",
+    "hicDusundunMu": "Aynı kablonun içi elektriği taşır, dışı seni ondan korur! Bakır akımı taşıyor, onu saran plastik ise geçirmiyor. Tuzlu su iletiyor, şekerli su iletmiyor.\n\nİki zıt huy yan yana gelince evine güvenle ışık geliyor.\n\nHer şey iletken ya da her şey yalıtkan olsaydı ne olurdu? Bu ayrımı kim yaptı?",
+    "temsil": {
+      "baslik": "Kanal ve Setler",
+      "hikaye": "Bahçıvan dede suyu en uzaktaki fidanlara götürmek için toprağa bir kanal kazdı, iki yanına sağlam setler yaptı. Su sessizce aktı, her fidan payını aldı.\n\nYusuf, “Bu setler suyu sıkıştırıyor,” dedi. “Olmasa daha rahat akar.”\n\nDede bir şey demedi. Yusuf bir seti kaldırdı. Su her yana dağıldı, fidanlara ulaşamadı, ayakkabıları çamura gömüldü.\n\nElif seti geri koyarken, “Yol vermek de yolu kapatmak da işe yarıyormuş,” dedi. Sonra kopuk bir kabloyu gösterdi: “Bak, içindeki bakır kanal gibi, dışındaki plastik set gibi. Biri taşıyor, öteki koruyor.”\n\nYusuf, “Bakır bunu bilmiyor, plastik de,” dedi düşünerek. “O hâlde bu iki zıt huyu maddeye yerleştiren Bahçıvan, evimizin her odasına kadar düşünmüş.” Sonra ıslak ellerini kurulayıp lambayı yaktı.",
+      "ders": "İletmek de engellemek de bir nimettir. İkisini de yerli yerinde yaratan Allah’tır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Yerin hazineleri", "metin": "Bakır, alüminyum, gümüş yerde hazır bekler. Akım taşımaya elverişli yaratılmışlardır." },
+      { "baslik": "Bak: Koruyan kılıf", "metin": "Plastik, kauçuk, mika bizi çarpılmaktan korur. Yalıtkanlık sessiz bir muhafızdır. O, Hafîz’dir." },
+      { "baslik": "Bak: Havanın yalıtkanlığı", "metin": "Hava normalde akımı iletmez; yoksa her priz tehlike saçardı. Nefesimizi aldığımız hava bizi de korur." },
+      { "baslik": "Bak: Vücudun suyu", "metin": "Bedenindeki tuzlu sıvılar iletkendir; sinirlerin çalışmasına yarar. Bu yüzden ıslak elle prize dokunulmaz." },
+      { "baslik": "Bak: Deneyen akıl", "metin": "Ampul yanınca iletken, yanmayınca yalıtkan deriz. Gözlemle gizli huyu açığa çıkarırız." }
+    ],
+    "birlik": "Elektrik direğinden sinir hücresine aynı iletim kuralları işler.\n\nHepsinde hükmeden birdir.",
+    "delil": {
+      "giris": "Bir kabloyu yapan hangi maddeyi nereye koyacağını bilir. Maddeye huyunu kim verdi?",
+      "basamaklar": [
+        "Bakır akım taşımayı öğrenmedi.",
+        "Plastik korumayı niyet edemez.",
+        "Fakat ikisi de ihtiyaca uygun huydadır.",
+        "Uygunluk önceden bilmeyi gösterir.",
+        "Bilen ve yaratan Allah’tır."
+      ]
+    },
+    "soru": "İyiliğe yol verip kötülüğü engellemek için neler yapabilirsin?"
+  },
+  "s6u6k2": {
+    "baslik": "Akıma Konan Ölçü",
+    "hicDusundunMu": "Bir telin zorlanması evini ısıtabilir ve aydınlatabilir! Tel uzadıkça ampul sönükleşiyor, kalınlaştıkça parlıyor. Her maddenin direnci farklı.\n\nDirenç sayesinde ütü ısınıyor, lamba ışık veriyor.\n\nEngel gibi görünen şey hizmete dönüşüyor. Bunu kim böyle yarattı?",
+    "temsil": {
+      "baslik": "Dar Boğazdaki Değirmen",
+      "hikaye": "Dağdan gelen su geniş yatağında rahatça akıp gidiyor, hiçbir işe yaramadan denize karışıyordu. Değirmenci onu dar bir oluğa aldı. Su zorlandı, köpürdü, ama koca değirmen taşını döndürmeye başladı; köye un yetişti.\n\nYusuf, “Zorluk işe yarıyormuş!” dedi.\n\nElif evdeki ütüyü hatırlattı: “İncecik telde akım zorlanınca ısı çıkıyor. Kalın telde kolayca geçiyor. Uzun telde daha çok yoruluyor.”\n\nYusuf denemek istedi; devredeki teli uzattıkça ampul sönükleşti, kısaltınca parladı. Her seferinde aynı.\n\nDeğirmenci sakalını sıvazladı: “Zorluğu da kolaylığı da ölçüyle veren, boşuna hiçbir şey yaratmaz evlat.”\n\nO hafta Yusuf çok zorlandığı bir matematik sorusunu bırakmadı; kendi değirmeninin dönmeye başladığını hissetti.",
+      "ders": "Dirençte bile fayda saklıdır. Her şeyi hikmetle yaratan Allah’tır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Ölçülen zorluk", "metin": "Direnç ohm ile ölçülür. Görünmeyen zorluk bile sayıya dökülebilir." },
+      { "baslik": "Bak: Uzunluk ve kalınlık", "metin": "Uzun yol zor, geniş yol kolay. Akım da yolcu gibi davranır; kural tutarlıdır." },
+      { "baslik": "Bak: Isıtan tel", "metin": "Yüksek dirençli tel ısınır, hatta ışık saçar. Zorlanmadan sıcaklık çıkar." },
+      { "baslik": "Bak: Damarlardaki direnç", "metin": "Kan da dar damarda daha zor akar. Beden bu dengeyle ayarlanır." },
+      { "baslik": "Bak: Zorluktaki ders", "metin": "Senin zorlukların da seni parlatabilir. Sabır, direnci hayra çevirir." }
+    ],
+    "birlik": "Her devrede direnç aynı kurala uyar.\n\nKuralın tek oluşu, koyucunun birliğini gösterir.",
+    "delil": {
+      "giris": "Bir telin ne kadar direneceğini kim belirledi?",
+      "basamaklar": [
+        "Tel direnmeye karar vermez.",
+        "Fakat uzunluk, kalınlık ve cinsine göre şaşmadan davranır.",
+        "Şaşmazlık, konmuş bir ölçüdür.",
+        "Ölçüyü koyan ilim sahibidir.",
+        "O, Allah’tır."
+      ]
+    },
+    "soru": "Seni zorlayan hangi şey seni güzelleştiriyor olabilir?"
+  },
+  "s6u6k3": {
+    "baslik": "İnce Ayar Sürgüsü",
+    "hicDusundunMu": "Sesi biraz çok açarsan rahatsız eder, biraz çok kısarsan duyulmaz. Sürgüyü kaydırıyorsun: ses kısılıyor, ışık sönükleşiyor, ütü ısınıyor.\n\nReosta, devreye giren tel uzunluğunu değiştirip akımı ayarlıyor.\n\nSen radyonu elinle ayarlıyorsun. Gözbebeğini, sesini, vücut sıcaklığını kim ayarlıyor?",
+    "temsil": {
+      "baslik": "Sesi Ayarlayan Görünmez El",
+      "hikaye": "Yusuf dedesinin eski radyosunun düğmesini sonuna kadar açtı. Camlar titredi, kedi masanın altına kaçtı, herkes kulaklarını kapadı. Sonra düğmeyi iyice kıstı; bu kez dede eğilip dinledi, hiçbir şey duyamadı.\n\nElif düğmeyi yavaşça ortaya getirdi. Tatlı bir ezgi odayı doldurdu, herkes gülümsedi. “Güzellik ölçüdeymiş,” dedi.\n\nDede radyonun arkasını açıp sürgüyü gösterdi: “Tel uzayınca ses kısılır, kısalınca yükselir. Ustası bunu düşünmüş.”\n\nAkşam balkonda kuşlar ötüyor, dere şırıldıyor, ağustos böceği çalıyordu. Hiçbiri ötekini boğmuyor, hiçbiri gereğinden gürültülü değildi. Yusuf uzun süre dinledi.\n\n“Radyonun düğmesini bir usta ayarlamış,” dedi. “Bu bahçenin sesini de birisi ayarlamış. Hem de kulağımıza göre.”",
+      "ders": "Ölçülü ayar, ayarlayanı gösterir. Kâinatı ölçüyle düzenleyen Allah’tır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Basit sürgü, büyük kolaylık", "metin": "Tek parça ile ısı, ışık, ses ayarlanır. Kanunu bilen insan kolaylık üretir." },
+      { "baslik": "Bak: Gözbebeği", "metin": "Işık çok olunca daralır, az olunca genişler. Canlı bir ayarlayıcı yerleştirilmiştir." },
+      { "baslik": "Bak: Sesin tınısı", "metin": "Fısıldayabilir de seslenebilirsin. Ses tellerine ayar imkânı verilmiştir." },
+      { "baslik": "Bak: Tablodaki düzen", "metin": "Direnç arttıkça parlaklık azalır; veriler bir örüntü gösterir. Örüntü, düzenin izidir." },
+      { "baslik": "Bak: Dilin reostası", "metin": "Kızınca sesini kısabilmek güzel bir ahlaktır. İrade sana emanet edilmiş bir sürgüdür." }
+    ],
+    "birlik": "Devrede, gözde, kulakta aynı ölçü anlayışı görülür.\n\nÖlçüyü her yerde koyan birdir.",
+    "delil": {
+      "giris": "Radyonun düğmesini mühendis tasarladı. Gözündeki ayarı kim?",
+      "basamaklar": [
+        "Gözbebeği ışığı ölçmeyi öğrenmedi.",
+        "Fakat doğduğundan beri doğru ayar yapar.",
+        "Faydalı ayar bilgi ister.",
+        "Bilgi, onu yaratanındır.",
+        "O, Latîf ve Habîr olan Allah’tır."
+      ]
+    },
+    "soru": "Bugün sesinin ayarını güzel tutabileceğin bir an düşün."
+  },
+  "s6u7k1": {
+    "baslik": "Renk Renk Canlı Dünya",
+    "hicDusundunMu": "Küçücük bir arı kaybolsa sofrandan neler eksilirdi? Hamsi Karadeniz’de, inci kefali Van Gölü’nde, Van kedisi kendi yurdunda. Ülkemizde bitkilerin üçte biri kadarı başka yerde yaşamayan endemik türler.\n\nHer canlının bir evi, bir görevi var. Birini çıkarınca denge sarsılıyor.\n\nBu zengin sergiyi kim kurdu?",
+    "temsil": {
+      "baslik": "Büyük Kilim",
+      "hikaye": "Nine renk renk ipliklerle büyük bir kilim dokuyordu. Üzerinde dağlar, balıklar, kuşlar, çiçekler vardı. Yusuf kenarda soluk, incecik bir iplik gördü. “Bu gereksiz, rengi bile güzel değil,” deyip çekiverdi.\n\nÖnce kuşun kanadı çözüldü, sonra yanındaki çiçek, ardından koca bir dağ sarktı. Yusuf’un yüzü kızardı.\n\nElif ipliği sabırla yerine takarken, “Küçük ve sönük olan da lazımmış,” dedi. “Ötekileri o tutuyormuş.”\n\nNine gözlüğünün üstünden baktı ve gülümsedi: “Yeryüzü de bir kilimdir evladım. Arı, solucan, kurbağa, yarasa… her biri bir iplik. Kimi yalnız bizim dağlarımızda bulunur. Dokuyan hepsinin yerini bilir; biz bilmeden koparırız.”\n\nO akşam Yusuf bahçedeki solucanı ezmeden toprağına geri bıraktı.",
+      "ders": "Canlı çeşitliliği ve aralarındaki bağlar, hepsini bir bütün olarak yaratan Allah’ı gösterir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Sayısız çeşit", "metin": "Her türün ayrı şekli, sesi, rengi var; tekrar etmeyen sanat. Bu zenginlik Sanatkârın cömertliğidir." },
+      { "baslik": "Bak: Yurda özel armağan", "metin": "Endemik türler yalnız belirli yerlerde yaşar. Her bölgeye ayrı hediye bırakılmıştır." },
+      { "baslik": "Bak: Ormanın hizmetleri", "metin": "Orman selin ve heyelanın önüne geçer, havayı temizler, bal ve meyve verir. Bir nimette nice nimet." },
+      { "baslik": "Bak: “Zararlı” görünenler", "metin": "Yırtıcılar otçulların aşırı çoğalmasını önler. Görevi olmayan yaratılmamıştır." },
+      { "baslik": "Bak: Koruyan insan", "metin": "Kanuni, 1539’da çevreyi koruyan kurallar koydu. İnsan yeryüzünde emanetçidir." }
+    ],
+    "birlik": "Hepsi birbirine bağlı: çiçek arıya, arı bala, orman suya.\n\nBağı kuran bir olmalı; çünkü parçalar bütünü bilmez.",
+    "delil": {
+      "giris": "Bir müzede tek heykel için heykeltıraş aranır. Sayısız canlı için?",
+      "basamaklar": [
+        "Canlılar kendilerini yaratmadı.",
+        "Her biri yurduna ve görevine uygundur.",
+        "Aralarındaki denge ince ve geniştir.",
+        "Bütünü gören ve düzenleyen biri gerekir.",
+        "O, âlemlerin Rabbi Allah’tır."
+      ]
+    },
+    "soru": "Çevrendeki hangi canlıyı ilk kez dikkatle inceleyeceksin?"
+  },
+  "s6u7k2": {
+    "baslik": "Kopan Halkalar",
+    "hicDusundunMu": "Bir canlı türü yok olursa hiçbir fabrika onu yeniden yapamaz. Dodo kuşu artık yok. Kunduz ve Anadolu’nun çitası da kayboldu. Akdeniz foku, kelaynak, deniz kaplumbağaları tehlikede.\n\nOrmanlar kesiliyor, sular kirleniyor, aşırı avlanılıyor.\n\nYok ettiğimiz bir türü geri yapabilir miyiz? Yapamıyorsak onun sahibi kim?",
+    "temsil": {
+      "baslik": "Kırılan Vazo",
+      "hikaye": "Büyük bir müzede dünyada eşi olmayan, ince nakışlı bir vazo sergileniyordu. Yusuf koridorda koşarken ona çarptı. Vazo yere düşüp paramparça oldu.\n\n“Üzülmeyin, yenisini alırız,” dedi Yusuf.\n\nGörevli parçaları toplarken başını salladı: “Ustası tekti, eseri de tekti. Parayla geri gelmez.” Yusuf o gün ağlayarak eve döndü.\n\nYazın deniz kıyısında küçücük bir yavru kaplumbağanın denize değil, otelin ışıklarına doğru süründüğünü gördü. Elif onu gösterdi: “O da eşsiz bir Ustanın elinden. Üstelik canlı, yolunu arıyor.”\n\nYusuf’un aklına kırılan vazo geldi. Koşup otel görevlisine ışıkları kapattırdı. Yavru ay ışığını görünce döndü, küçük ayaklarıyla dalgalara ulaştı. Yusuf bu kez bir esere sahip çıkmıştı.",
+      "ders": "Her tür, yoktan yapamayacağımız bir emanettir. Sahibi Allah olan esere zarar vermemek gerekir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Geri yapılamayan sanat", "metin": "İnsan uzaya gider ama yok ettiği bir kuşu geri getiremez. Hayat vermek yalnız O’nundur." },
+      { "baslik": "Bak: Zincirle taşınan zarar", "metin": "Atık ve ilaç bir canlıdan ötekine geçer. Kâinat birbirine bağlı yaratıldığı için zarar da yayılır." },
+      { "baslik": "Bak: Anız yerine emek", "metin": "Anız yakmak toprağın küçük canlılarını yok eder. Toprak canlı bir evdir." },
+      { "baslik": "Bak: Verilerle uyarı", "metin": "Yuva ve tür sayıları azalışı gösterir. Bilgi, tedbir alma sorumluluğu getirir." },
+      { "baslik": "Bak: Merhamet görevi", "metin": "Canlıya merhamet eden, merhametlilerin en merhametlisini hatırlar." }
+    ],
+    "birlik": "Bir türün kaybı zinciri, zincir de insanı etkiler.\n\nTek bir ağ; ağı dokuyan tek.",
+    "delil": {
+      "giris": "Bir canlıyı yok etmek kolay, yaratmak imkânsızsa ne anlaşılır?",
+      "basamaklar": [
+        "İnsan bozabilir ama canlıyı yoktan yapamaz.",
+        "Doğa da kendi kendine bilinçli plan kuramaz.",
+        "Canlılar kusursuz bir sanatla var edilmiştir.",
+        "Sanat ve hayat, sonsuz ilim ve kudret ister.",
+        "O, yaratan Hâlık Allah’tır."
+      ]
+    },
+    "soru": "Bir canlının evini korumak için bu ay ne yapabilirsin?"
+  },
+  "s6u7k3": {
+    "baslik": "Ocağın Dumanı, Gökyüzünün Hakkı",
+    "hicDusundunMu": "Göremediğin, koklayamadığın bir gaz bile tehlikeli olabilir! Kışın evde sıcacık oturuyorsun. Bacadan duman yükseliyor.\n\nRenksiz ve kokusuz karbon monoksit sessizce zehirleyebiliyor. Kirli hava astımı artırıyor, ormanlar odun için azalıyor.\n\nBize temiz hava veren, onu nasıl geri vermemizi ister?",
+    "temsil": {
+      "baslik": "Ortak Oda",
+      "hikaye": "Büyükçe bir yurtta herkes aynı salonu paylaşıyordu. Soğuk bir akşam Yusuf sobaya ıslak odun attı, pencereyi de sımsıkı kapattı. Salon yavaş yavaş dumanla doldu. Küçük çocuk öksürmeye, nine başını tutmaya başladı.\n\n“Ben sadece kendimi ısıtmak istemiştim,” dedi Yusuf.\n\nElif hemen pencereleri açtı, herkesi dışarı çıkardı: “Ama hava hepimizin. Senin bacan benim nefesim.”\n\nYurt sahibi geldi; bacayı temizletti, duvarları yalıttırdı, iyi çeken bir soba kurdurdu. Kızmadı, yalnız şunu söyledi: “Size ortak bir oda verdim. Birbirinizin nefesini koruyun.”\n\nYusuf o akşam bahçede gökyüzüne baktı. Bütün şehrin bacaları tütüyordu. “Dünya da koca bir ortak oda,” diye düşündü.",
+      "ders": "Hava ortak bir emanettir. Onu temiz tutmak, verene saygı ve insanlara iyiliktir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Sobadaki saklı güneş", "metin": "Odun ve kömürdeki enerji eski güneş ışığının birikimidir. Kışlık ısı önceden depolanmıştır." },
+      { "baslik": "Bak: Uyaran belirtiler", "metin": "Baş ağrısı, dönme, bulantı alarm gibidir. Havalandırıp yardım istemek hayat kurtarır." },
+      { "baslik": "Bak: Havayı yıkayan sistem", "metin": "Yağmur ve rüzgâr kirliliği dağıtır, bitkiler havayı tazeler. Ama yükü ağırlaştırmamak bizim işimiz." },
+      { "baslik": "Bak: Temiz seçenekler", "metin": "Güneş ve rüzgâr, filtre, yalıtım… Çözüm yolları da hazır." },
+      { "baslik": "Bak: Konuşma ahlakı", "metin": "Delille tartışmak, haklıyı kabul etmek güzel bir huydur. Amaç kazanmak değil, doğruyu bulmaktır." }
+    ],
+    "birlik": "Senin bacan komşunun nefesine, şehir iklime bağlı.\n\nHepimiz tek göğün altında, tek Rabbin kuluyuz.",
+    "delil": {
+      "giris": "Havayı temizlemek için fabrika kurulur. Dünyanın havasını kim dengeliyor?",
+      "basamaklar": [
+        "Rüzgâr, yağmur ve yaprak temizlik yaptığını bilmez.",
+        "Fakat birlikte nefes alınır bir hava korunur.",
+        "Bu iş birliği bir düzenleyen ister.",
+        "Düzenleyen, canlıların nefesini bilendir.",
+        "O, Allah’tır."
+      ]
+    },
+    "soru": "Ailenle daha temiz bir ısınma için neyi konuşabilirsin?"
+  },
+  "s6u7k4": {
+    "baslik": "Onaran Eller",
+    "hicDusundunMu": "Yerdeki bir çöpün yanından kaç kişi geçti, kaçı eğildi? Çöp yığını, kirli dere, kesik ağaç… Görünce “Biri bir şey yapsa!” dersin.\n\nO biri sen olabilirsin. Sorunu tanımla, veri topla, çözüm üret, uygula, ölç.\n\nYaralı yeryüzünü onarma isteği içine nereden geliyor?",
+    "temsil": {
+      "baslik": "Sahibinin Bahçesi",
+      "hikaye": "Bir bahçenin sahibi çocuklara kapısını açtı: “Oynayın, meyve yiyin,” dedi. Haftalar geçti. Fidanlar susuzluktan boynunu büktü, her köşe şişe ve kâğıtla doldu.\n\nYusuf, “Bahçe bizim değil ki,” dedi omuz silkerek. “Sahibi temizlesin.”\n\nElif, “Zaten bizim olmadığı için özen göstermeliyiz,” dedi. Bir defter çıkardı, bir haftalık atığı saydı. Arkadaşlarıyla konuştular, çözümler yazdılar. Kapıya iki kutu koydular, sırayla su taşıdılar, üç fidan diktiler. Bir ay sonra yine saydılar: atık yarıya inmişti.\n\nBir sabah sahibi geldi. Fidanlarda yeni yapraklar, yerlerde tertemiz toprak gördü. Yusuf’un çamurlu ellerine baktı ve gülümsedi: “Emaneti koruyana,” dedi, “daha güzelini veririm.”",
+      "ders": "Dünya emanettir. Onu onarmaya çalışan, Sahibinin razı olacağı işi yapar."
+    },
+    "sanat": [
+      { "baslik": "Bak: İyileşen yeryüzü", "metin": "Korunan alanlarda hayat geri döner. Toprağa onarılma kabiliyeti verilmiştir." },
+      { "baslik": "Bak: Ağacın cevabı", "metin": "Küçük bir fidan yıllar sonra gölge, meyve, yuva olur. Küçük emeğe büyük karşılık verilir." },
+      { "baslik": "Bak: Akıl ve ortaklık", "metin": "Tartışıp çözüm seçmek, ölçmek, düzeltmek insana verilen yeteneklerdir." },
+      { "baslik": "Bak: Dünya Çevre Günü", "metin": "Farklı ülkeler 5 Haziran’da aynı konuda buluşur. Ortak evimiz bizi birleştirir." },
+      { "baslik": "Bak: İçteki rahatsızlık", "metin": "Kirlilik görünce üzülmek, güzelliği seven bir fıtratın sesidir." }
+    ],
+    "birlik": "Su, hava, toprak ve canlılar tek bütün; biri iyileşince diğeri de iyileşir.\n\nBütünü yaratan birdir.",
+    "delil": {
+      "giris": "Taş, kirlenince üzülmez. Sen neden üzülüyorsun?",
+      "basamaklar": [
+        "İnsanda güzelliği sevme ve sorumluluk duygusu vardır.",
+        "Bu duygu atomlardan doğmaz.",
+        "Güzelliği seveni, güzelliği yaratan yaratmıştır.",
+        "O, insanı emanetçi kılmıştır.",
+        "O, Cemîl olan Allah’tır."
+      ]
+    },
+    "soru": "Okulun için küçük bir onarma projen ne olurdu?"
+  }
+}

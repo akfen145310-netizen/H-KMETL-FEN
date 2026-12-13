@@ -1,0 +1,142 @@
+{
+  "s8u5k1": {
+    "baslik": "Yol Veren Makara",
+    "hicDusundunMu": "Tek başına kaldıramadığın yükü bir tekerlek ve ip kaldırabilir! Hareketli makarayla yükün yarısı kadar kuvvet yetiyor, ama ipi iki kat çekiyorsun. Palangada ip sayısı arttıkça iş kolaylaşıyor.\n\nKuvvetten kazanırsan yoldan kaybediyorsun; işten kazanç yok.\n\nKâinatta bedelsiz hiçbir şey yok gibi. Bu adil hesabı kim koydu?",
+    "temsil": {
+      "baslik": "Kuyudaki Ortaklık",
+      "hikaye": "Yusuf köy kuyusundan dolu bir bidonu çekmeye çalıştı; ip avuçlarını yaktı, bidon yarı yolda geri düştü.\n\nYaşlı usta gülümsedi, direğe bir makara, bidonun sapına bir makara daha taktı. Yusuf ipi yeniden tuttu. Bidon bu kez kolayca yükseldi.\n\n“Bedavaya güç kazandım!” diye sevindi.\n\nElif yere biriken ipi adımlarıyla ölçtü: “Yük bir metre çıkmış, sen iki metre ip çekmişsin.”\n\nYusuf’un yüzü asıldı: “Demek hile yok.”\n\n“Kâinatta hile yok,” dedi usta. “Kuvvetten alırsan yoldan verirsin. Terazi hiç şaşmaz; ama güçsüze de bir kolaylık kapısı açık bırakılmış.”\n\nYusuf ikinci bidonu da çekti. Onu yormadan taşıdığı suyun ilk bardağını yokuşun başındaki yaşlı komşuya götürdü.",
+      "ders": "Basit makineler, maddenin adil kanunlarından yararlanır; kanunu koyan Allah’tır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Yön değiştiren", "metin": "Sabit makara aşağı çekerken yükü yukarı çıkarır; ağırlığın sana yardımcı olur." },
+      { "baslik": "Bak: Paylaşılan yük", "metin": "Hareketli makarada ipler yükü bölüşür. Paylaşılan yük hafifler." },
+      { "baslik": "Bak: Korunan iş", "metin": "Kuvvet çarpı yol değişmez. Ölçü bozulmaz; adaletin bir yansıması." },
+      { "baslik": "Bak: Sürtünmenin payı", "metin": "Gerçek makarada biraz kayıp olur. Kusursuzluk yalnız O’nun işindedir." },
+      { "baslik": "Bak: Bedendeki makara", "metin": "Bazı kirişler kemik çıkıntısından dolanarak yön değiştirir. Bedende de ince düzenekler var." }
+    ],
+    "birlik": "Kuyuda, vinçte, bedende aynı kuvvet kanunu.\n\nKanun tek; koyucusu tek.",
+    "delil": {
+      "giris": "Palangayı bir usta kurar. Palanganın çalıştığı kanunu kim kurdu?",
+      "basamaklar": [
+        "İp ve tekerlek hesap bilmez.",
+        "Fakat kuvvet ve yol her zaman dengelenir.",
+        "İnsan bu kanunu bulur, koymaz.",
+        "Kanun koyucu ilim sahibidir.",
+        "O, Allah’tır."
+      ]
+    },
+    "soru": "Bir arkadaşının yükünü paylaşmak için “ip” olabilir misin?"
+  },
+  "s8u5k2": {
+    "baslik": "Küçük Kuvvet, Büyük Yük",
+    "hicDusundunMu": "Küçük kardeşin seni havaya kaldırabilir, hem de çok kolay! Tahterevallide küçük kardeş uzağa oturunca abisini kaldırıyor. Kuvvet kolu uzadıkça iş kolaylaşıyor.\n\nEl arabası, pense, cımbız birer kaldıraç. Kolun da öyle!\n\nBedenine bu kaldıraçları kim yerleştirdi?",
+    "temsil": {
+      "baslik": "Ustanın Uzun Çubuğu",
+      "hikaye": "Sağanaktan sonra yamaçtan koca bir taş yola yuvarlandı. Yusuf omzuyla itti, sırtını dayadı; taş kıpırdamadı. “Bunu ancak vinç kaldırır,” dedi.\n\nElif bahçeden uzun bir demir çubuk, bir de küçük kütük getirdi. Kütüğü taşa yakın koydu, çubuğun ucuna hafifçe bastı. Taş yerinden oynadı, yana devrildi.\n\n“Bir gecede güçlenmişsin!”\n\n“Hayır,” dedi Elif. “Sadece desteği doğru yere koydum.”\n\nEve dönünce Yusuf bir bardak su aldı, dirseğini bükerek ağzına götürdü ve birden durdu. “Bu da kaldıraç,” dedi. “Dirseğim destek, kasım kuvvet. Sen çubuğu düşünüp yerleştirdin. Benim kasımı tam doğru noktaya kim bağladı?”\n\nParmaklarını, bileğini, çenesini tek tek yokladı; her yerde aynı ince hesabı buldu.",
+      "ders": "Bedendeki ustaca kaldıraçlar, onları yerleştiren bir Sanatkârı gösterir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Oran sırrı", "metin": "Kuvvet çarpı kol, yük çarpı kola eşit. Denge sayılarla yazılmıştır." },
+      { "baslik": "Bak: Koldaki hız", "metin": "Kolun kuvvetten kaybeder ama hız ve hareket genişliği kazanır. Yazmak, top atmak için ideal." },
+      { "baslik": "Bak: Çenedeki güç", "metin": "Çene de kaldıraç gibi çalışır; lokma öğütülür. Sofraya uygun alet." },
+      { "baslik": "Bak: Üç düzen", "metin": "Destek, yük, kuvvet yer değiştirince farklı hizmet doğar. Az parçayla çok iş." },
+      { "baslik": "Bak: Kanatlar ve pençeler", "metin": "Kuş kanadı ve hayvan bacağı da kaldıraçtır. Her yaşayışa uygun ölçü." }
+    ],
+    "birlik": "Tahterevalli, makas ve kemik aynı denge kuralına uyar.\n\nTek kural, tek Sahip.",
+    "delil": {
+      "giris": "Bir pense tasarımcısız olmaz. Parmakların?",
+      "basamaklar": [
+        "Kemik ve kas fizik bilmez.",
+        "Fakat uzunlukları ve bağlanma yerleri işe uygundur.",
+        "Uygunluk doğuştan hazırdır.",
+        "Hazırlayan, ne yapacağımızı bilendir.",
+        "O, bizi en güzel biçimde yaratan Allah’tır."
+      ]
+    },
+    "soru": "Parmaklarının bugün yaptığı en güzel iş ne olsun?"
+  },
+  "s8u5k3": {
+    "baslik": "Yokuşu Kolaylaştıran",
+    "hicDusundunMu": "Dağ yolları neden dümdüz çıkmaz da kıvrıla kıvrıla gider? Ağır yükü dik kaldırmak zor; rampadan itince kolay, ama yol uzun.\n\nVida sarılmış bir rampa, balta iki eğik yüz. Dağ yolları kıvrıla kıvrıla çıkıyor.\n\nSarmaşığın, kartalın süzülüşünde de aynı hikmet. Kim öğretti?",
+    "temsil": {
+      "baslik": "Sabırlı Yol",
+      "hikaye": "Yusuf tepedeki ağaca en kısa yoldan, dimdik tırmanmaya kalktı. Yarı yolda nefesi kesildi, taşlar ayağının altından kaydı, dizleri titredi.\n\nAz ötede yaşlı bir çoban kıvrım kıvrım bir patikadan, keçileriyle konuşarak sakin sakin yükseliyordu. Tepeye önce o vardı.\n\n“Senin yolun daha uzun,” dedi Yusuf soluyarak.\n\n“Uzun ama yormaz,” dedi çoban. “Yükü azar azar alırsın.”\n\nElif defterine çizdi: “Çıkılan yükseklik aynı. Eğim azalınca gereken kuvvet de azalıyor, yol uzuyor.”\n\nÇoban keçileri gösterdi: “Bunlar defter tutmaz; ama sarp yerde hep yan yan, kıvrılarak çıkar. Tırnakları da kayaya göre. Öğretenleri var.”\n\nİnişte Yusuf patikayı seçti. Acele etmeyince yol boyunca mor çiçekleri, taşların arasındaki karıncaları da gördü.",
+      "ders": "Zorluğu kolaylaştıran kanunlar, yarattıklarını zora koşmayan Rabbimizin rahmetidir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Eğim ve boy", "metin": "Yükseklik aynıyken rampa uzadıkça kuvvet azalır. Kolaylık ölçüyle gelir." },
+      { "baslik": "Bak: Engelsiz rampa", "metin": "Rampa, tekerlekli sandalye kullanan birine yol açar. İlim merhamete hizmet eder." },
+      { "baslik": "Bak: Vida adımı", "metin": "Küçük adım, az kuvvet, çok tur. Sabırla sağlam bağlanır." },
+      { "baslik": "Bak: Kama gibi diş", "metin": "Kesici dişler kama biçimindedir; elmayı kolayca böler." },
+      { "baslik": "Bak: Kökün ilerleyişi", "metin": "Sivri kök ucu toprağa kama gibi girer. Yumuşak bitkiye yol açılmış." }
+    ],
+    "birlik": "Rampa, diş, kök ucu: aynı eğik yüzey kanunu.\n\nHepsinde tek hikmet.",
+    "delil": {
+      "giris": "Dağ yolunu mühendis çizer. Keçinin yolunu kim gösterir?",
+      "basamaklar": [
+        "Canlılar kuvvet hesabı yapmaz.",
+        "Fakat bedenleri ve davranışları kanuna uygundur.",
+        "Uygunluk yaratılıştan gelir.",
+        "Yaratan hem kanunu hem canlıyı bilir.",
+        "O, yol gösteren Allah’tır."
+      ]
+    },
+    "soru": "Zor bir hedefe hangi küçük adımlarla ulaşabilirsin?"
+  },
+  "s8u5k4": {
+    "baslik": "Dönen Kolaylık",
+    "hicDusundunMu": "Kapı kolu olmasaydı kapıyı açmak neden bu kadar zor olurdu? Kapı kolu, direksiyon, musluk, tornavida… Kolu geniş, mili dar olunca küçük kuvvet büyük işe dönüşüyor.\n\nYarıçap oranı kazancı belirliyor, ama iş yine aynı.\n\nBu kadar çok yerde aynı kanunun işlemesi sana ne söylüyor?",
+    "temsil": {
+      "baslik": "Sıkışan Kapak",
+      "hikaye": "Bahçedeki musluğun başlığı kırılmıştı; geriye incecik bir mil kalmıştı. Nine parmaklarıyla çevirmeye çalıştı, olmadı. Yusuf da zorladı, parmakları kızardı. Su akmıyordu, fideler susuzdu.\n\nElif mile geniş bir başlık geçirdi. Nine iki parmağıyla dokundu; su şırıl şırıl aktı.\n\n“Kızım, sende pehlivan gücü mü var?” dedi Nine.\n\n“Güç aynı Nine,” dedi Elif. “Çevirdiğim yer milden uzaklaşınca iş kolaylaşıyor.”\n\nNine avucuna dolan suya baktı: “Yıllarca çevirdim de hiç düşünmedim. Demek bir avuç suya ulaşmam için bile bir kolaylık yaratılmış; üstüne bir de onu çevirecek bilek verilmiş.”\n\nYusuf bileğini sağa sola döndürüp inceledi. Sonra büyük bir bardak doldurdu, ninesine uzatıp elini öptü.",
+      "ders": "Aletlerle kolaylık bulmamız, maddeye verilen hizmet kanunlarındandır; kullanırken şükretmek gerekir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Büyük yarıçap", "metin": "Kol ne kadar genişse o kadar az kuvvet yeter. Ölçü sabittir." },
+      { "baslik": "Bak: Bedensel dönüş", "metin": "Bileğin dönebilmesi tornavidayı çevirmene imkân verir." },
+      { "baslik": "Bak: Kuyu çıkrığı", "metin": "Derinlerdeki su yukarı taşınır. Rızka ulaşmanın yolu kolaylaştırılmış." },
+      { "baslik": "Bak: Tek alet, iki iş", "metin": "Tornavida bazen çıkrık, bazen kaldıraç. Kullanan aklın kıymeti." },
+      { "baslik": "Bak: Gezegenlerin dönüşü", "metin": "Küçük musluktan dönen Dünya’ya kadar her yerde ölçülü hareket." }
+    ],
+    "birlik": "Bütün dönen araçlarda aynı kural: R büyürse kuvvet küçülür.\n\nBirliğin işareti.",
+    "delil": {
+      "giris": "Anahtarı tasarlayan kilidi bilir. Elin ve aletin uyumunu kim bildi?",
+      "basamaklar": [
+        "Silindirler kuvvet hesabı yapmaz.",
+        "Fakat ölçü ve kazanç şaşmaz.",
+        "Elimiz bu aletleri tutup çevirmeye uygundur.",
+        "Kanun, el ve akıl birlikte hazırlanmıştır.",
+        "Hazırlayan Allah’tır."
+      ]
+    },
+    "soru": "Bugün kimin hayatını küçük bir hareketle kolaylaştırabilirsin?"
+  },
+  "s8u5k5": {
+    "baslik": "Birlikte Dönen Çarklar",
+    "hicDusundunMu": "Saatin içindeki bir tek diş kırılsa zaman orada durur! Saatin içinde dişliler birbirine dokunup zıt yönde dönüyor; küçük dişli daha çok tur atıyor. Bisiklette kayış, zincir, pedal birlikte çalışıyor.\n\nBir diş kırılsa düzen aksar.\n\nSaat için usta şartsa, dakik dönen gök çarkları için?",
+    "temsil": {
+      "baslik": "Saatçinin Tezgâhı",
+      "hikaye": "Saatçi dede eski bir duvar saatini söktü; çarkları, yayları, vidaları tezgâha serdi. Bir kutuya doldurup Yusuf’a uzattı: “Salla bakalım, belki saat olur.”\n\nYusuf salladı, çevirdi, bir daha salladı. Kapağı açınca yalnız karışmış bir yığın gördü. “Yüz yıl sallasam olmaz!”\n\nDede her çarkı tek tek yerine oturttu. Küçük dişli hızlı, büyük dişli ağır döndü; tik tak sesi dükkânı doldurdu. Sonra minicik bir çarkı çıkardı. Saat hemen sustu.\n\nElif pencereden batan güneşe baktı: “O da her gün vaktinde. Dünya dönüyor, Ay dolanıyor, hiçbiri dişini atlamıyor.”\n\nDede gözlüğünü indirdi: “Kırk yıldır saat ayarlarım; saatimi hep göktekine bakarak düzeltirim. Onun Ustasını her tik takta selamlarım.”",
+      "ders": "Uyumlu parçalar, onları bir amaç için bir araya getireni gösterir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Ters ve aynı yön", "metin": "Temas eden dişli zıt, ara dişli ile aynı yön. Düzen küçük bir ekle değişir." },
+      { "baslik": "Bak: Sayılı tur", "metin": "40 dişli bir tur atınca 10 dişli dört tur atar. Matematik tekerlekte yürür." },
+      { "baslik": "Bak: Bileşik makine", "metin": "Bisiklet birçok basit makinenin ortaklığı. Beden de sayısız düzeneğin ortaklığı." },
+      { "baslik": "Bak: Tasarım adımları", "metin": "Sorun, seçim, çizim, deneme. Her iyi iş plan ister." },
+      { "baslik": "Bak: İşten kazanç yok", "metin": "Hiçbir düzenek enerji yaratamaz. Yoktan vermek yalnız Allah’a mahsustur." }
+    ],
+    "birlik": "Bütün çarklar tek amaç için döner; biri diğerinden ayrı iş yapmaz.\n\nAmacı koyan birdir.",
+    "delil": {
+      "giris": "Parçalar tezgâhta saat olmaz. Âlemin parçaları nasıl düzen olur?",
+      "basamaklar": [
+        "Parçalar amacı bilmez.",
+        "Fakat birlikte amaca hizmet eder.",
+        "Amaç, onu isteyen bir irade gösterir.",
+        "Kâinatta sayısız uyumlu düzen vardır.",
+        "Hepsinin Ustası Allah’tır."
+      ]
+    },
+    "soru": "Bir ekipte senin dişin eksik kalırsa ne olur?"
+  }
+}

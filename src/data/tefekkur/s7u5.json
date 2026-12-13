@@ -1,0 +1,114 @@
+{
+  "s7u5k1": {
+    "baslik": "Görünmeyen Tuğlalar",
+    "hicDusundunMu": "Sen, masan ve yıldızlar aynı çeşit küçücük parçalardan yapıldınız! Elindeki kalem, içtiğin su, sen… hepsi atomlardan. Atomda proton, nötron, elektron; çoğu yeri boşluk.\n\nProton sayısı değişince element değişiyor: aynı parçacıklar, farklı sayılarla demir de oluyor, oksijen de.\n\nGörmeyen, duymayan bu tuğlalar nasıl bir insanın gözünde birleşip görüyor?",
+    "temsil": {
+      "baslik": "Üç Harfli Kütüphane",
+      "hikaye": "Elif’e büyükçe bir kutu verildi. İçinde yalnız üç çeşit boncuk vardı: kırmızı, mavi, beyaz.\n\n“Üç boncukla ne yapılır ki?” dedi Yusuf. “İki günde sıkılırsın.”\n\nDede bir miktar aldı, özenle dizdi: “Bu demir olsun.” Sayıyı değiştirdi: “Bu altın.” Yine değiştirdi: “Bu da soluduğun oksijen.”\n\n“Hepsi aynı üç boncuk mu?”\n\n“Aynı. Fark yalnız sayıda ve dizilişte.”\n\nYusuf denemek için boncukları havaya attı. Yere saçıldılar; ne demir oldu ne altın. Elif tek tek toplarken, “Dizen biri olmadan olmuyor,” dedi. “Üstelik her dizişte sayıyı şaşırmaması gerek.”\n\nDede pencereden görünen ağacı, gölü, koşan çocuğu gösterdi: “Sayısını hiç şaşırmayan bir Dizen var evlat. Kütüphanesi de bütün âlem.”",
+      "ders": "Üç parçacıktan sayısız madde çıkarmak sonsuz bir ilim ve sanattır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Sayıyla kimlik", "metin": "6 protonlu her atom karbondur. Hiçbiri yanlışlıkla başka sayıda olup karbonluk iddia etmez." },
+      { "baslik": "Bak: Dengeli yükler", "metin": "Proton ve elektron sayısı eşit olunca atom nötrdür; dünya elektrikle savrulmaz." },
+      { "baslik": "Bak: Boşluktan sağlamlık", "metin": "Atomun çoğu boşluk, yine de masa sağlam. Az malzemeden sağlam eser." },
+      { "baslik": "Bak: Değişen modeller", "metin": "Dalton’dan bugüne model gelişti; bilim alçakgönüllüdür. Atom baştan beri aynı işi yapıyordu." },
+      { "baslik": "Bak: Atomdaki itaat", "metin": "Her atom kendine verilen yerde görev yapar; emre uymayan bir asker gibi davranmaz." }
+    ],
+    "birlik": "Yıldızdaki hidrojen ile bardağındaki hidrojen aynı yapıda.\n\nAynı tuğlayı her yerde aynı yapan birdir.",
+    "delil": {
+      "giris": "Harfler kendiliğinden kitap yazmaz. Atomlar canlı yazabilir mi?",
+      "basamaklar": [
+        "Atom akılsız ve şuursuzdur.",
+        "Fakat düzenli birleşip hikmetli eserler oluşturur.",
+        "Her atomun her eseri bilmesi gerekirdi; bu imkânsız.",
+        "O hâlde onları yazan bir Kâtip vardır.",
+        "O, her şeyi bilen Allah’tır."
+      ]
+    },
+    "soru": "Vücudundaki sayısız atom görevini yapıyor. Sen görevini yapıyor musun?"
+  },
+  "s7u5k2": {
+    "baslik": "Az Harf, Çok Kelime",
+    "hicDusundunMu": "Yakan ve yanan iki gaz birleşince ateşi söndüren su olur! Hidrojen yanıcı, oksijen yakmaya yardımcı. İkisi birleşince ateşi söndüren su oluyor!\n\nSodyum ve klor tek başına tehlikeli; birleşince sofra tuzu. On sekiz elementin sembolleri gibi harflerle sayısız madde yazılıyor.\n\nZıtlardan fayda çıkaran kim?",
+    "temsil": {
+      "baslik": "Yeni Bir Kelime",
+      "hikaye": "Yusuf harf kartlarını masaya döktü: anlamsız bir yığın. Elif iki kart seçip yan yana dizdi: “SU”. Başka iki kartla “AT”, sonra “EV” yazdı.\n\n“Harfler aynı, anlamlar bambaşka,” dedi.\n\nFen dersinde öğretmen anlattı: “Hidrojen yanar, oksijen yanmayı besler. İkisi birleşince ortaya su çıkar; ateşi söndürür. Sodyum ve klor tek başına tehlikelidir; birleşince sofranızdaki tuz olur.”\n\nYusuf hayretle, “Atomlar buna kendileri karar veremez,” dedi. “Ne olacaklarını bilmiyorlar.”\n\nÖğretmen gülümsedi: “Bir kelime gördüğünde yazanı düşünürsün. Her bileşik manalı bir kelime gibidir. Su sana ‘hayat’ der, tuz ‘lezzet’ der. Peki yazan sana ne demek istiyor?” Yusuf suyunu içerken bu soruyu düşündü.",
+      "ders": "Elementlerden bambaşka özellikte bileşik yaratmak, sanat ve kudretin işaretidir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Oranlı birleşme", "metin": "Su her zaman iki hidrojen, bir oksijen. Ölçü bozulursa başka madde olur. Mîzan sahibi şaşmaz." },
+      { "baslik": "Bak: Gruplar ve sıralar", "metin": "Periyodik tabloda elementler düzenle dizilir. İnsan bu düzeni keşfedip boş yerleri bile tahmin etti." },
+      { "baslik": "Bak: Sakin soygazlar", "metin": "Helyum, neon, argon pek tepkime vermez; balonlara ve lambalara güvenle konur." },
+      { "baslik": "Bak: Zehirden tuz", "metin": "Tehlikeli iki elementten lezzet ve ihtiyaç çıkar. Rahmet, beklenmedik yerden gelir." },
+      { "baslik": "Bak: Evrensel semboller", "metin": "H her dilde hidrojen. Kâinat düzeni ortak okunacak kadar açıktır." }
+    ],
+    "birlik": "Oksijen suda, toprakta, kanında aynı oksijen.\n\nTek malzemeyi her yerde işleyen tek Usta.",
+    "delil": {
+      "giris": "İki maddeden yepyeni özellik çıkması için bilgi nerede?",
+      "basamaklar": [
+        "Atomlar sonucun ne olacağını bilmez.",
+        "Fakat belli oranla faydalı bileşikler oluşturur.",
+        "Yeni özellik, parçalarda yoktu.",
+        "O özelliği veren, parçaların üstünde bir kudrettir.",
+        "O, Allah’tır."
+      ]
+    },
+    "soru": "Başkalarıyla birleşince ortaya çıkan güzel bir yanın var mı?"
+  },
+  "s7u5k3": {
+    "baslik": "Karışmak ve Kaybolmamak",
+    "hicDusundunMu": "Soluduğun hava bir karışım; oranı bozulsa ne olurdu? Şeker suda görünmez oluyor ama tadı duruyor. Hava birçok gazın karışımı; her biri kendini koruyor.\n\nSıcak suda, karıştırınca, küçük taneyle çözünme hızlanıyor.\n\nSoluduğun karışımın oranını kim ayarlı tutuyor?",
+    "temsil": {
+      "baslik": "Ölçülü Şerbet",
+      "hikaye": "Nine misafirleri için büyük bir sürahi şerbet hazırlıyordu: su, meyve, biraz bal. Yusuf yardım edeyim derken koca bir avuç tuz attı. Bir yudum alan yüzünü buruşturdu.\n\nElif, “Malzeme faydalı olsa da oran bozulunca şerbet içilmez oluyor,” dedi.\n\nDede derin bir nefes aldı: “Sen de her an bir şerbet içiyorsun: hava. İçinde azot, oksijen ve başka gazlar var. Oksijen çok fazla olsa küçük bir kıvılcım koca yangına dönerdi; az olsa merdivende bayılırdın.”\n\nYusuf pencereyi açtı. Parktaki ağaçlar hışırdıyor, arabalar geçiyor, fabrika bacası tütüyordu; yine de nefes alınabiliyordu.\n\n“Bunca kişi kullanıyor, bunca şey karışıyor,” dedi. “Şerbetin ölçüsünü kim koruyor?” Dede cevap yerine yeşil yaprakları gösterdi, sonra göğe baktı.",
+      "ders": "Hayata uygun karışımlar, ölçüyle hazırlayan bir Zat’ı gösterir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Kimliğini koruyan", "metin": "Karışımda maddeler özelliklerini saklar. Bir araya gelmek kaybolmak değildir." },
+      { "baslik": "Bak: Deniz suyu", "metin": "Tuzlu su berrak görünür ama içinde nice maddeler taşır; deniz canlılarına yurttur." },
+      { "baslik": "Bak: Alaşımlar", "metin": "Çelik ve bronz, karışınca daha dayanıklı olur. İnsan aklı bu imkânı işler." },
+      { "baslik": "Bak: Sabırlı çözünme", "metin": "Sıcaklık ve karıştırma süreci hızlandırır. Emek işi kolaylaştırır." },
+      { "baslik": "Bak: Süt karışımı", "metin": "Sütte yağ, protein, şeker, su bir arada; yavrunun ihtiyacına göre. O, Rezzâk’tır." }
+    ],
+    "birlik": "Hava, deniz, toprak, süt: hepsi ölçülü karışım.\n\nÖlçünün sahibi birdir.",
+    "delil": {
+      "giris": "Rastgele atılan malzemeyle lezzetli bir çorba olur mu?",
+      "basamaklar": [
+        "Gazlar kendi oranlarını ayarlayamaz.",
+        "Fakat havanın oranı uzun zamandır hayata uygundur.",
+        "Uygunluk ve devam, gözetimi gösterir.",
+        "Gözeten, canlıları bilmelidir.",
+        "O, Hafîz olan Allah’tır."
+      ]
+    },
+    "soru": "Farklı insanlarla kimliğini kaybetmeden nasıl güzel birlikte olabilirsin?"
+  },
+  "s7u5k4": {
+    "baslik": "Ayıklayan Akıl",
+    "hicDusundunMu": "Deniz tuzlu, yağmur tatlı. Tuz yolda nerede kaldı? Demir tozunu mıknatıs çekiyor, kumu süzgeç tutuyor, tuz buharlaştırınca geri geliyor. Madde kaybolmuyor.\n\nBöbrek de süzüyor, toprak suyu arıtıyor, güneş denizden tatlı su çıkarıyor.\n\nBu ayıklama özelliklerini maddeye kim koydu?",
+    "temsil": {
+      "baslik": "Dağınık Sandık",
+      "hikaye": "Elif’in dikiş kutusu devrildi: boncuk, iğne, düğme, kum gibi ince pullar birbirine karıştı. Tek tek ayıklasa akşam olurdu. Bir mıknatıs gezdirdi, iğneler hemen yapıştı. Sonra elekle pulları ayırdı.\n\n“Her birinin huyunu bilince ne kolaymış!” dedi.\n\nYusuf pencereden yağmura bakıyordu: “Bu su denizden geliyorsa neden tuzlu değil?”\n\nElif tencerede tuzlu su kaynattı, kapağı tuttu. Kapaktaki damlaların tadına baktı: tatlıydı. Tuz dipte kalmıştı. “Güneş suyu kaldırıyor, tuz aşağıda bekliyor,” dedi.\n\nYusuf, “Demek gökte de her gün bir ayıklama yapılıyor,” dedi. “Güneş kimin susadığını bilmez, bulut da bilmez.” Camdan akan damlaya parmağını uzattı: “Bilen biri, bize süzülmüş su gönderiyor.”",
+      "ders": "Karışmış şeyleri ayırabilecek özellikler ve tabiattaki arıtma, Allah’ın rahmetindendir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Yağmurun damıtması", "metin": "Deniz suyu buharlaşınca tuz geride kalır; tatlı su iner. Büyük bir arıtma tesisi." },
+      { "baslik": "Bak: Toprak süzgeci", "metin": "Toprak katmanlarından geçen su berraklaşır; pınarlardan akar." },
+      { "baslik": "Bak: Farklı huylar", "metin": "Tane büyüklüğü, mıknatıslanma, yoğunluk… Her fark bir ayıklama yolu." },
+      { "baslik": "Bak: Geri dönüşüm", "metin": "Atığı ayırmak israfı azaltır. Temizliği sevene yakışan bir iştir." },
+      { "baslik": "Bak: Sırayla düşünmek", "metin": "Önce mıknatıs, sonra süzme, sonra buharlaştırma. Plan yapan akıl bir nimettir." }
+    ],
+    "birlik": "Mutfakta süzgeç, gökte bulut: aynı ayırma kuralları.\n\nKuralın sahibi birdir.",
+    "delil": {
+      "giris": "Denizden tatlı su çıkaran fabrika pahalıdır. Gökteki arıtma kimin?",
+      "basamaklar": [
+        "Güneş tatlı suya ihtiyacı olanı bilmez.",
+        "Fakat denizden tuzsuz su yükselir.",
+        "Bu su canlılara ulaşır.",
+        "İhtiyacı bilen bir rahmet vardır.",
+        "O, yağmuru indiren Allah’tır."
+      ]
+    },
+    "soru": "Bir bardak temiz suyun sana gelmek için kaç yoldan geçtiğini düşündün mü?"
+  }
+}

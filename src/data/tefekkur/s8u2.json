@@ -1,0 +1,142 @@
+{
+  "s8u2k1": {
+    "baslik": "Hücredeki Sarmal Kitap",
+    "hicDusundunMu": "İçinde hiç okumadığın, ama her an okunan dev bir kitap var! Hücrelerinin çekirdeğinde DNA adlı çift sarmal bir molekül var. Harfleri yalnız dört: A, T, G, C. A ile T, G ile C eşleşiyor.\n\nBölünmeden önce fermuar gibi açılıp kendini kopyalıyor, hatalar onarılabiliyor. 46 kromozomda sana dair bilgiler paketli.\n\nDört harfle bu kitabı kim yazdı?",
+    "temsil": {
+      "baslik": "Gözle Görülmeyen Kütüphane",
+      "hikaye": "Elif’e bilim merkezinde küçücük bir boncuk gösterdiler. “Bunun içinde bir kütüphane olduğunu düşün,” dediler. Sonra büyütülmüş bir modeli açtılar: kıvrım kıvrım sarılmış, upuzun bir çift şerit. Dört harfle yazılmıştı; göz rengi, saç şekli, büyüme tarifi hep oradaydı. Üstelik bölünmeden önce kendini kopyalıyor, yanlış harfi düzeltiyordu.\n\nYusuf omuz silkti: “Harfler zamanla rastgele dizilmiştir.”\n\nElif bir torbadan harf taşları çıkardı: “Çek bakalım.” Yusuf yirmi kez denedi; anlamlı tek bir cümle çıkmadı.\n\n“Kumsalda ‘Merhaba’ yazısı görsen dalga yazdı der misin?” dedi Elif. “Bir kelimeye yazar arıyorsak, seni baştan sona anlatan kütüphane yazarsız mı olur?”\n\nYusuf modele uzun uzun baktı. Sonra kendi avucunu açtı; her hücresinde o kitabın bulunduğunu düşündü.",
+      "ders": "Anlamlı yazı yazarını gösterir. Hücredeki kitabın Yazarı, her şeyi bilen Allah’tır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Az harfle sonsuz çeşit", "metin": "Dört bazın farklı dizilişiyle sayısız canlı özelliği ortaya çıkıyor. Az malzemeden sonsuz sanat." },
+      { "baslik": "Bak: Eşini bilen baz", "metin": "A’nın karşısına T, G’nin karşısına C. Eşleşme düzeni kopyanın doğruluğunu sağlar." },
+      { "baslik": "Bak: Onarım nöbeti", "metin": "Hatalar düzeltilebilir. Yazıyı korumak için bekçiler konmuş. O, Hafîz’dir." },
+      { "baslik": "Bak: Paketlenmiş bilgi", "metin": "Uzun DNA sarılıp kromozom olur; küçücük çekirdeğe sığar." },
+      { "baslik": "Bak: Gen ve protein", "metin": "Gen tarif verir, protein yapılır, özellik görünür. Tarifin okunması bile bir sistemdir." }
+    ],
+    "birlik": "Gülün, balığın, insanın DNA’sı aynı dört harfle yazılmış.\n\nAynı alfabe, tek Yazarı düşündürür.",
+    "delil": {
+      "giris": "Bir kitabın mürekkebi kitabı yazabilir mi?",
+      "basamaklar": [
+        "Moleküller harf ve anlam bilmez.",
+        "Fakat DNA’da anlamlı ve işleyen bilgi vardır.",
+        "Bilgi, bilenden gelir.",
+        "Her canlı hücresinde yazı sürdürülüyor.",
+        "O, kalemiyle her şeyi takdir eden Allah’tır."
+      ]
+    },
+    "soru": "Sana özel yazılmış bu kitabı düşününce kendine nasıl bakıyorsun?"
+  },
+  "s8u2k2": {
+    "baslik": "Aile Sofrasından Miras",
+    "hicDusundunMu": "Milyarlarca insan arasında senin bir eşin daha yok! Göz rengin, kan grubun, saçının şekli anne ve babandan gelen alellerle belirleniyor. Kız ya da erkek olma ihtimali her doğumda yarı yarıya.\n\nBezelyelerde oranlar öngörülebiliyor; yine de hangi çocuğun nasıl olacağını kimse kesin bilemiyor.\n\nİhtimaller arasından seni seçen kim?",
+    "temsil": {
+      "baslik": "Aynı Bahçeden Farklı Çiçekler",
+      "hikaye": "Nine baharda aynı keseden aldığı bezelyeleri ekti. Filizler büyüdü, tohum verdi; çoğu sapsarı ve düzgünken birkaçı farklı çıktı.\n\nYusuf, “Bunlar da benim gibi,” dedi buruk bir sesle. “Ablama hiç benzemiyorum. Herkes onun gözlerini övüyor.”\n\nElif deftere bir çaprazlama karesi çizdi: “Bak, olasılıkları yazabiliyoruz. Ama sırada hangisinin geleceğini seçemiyoruz.”\n\nNine tanelerden birini Yusuf’un avucuna koydu: “Annen de baban da senin göz rengini seçmedi. İhtimaller çoktu; içlerinden bir tanesi gerçek oldu, o da sensin. Hangisinin olacağını bilen biri seçti.”\n\nAkşam yemeğinde Yusuf ablasına baktı, sonra aynaya. İkisi de aynı anne babadandı, ikisi de bambaşkaydı. Farklı olmalarını ilk kez güzel buldu.",
+      "ders": "Benzerlik de farklılık da kurallar içinde yaratılır; her insan özel bir takdirle gelir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Kurallı miras", "metin": "Baskın, çekinik aleller belli oranlarla dağılır. Miras bile ölçülüdür." },
+      { "baslik": "Bak: Sakli emanet", "metin": "Çekinik bir özellik yıllarca gizli kalıp torunda görünebilir. Hiçbir bilgi kaybolmamış." },
+      { "baslik": "Bak: Yeryüzünde yüz imzası", "metin": "Milyarlarca insan, milyarlarca farklı yüz. Tekrarsız yaratan Musavvir’dir." },
+      { "baslik": "Bak: Tedbirli karar", "metin": "Akraba evliliği taşınan hastalık genlerinin buluşma riskini artırır. Bilmek, sorumlu davranmayı sağlar." },
+      { "baslik": "Bak: Herkes değerli", "metin": "Kimse genini seçmedi; hiç kimse özelliğiyle küçümsenemez." }
+    ],
+    "birlik": "Bezelye de insan da aynı kalıtım kurallarına uyar.\n\nKural koyan birdir.",
+    "delil": {
+      "giris": "Aynı anne babadan farklı çocuklar: seçim kimin?",
+      "basamaklar": [
+        "Hücreler kimin doğacağını planlamaz.",
+        "Kurallar ihtimalleri verir, sonucu tek kişi olarak gerçekleştirir.",
+        "Her kişi eksiksiz ve özel doğar.",
+        "Seçen ve şekil veren irade sahibidir.",
+        "O, dilediğini yaratan Allah’tır."
+      ]
+    },
+    "soru": "Ailenden aldığın hangi güzel özelliğe şükrediyorsun?"
+  },
+  "s8u2k3": {
+    "baslik": "Değişen ve Korunan",
+    "hicDusundunMu": "Yazın rengin koyulaşır, kışın geri döner. Peki sen değiştin mi? Çuha çiçeği aynı genle serin yerde kırmızı, sıcakta beyaz açabiliyor. Güneşte esmerleşen kışın eski rengine dönüyor: modifikasyon.\n\nRadyasyon ya da bazı kimyasallar ise DNA dizilimini kalıcı değiştirebiliyor: mutasyon.\n\nBiri esnek, biri korunması gereken yazı. Bu dengeyi kim kurdu?",
+    "temsil": {
+      "baslik": "Elbise ve Kimlik",
+      "hikaye": "Elif yaz tatilinden bronzlaşmış döndü. Yusuf, “Artık sen başkasısın, seni tanıyamadım!” diye takıldı.\n\nKış ortasında rengi eski hâline döndü. “Elbisem değişti, ben aynıyım,” dedi Elif. “Buna modifikasyon deniyor.”\n\nDede kütüphaneden sevdiği bir kitabı getirdi. Yusuf sayfayı çevirirken mürekkep şişesine çarptı; birkaç kelime okunmaz oldu. Silmeye çalıştıkça dağıldı.\n\nDede, “Kapağın tozlanması silinir,” dedi, “ama yazının bozulması kolay düzelmez. Hücrendeki yazı da böyle; onu radyasyondan, zararlı maddelerden korumak gerekir.”\n\nElif çantasına şapkasını koydu. “Bize güneşte korunsun diye renk değiştiren bir deri de verilmiş, tedbir alacak akıl da,” dedi. Dede lekeli sayfayı kurutup gülümsedi: “İkisine de şükür gerek.”",
+      "ders": "Canlıya çevreye göre esneklik, DNA’ya korunma verilmiştir. İkisi de hikmetlidir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Esnek yaratılış", "metin": "Gen değişmeden işleyiş değişir; canlı çevresine ayak uydurur. Latîf bir ayar." },
+      { "baslik": "Bak: Güneşte koruyan boya", "metin": "Cilt güneşte daha çok boya maddesi üretip korunmaya çalışır. Siper içeriden hazırlanıyor." },
+      { "baslik": "Bak: Çeşitlilik tohumu", "metin": "Bazı mutasyonlar zararlı, bazıları etkisiz, bazıları yeni farklar oluşturur. Hiçbir şey Allah’ın ilmi dışında değildir." },
+      { "baslik": "Bak: Korunma sorumluluğu", "metin": "Radyasyon, zararlı kimyasal ve aşırı güneşten sakınırız. Emaneti korumak görevimizdir." },
+      { "baslik": "Bak: Üç soru", "metin": "Kalıcı mı, dönüyor mu, aktarılıyor mu? Doğru soru, doğru hükme götürür." }
+    ],
+    "birlik": "Çuha çiçeğinden tavşana, aynı gen ve çevre ilişkisi.\n\nHepsinin kanununu koyan birdir.",
+    "delil": {
+      "giris": "Hem sabit hem esnek bir yazı nasıl tasarlanır?",
+      "basamaklar": [
+        "Genler sıcaklığı düşünüp karar veremez.",
+        "Fakat çevreye göre ölçülü tepki verir.",
+        "Esneklik sınırlı, kimlik korunuyor.",
+        "Böyle bir denge ilim ister.",
+        "O, her şeyi bilen Allah’tır."
+      ]
+    },
+    "soru": "Çevren değişince değişmeden koruman gereken değerlerin neler?"
+  },
+  "s8u2k4": {
+    "baslik": "Her Yurda Uygun Donanım",
+    "hicDusundunMu": "Kutupta kısa kulak, çölde uzun kulak. Bu terzi kim? Kutup tilkisinin küçük kulakları ısıyı korur, çöl tilkisinin uzun kulakları serinletir. Deve yağını hörgücünde taşır. Kaktüs yaprağını iğne yapar. Yaprak böceği yaprak gibi görünür.\n\nCanlılar bunu isteyerek kazanmaz.\n\nO hâlde her yurda göre bu donanım nasıl ve kimden?",
+    "temsil": {
+      "baslik": "Yolculuk Sandığı",
+      "hikaye": "Müzede iki tilki yan yana duruyordu. Biri kar beyazı, tombul ve küçük kulaklı; öteki kum renginde, ince ve kocaman kulaklıydı.\n\nYusuf, “Biri üşümüş kalın giyinmiş, biri terlemiş ince giyinmiş,” dedi. “Kendileri ayarlamış.”\n\nElif, “Sen kışın istedin diye kürk çıkarabilir misin?” dedi. “Yavru tilki daha karı görmeden o kürkle doğuyor.”\n\nRehber başka camları gösterdi: yaprağa benzeyen böcek, iğne yapraklı kaktüs, geniş tabanlı deve. “Bu özellikler canlının isteğiyle oluşmaz,” dedi. “Uygun olanlar yaşar ve yavrularına aktarır.”\n\nElif, “Bu da konmuş bir kural,” diye düşündü yüksek sesle. “Bir komutan askerini kutba gönderirken palto, çöle gönderirken gölgelik verir. Burada her yurda göre donanım var. Hazırlayan, yurdu da yolcuyu da biliyor.”",
+      "ders": "Canlılardaki uyum özellikleri, onları yaşadıkları ortama göre donatan Allah’ın sanatıdır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Gizlenme elbisesi", "metin": "Kamuflaj ve taklit, zayıfı korur. Renk ve desen ustaca seçilmiş gibi durur." },
+      { "baslik": "Bak: Yol bilen kuşlar", "metin": "Göç, kış uykusu, gece avı: davranışlarda bile uyum vardır." },
+      { "baslik": "Bak: Çeşitlilik hazinesi", "metin": "Aynı türde farklılıklar vardır; ortam değişince bazıları hayatta kalır. Tür böyle korunur." },
+      { "baslik": "Bak: Doğal seçilim", "metin": "Uygun özellikli olanlar daha çok yaşayıp ürer. Bu da koyulan kurallardan biridir; kuralı koyan unutulmaz." },
+      { "baslik": "Bak: Direnç uyarısı", "metin": "Böcekler ilaca dirençli hâle gelebilir. Müdahalemizi ölçülü yapmalıyız." }
+    ],
+    "birlik": "Kutup, çöl, deniz… her yurda uygun sanat.\n\nBütün yurtları bilen tek Sanatkâr.",
+    "delil": {
+      "giris": "Bir dalgıç kıyafeti tasarımcısını gösterir. Balığın bedeni?",
+      "basamaklar": [
+        "Canlı yaşayacağı yerin şartlarını önceden planlayamaz.",
+        "Fakat donanımı ortamına uygundur.",
+        "Uygunluk sayısız türde görülür.",
+        "Ortamı da canlıyı da bilen biri gerekir.",
+        "O, rızık ve yurt veren Allah’tır."
+      ]
+    },
+    "soru": "Sana verilen hangi özellik bulunduğun yerde seni güçlü kılıyor?"
+  },
+  "s8u2k5": {
+    "baslik": "Emanete Dokunan Akıl",
+    "hicDusundunMu": "Küçücük bir bakteri hasta bir çocuğa ilaç hazırlayabiliyor! Bakteriye insülin geni aktarılınca şeker hastalarına ilaç üretiliyor. Aşılar bağışıklığa mikrobu tanıtıyor.\n\nAynı araçlar yanlış kullanılınca çeşitliliği azaltabilir, ahlak sorunları doğurabilir.\n\nBu güçlü anahtarı eline alan insan neye göre kullanmalı?",
+    "temsil": {
+      "baslik": "Saray Anahtarı",
+      "hikaye": "Bir sultan usta bahçıvanına bahçenin bazı kapılarının anahtarını verdi. “Aşı yap, hasta ağacı iyileştir, verimi artır,” dedi. “Ama bahçemin düzenini bozma.”\n\nBahçıvanın çırağı Yusuf sabırsızdı: “Anahtar elimde. Demek her istediğimi yaparım!” Sonucunu düşünmeden iki fidanı birbirine karıştırdı; ikisi de kurudu.\n\nElif kuruyan dalları gösterdi: “Anahtar sahiplik değil, emanet. Kapıyı açabiliyorsun diye bahçe senin olmuyor.”\n\nBahçıvan yeni bir şey denemeden önce hep üç soru sorardı: “Kime faydası var? Zararı olur mu? Sahibi razı olur mu?” Bir hastalık çıktığında bilgisiyle ağaçları kurtardı; bahçe yıllarca meyve verdi.\n\nYusuf anahtarı eline bir daha aldığında önce o üç soruyu sordu.",
+      "ders": "Bilim güçlü bir emanettir; fayda, sorumluluk ve ahlakla kullanılmalıdır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Ortak dil", "metin": "İnsan geni bakteride de okunabiliyor. Canlılar ortak bir yazıyla yaratılmış." },
+      { "baslik": "Bak: Hafızalı savunma", "metin": "Bağışıklık sistemi tanıdığı mikrobu hatırlar. Aşı bu verilmiş yeteneği kullanır." },
+      { "baslik": "Bak: Küçük işçiler", "metin": "Bakteriler ilaç üretir, atık temizler. Küçücük canlılar hizmete uygun." },
+      { "baslik": "Bak: Yarar ve zarar", "metin": "GDO ve klonlama tartışılır. Kanıta ve ahlaka bakarak karar verilir." },
+      { "baslik": "Bak: Değiştirmek ve yaratmak", "metin": "İnsan var olan geni aktarır; hayatı yoktan var edemez. Yaratmak yalnız O’na aittir." }
+    ],
+    "birlik": "Bütün canlılarda işleyen kalıtım dili aynı.\n\nDili veren birdir; sorumluluk da hepimize.",
+    "delil": {
+      "giris": "Bir yazıyı kopyalayan, yazıyı ilk yazan mıdır?",
+      "basamaklar": [
+        "Bilim insanı mevcut genleri inceler ve taşır.",
+        "Genleri, hücreyi ve kuralları kendisi yapmadı.",
+        "Onlar o gelmeden önce işliyordu.",
+        "İlk yazan, hepsinden üstün ilim sahibidir.",
+        "O, yaratan Allah’tır."
+      ]
+    },
+    "soru": "Bilim insanı olsaydın hangi sınırı asla aşmazdın?"
+  }
+}

@@ -1,0 +1,1845 @@
+[
+ {
+  "id": "s5u1",
+  "sira": 1,
+  "baslik": "Gökyüzündeki Komşularımız ve Biz",
+  "emoji": "🌞",
+  "konular": [
+   {
+    "id": "s5u1k1",
+    "baslik": "Gökyüzündeki Komşumuz: Güneş",
+    "kodlar": [
+     "FB.5.1.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Güneş nedir?",
+      "metin": "Güneş, kendi ışığını ve ısısını üreten dev bir **yıldızdır**. Dünya’ya en yakın yıldız olduğu için gökyüzünde diğer yıldızlardan çok daha büyük ve parlak görünür. Güneş çok sıcak gazlardan oluşan dev bir küredir; üzerinde yürünebilecek katı bir yüzeyi yoktur.\nDünya, Güneş’in etrafında dolanır. Dünya’daki yaşam için gerekli ışık ve ısının hemen hemen tamamı Güneş’ten gelir.",
+      "gorsel": {
+       "dosya": "s5u1k1-gunes.jpg",
+       "alt": "Yüzeyinde koyu lekeler görülen parlak, sıcak gaz küresi Güneş."
+      }
+     },
+     {
+      "baslik": "Güneş’in büyüklüğü ve uzaklığı",
+      "metin": "Güneş çok büyük bir gök cismidir ancak Dünya’dan çok uzakta olduğu için gökyüzünde küçük görünür.",
+      "gorsel": {
+       "dosya": "s5u1k1-buyukluk.jpg",
+       "alt": "Büyük Güneş'in yanında küçük bir nokta gibi kalan Dünya; çizim ölçeksizdir."
+      }
+     },
+     {
+      "baslik": "Güneş’in yapısı",
+      "metin": "Güneş, sıcak gazlardan oluşur ve tıpkı bir soğan gibi katman katmandır. Merkezinde bulunan çekirdeğindeki sıcaklık, yüzeyindeki sıcaklıktan çok daha yüksektir.",
+      "gorsel": {
+       "dosya": "s5u1k1-e8a.jpg",
+       "alt": "Güneş'in katmanlı yapısı: çekirdek ve yüzey"
+      }
+     },
+     {
+      "baslik": "Güneş dönüyor mu?",
+      "metin": "Evet, Güneş de Dünya gibi **kendi ekseni etrafında döner**. Güneş kendi ekseni etrafındaki dönme hareketini batıdan doğuya doğru (saatin dönme yönünün tersine) gerçekleştirir. Bunu anlamamızı sağlayan şey Güneş lekeleridir. Güneş lekeleri, Güneş’in yüzeyinde koyu renkli görünen bölgelerdir. Bir leke günler içinde Güneş görüntüsünün bir kenarından diğerine kayar. Bu, lekenin değil Güneş’in döndüğünün kanıtıdır. Güneş'in kendi ekseni etrafında döndüğünü Güneş lekelerini gözlemleyerek ispatlayan bilim insanı Galileo Galilei'dir.",
+      "gorsel": {
+       "dosya": "s5u1k1-donme.jpg",
+       "alt": "Ekseni etrafında dönen Güneş ve lekelerinin yer değiştirdiği üç görünüm."
+      }
+     },
+     {
+      "baslik": "Güvenli gözlem ve bilgi toplama",
+      "metin": "Güneş’e **asla** çıplak gözle, dürbünle, teleskopla ya da sıradan güneş gözlüğüyle doğrudan bakılmaz; kalıcı göz hasarı oluşur. Güvenli gözlem için uzman gözetiminde uygun güneş filtreleri ya da görüntüyü dolaylı yansıtma yöntemleri kullanılır.\nBilgi toplarken önce hangi araçları kullanacağını belirle (kitap, ansiklopedi, bilim kurumlarının siteleri, planetaryum, uzman), bilgiyi en az iki güvenilir kaynakta karşılaştırarak doğrula ve bulduklarını not defterine kaydet.\nGüneş’i incelemek için 2018’de uzaya gönderilen **Parker uzay aracı**, Güneş’e en çok yaklaşan insan yapımı nesnedir. Topladığı veriler, bilim insanlarının Güneş’in yapısını ve dönme hareketini daha iyi anlamasına yardım eder.",
+      "gorsel": {
+       "dosya": "s5u1k1-gozlem.jpg",
+       "alt": "Öğrenci karton kutudan yaptığı düzenekle Güneş'in görüntüsünü kâğıt üzerinde izliyor."
+      }
+     },
+     {
+      "baslik": "Güneş’in Katmanları ve Sıcaklığı",
+      "metin": "Güneş de Dünya gibi katmanlardan oluşan sıcak gaz küresidir. Yüzeyinden merkezine doğru gidildikçe sıcaklığı büyük ölçüde artar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u1k1-K1.jpg",
+       "alt": "Güneş’in Katmanları ve Sıcaklığı"
+      }
+     },
+     {
+      "baslik": "Güneş Lekeleri ve Dönme Hareketi",
+      "metin": "Güneş lekeleri, Güneş yüzeyindeki sıcaklığı diğer bölgelere göre daha düşük olan koyu renkli alanlardır. Bu lekelerin aynı yönde kayması Güneş’in kendi etrafında saatin dönme yönünün tersine döndüğünü kanıtlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u1k1-K2.jpg",
+       "alt": "Güneş Lekeleri ve Dönme Hareketi"
+      }
+     },
+     {
+      "baslik": "Uzaklık ve Görünen Büyüklük",
+      "metin": "Güneş, Dünya’dan çok daha büyük olmasına rağmen Dünya’ya çok uzak olduğu için gökyüzünde küçük görünür. Uzaktaki büyük cisimler, yakındaki küçük cisimlerle aynı büyüklükte algılanabilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u1k1-K3.jpg",
+       "alt": "Uzaklık ve Görünen Büyüklük"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u1k2",
+    "baslik": "Gökyüzündeki Komşumuz: Ay",
+    "kodlar": [
+     "FB.5.1.2",
+     "FB.5.1.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Ay’ın özellikleri",
+      "metin": "Ay, Dünya’nın tek doğal uydusudur. Dünya’ya yaklaşık 384 bin km uzaklıktadır.\nAy kayalardan oluşan katı bir gök cismidir. Yüzeyi **kraterlerle** (çukurlarla), dağlarla ve düzlüklerle kaplıdır. Ay’ın atmosferi yok denecek kadar incedir; bu yüzden orada rüzgâr ve yağış gibi hava olayları olmaz. Atmosfer çok ince olduğu için gündüz ile gece sıcaklıkları arasındaki fark çok büyüktür.\nKraterler, Ay yüzeyine gök taşlarının düşmesiyle oluşan irili ufaklı çukurlardır. Hava olayları olmadığı için astronotların ayak izleri ve uzay araçlarının tekerlek izleri Ay yüzeyinde uzun yıllar değişmeden kalır.",
+      "gorsel": {
+       "dosya": "s5u1k2-yuzey.jpg",
+       "alt": "Ay yüzeyinin yakın görünümü: kraterler, açık ve koyu bölgeler."
+      }
+     },
+     {
+      "baslik": "Ay kendi ışığını üretmez",
+      "metin": "Ay bir ışık kaynağı değildir. Gece gökyüzünde parlak görünmesinin nedeni **Güneş’ten gelen ışığı yansıtmasıdır**. Ay’ın Güneş’e dönük yarısı her zaman aydınlıktır, diğer yarısı karanlıktır.",
+      "gorsel": {
+       "dosya": "s5u1k2-isik.jpg",
+       "alt": "Güneş'ten gelen ışık Ay'dan yansıyarak Dünya'ya ulaşıyor."
+      }
+     },
+     {
+      "baslik": "Dönme ve dolanma",
+      "metin": "Ay hem kendi ekseni etrafında **döner** hem de Dünya’nın çevresinde **dolanır**. Ay’ın kendi etrafında bir tur dönmesi ile Dünya’nın çevresinde bir tur dolanması yaklaşık aynı sürede (yaklaşık 27 günde) gerçekleşir. Bu yüzden Dünya’dan Ay’ın hep aynı yüzünü görürüz.\nDünya da Güneş’in çevresinde dolanır; Ay, Dünya ile birlikte Güneş’in çevresindeki yolculuğa katılır.\nAy’ın kendi ekseni etrafında dönmesi ve Dünya’nın çevresinde dolanması saatin dönme yönünün tersine doğrudur.",
+      "gorsel": {
+       "dosya": "s5u1k2-ayniyuz.jpg",
+       "alt": "Dünya'nın çevresinde saat yönünün tersine dolanan Ay'ın dört konumu; Ay üzerindeki kırmızı nokta hep Dünya'ya bakıyor."
+      }
+     },
+     {
+      "baslik": "Ay’ın evreleri",
+      "metin": "Ay’ın görünüşü gün gün değişir; buna **Ay’ın evreleri** denir. Evreler yaklaşık 29,5 günde (bir ayda) kendini tekrarlar.\nEvrelerin nedeni, Ay’ın Dünya çevresinde dolanırken Güneş, Dünya ve Ay’ın konumlarının sürekli değişmesidir. Ay’ın Güneş’e bakan yarısı hep aydınlıktır; ama biz Dünya’dan bu aydınlık yarının farklı miktarlarını görürüz.\n- **Yeni Ay:** Aydınlık yüz bize dönük olmadığı için Ay görünmez.\n- **İlk dördün:** Ay’ın yarısı aydınlık görünür ve her gün biraz daha büyür.\n- **Dolunay:** Aydınlık yüzün tamamı görünür.\n- **Son dördün:** Yarısı aydınlık görünür ve her gün biraz daha küçülür.\nBu dört evre Ay’ın **ana evreleridir**; aralarındaki geçişlerde görülen **hilal** ve **şişkin ay** ise **ara evrelerdir**. Ana evreler arasında yaklaşık bir hafta vardır. İlk dördünde Ay “D” harfi gibi, son dördünde ise “ters D” harfi gibi görünür.",
+      "gorsel": {
+       "dosya": "s5u1k2-evreler.jpg",
+       "alt": "Güneş ışığı soldan geliyor; Dünya çevresindeki 8 konumda Ay ve her konumun Dünya’dan görünüşü: Yeni Ay, Hilal, İlk Dördün, Şişkin Ay, Dolunay, Şişkin Ay, Son Dördün, Hilal. Evreler, Ay’ın aydınlanan yüzünü farklı açılardan görmemizle oluşur."
+      }
+     },
+     {
+      "baslik": "Evreler Dünya’nın gölgesiyle oluşmaz",
+      "metin": "Çok yapılan bir yanılgı, evrelerin Dünya’nın gölgesinin Ay’a düşmesiyle oluştuğunu sanmaktır. Oysa evreler, Ay’ın Dünya çevresinde dolanırken aydınlık yarısının bize farklı miktarlarda görünmesiyle oluşur.\nEvreleri anlamanın en iyi yolu bir model kurmaktır: karanlık bir odada lamba (Güneş), bir top (Ay) ve kendi başın (Dünya) ile topu başının çevresinde döndürerek aydınlık kısmın nasıl değiştiğini gözleyebilirsin.",
+      "gorsel": {
+       "dosya": "s5u1k2-g1a.jpg",
+       "alt": "Karanlık odada lamba ve çocuğun elindeki top: topun yalnız lambaya bakan yarısı aydınlık (Ay evreleri modeli)"
+      }
+     },
+     {
+      "baslik": "Modeli sınamak ve yenilemek",
+      "metin": "Bilim insanları bir model önerir, sonra yeni kanıtlar ortaya çıktıkça modeli yeniler.\nİyi bir model gözlemlerle uyumlu olmalı ve yeni durumlar için doğru tahminler yapabilmelidir."
+     },
+     {
+      "baslik": "Ay’da Krater Oluşumu Deneyi",
+      "metin": "Ay’ın atmosferi yok denecek kadar ince olduğu için gök taşları Ay yüzeyine çarpar. Bu çarpmalar sonucunda Ay yüzeyinde krater adı verilen irili ufaklı çukurlar oluşur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u1k2-K2.jpg",
+       "alt": "Ay’da Krater Oluşumu Deneyi"
+      }
+     },
+     {
+      "baslik": "Ay’ın Işığı Yansıtması",
+      "metin": "Ay bir ışık kaynağı değildir, kendi ışığını üretmez. Güneş’ten aldığı ışığı yansıttığı için Dünya’dan hem gece hem de gündüz görülebilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u1k2-K3.jpg",
+       "alt": "Ay’ın Işığı Yansıtması"
+      }
+     },
+     {
+      "baslik": "Ay yüzeyindeki ayak izi",
+      "metin": "Ay'da atmosfer ve rüzgâr olmadığı için yüzeydeki izler çok uzun süre bozulmadan kalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u1k2-F1.jpg",
+       "alt": "Ay yüzeyindeki ayak izi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u1k3",
+    "baslik": "Dünya’mız ve Gökyüzündeki Komşularımız",
+    "kodlar": [
+     "FB.5.1.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Üç gök cisminin büyüklükleri",
+      "metin": "Güneş, Dünya ve Ay boyutları çok farklı üç gök cismidir. Maddelerin ve cisimlerin uzayda (boşlukta) kapladıkları yere **hacim** denir.\nHacim bakımından en büyük **Güneş**, ardından **Dünya**, en küçük de **Ay**’dır: Güneş, Dünya’dan çok daha büyüktür; Dünya da Ay’dan daha büyüktür.",
+      "gorsel": {
+       "dosya": "s5u1k3-buyukluk.jpg",
+       "alt": "Güneş, Dünya ve Ay büyüklük karşılaştırması: en büyüğü Güneş, en küçüğü Ay."
+      }
+     },
+     {
+      "baslik": "Uzaklıklar",
+      "metin": "Dünya ile Ay arasındaki uzaklık yaklaşık 384 bin km’dir. Güneş ise Dünya’ya Ay’dan çok daha uzaktır.\nBu büyük uzaklıklar yüzünden gökyüzünde Güneş’i ve Ay’ı yaklaşık aynı büyüklükte görürüz; oysa Güneş, Ay’dan çok daha büyüktür. Büyüklük ile uzaklık birbirini dengeler.",
+      "gorsel": {
+       "dosya": "s5u1k3-uzaklik.jpg",
+       "alt": "Dünya ile Ay birbirine yakın, Güneş ise çok uzakta; çizim ölçeksizdir."
+      }
+     },
+     {
+      "baslik": "Dünya’nın hareketleri",
+      "metin": "Dünya iki hareket yapar:\n- **Dönme:** Dünya kendi ekseni etrafında yaklaşık 24 saatte bir tur döner. Bu hareket **gece ile gündüzü** oluşturur. Güneş’in doğup batması Dünya’nın dönmesi yüzündendir.\n- **Dolanma:** Dünya, Güneş’in çevresinde yaklaşık 365 gün 6 saatte bir tur atar. Bu süre bir yıldır.",
+      "gorsel": {
+       "dosya": "s5u1k3-dunya.jpg",
+       "alt": "Soldan Güneş ışığı alan Dünya'nın bir yarısı gündüz, diğer yarısı gece; dönme oku saat yönünün tersine."
+      }
+     },
+     {
+      "baslik": "Ay’ın hareketleri",
+      "metin": "Ay, Dünya’nın çevresinde yaklaşık 27 günde bir tur dolanır; kendi ekseni etrafında da yaklaşık aynı sürede bir tur döner. Ay, Dünya’yla birlikte Güneş’in çevresinde de yol alır.\nSonuç olarak üç gök cismi birbirine göre sürekli hareket hâlindedir: Ay Dünya’nın, Dünya da Güneş’in çevresinde dolanır.\nGüneş, Dünya ve Ay’ın kendi eksenleri etrafındaki dönme hareketleri ile Dünya ve Ay’ın dolanma hareketleri saatin dönme yönünün tersine, yani batıdan doğuya doğrudur.",
+      "gorsel": {
+       "dosya": "s5u1k3-hareket.jpg",
+       "alt": "Ay Dünya'nın, Dünya Güneş'in etrafında saat yönünün tersine dolanıyor."
+      }
+     },
+     {
+      "baslik": "Ölçekli model nasıl kurulur?",
+      "metin": "Bu gök cisimlerinin büyüklüklerini ve uzaklıklarını bir model üzerinde göstermek için **ölçek** kullanılır.\nÇoğu zaman uzaklıkları ve büyüklükleri aynı modelde gerçek ölçekte göstermek mümkün olmaz. Bu durumda modelin hangi özelliğinin ölçekli, hangisinin ölçeksiz olduğunu açıkça yazmak gerekir.",
+      "gorsel": {
+       "dosya": "s5u1k3-e8b.jpg",
+       "alt": "Büyük ve küçük topla ölçekli Dünya-Ay modeli"
+      }
+     },
+     {
+      "baslik": "Modeli sorgulamak ve yenilemek",
+      "metin": "Bir model kanıtlarla sınanır. Örneğin gölge uzunluğu, gece-gündüz, Ay’ın evreleri gibi gözlemleri modelinle açıklayamıyorsan modeli yenilemelisin. Modeli geliştirirken hem hareketleri hem de büyüklükleri doğru göstermeye çalış, eksik kalan yönleri not et."
+     },
+     {
+      "baslik": "Dönme ve Dolanma Hareketleri",
+      "metin": "Güneş, Dünya ve Ay kendi etraflarında saatin dönme yönünün tersine döner. Dünya Güneş’in etrafında 365 gün 6 saatte, Ay ise Dünya’nın etrafında yaklaşık 27,3 günde dolanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u1k3-K2.jpg",
+       "alt": "Dönme ve Dolanma Hareketleri"
+      }
+     },
+     {
+      "baslik": "Güneş’in Gün İçi Konumu",
+      "metin": "Günün farklı saatlerinde Güneş’in gökyüzünde farklı yerlerde görünmesinin nedeni Güneş’in hareketi değil, Dünya’nın kendi etrafında dönmesidir. Dünya bu dönüşünü 24 saatte tamamlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u1k3-K3.jpg",
+       "alt": "Güneş’in Gün İçi Konumu"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s5u2",
+  "sira": 2,
+  "baslik": "Kuvveti Tanıyalım",
+  "emoji": "💪",
+  "konular": [
+   {
+    "id": "s5u2k1",
+    "baslik": "Kuvvet ve Kuvvetin Ölçülmesi",
+    "kodlar": [
+     "FB.5.2.1",
+     "FB.5.2.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Kuvvet nedir?",
+      "metin": "Bir cisme **itme** ya da **çekme** olarak uygulanan etkiye kuvvet denir. Kapıyı açarken çekeriz, alışveriş arabasını sürerken iteriz. Kuvvet gözle görülmez; ancak cisimler üzerindeki etkisinden anlarız.",
+      "gorsel": {
+       "dosya": "s5u2k1-itmecekme.jpg",
+       "alt": "Solda alışveriş arabasını iten, sağda kapıyı kendine doğru çeken çocuk; oklar kuvvetin yönünü gösteriyor."
+      }
+     },
+     {
+      "baslik": "Kuvvetin etkileri",
+      "metin": "Bir cisme kuvvet uygulandığında şu değişikliklerden biri ya da birkaçı görülebilir:\n- Duran cismi **harekete geçirir** (topa vurmak).\n- Hareketli cismi **durdurur** (kalecinin topu tutması).\n- Hareketli cismin **hızını** artırır ya da azaltır (bisiklette pedallamak, fren yapmak).\n- Hareket hâlindeki cismin **yönünü** değiştirir (raketle topa vurmak).\n- Cismin **şeklini** değiştirir (hamuru sıkmak, yayı germek).",
+      "gorsel": {
+       "dosya": "s5u2k1-etkiler.jpg",
+       "alt": "Ellerle sıkılan oyun hamurunun şekli değişiyor; ayağın vurduğu topun hareket yönü değişiyor."
+      }
+     },
+     {
+      "baslik": "Esnek cisimler ve kuvvetin büyüklüğü",
+      "metin": "Her kuvvetin bir **büyüklüğü** vardır; bir kuvvet küçük, bir başkası büyük olabilir.\nKuvvetin etkisiyle şekli değişen, kuvvet ortadan kalkınca eski şekline dönen cisimlere **esnek cisim** denir (yay, lastik bant gibi). Yay gibi esnek maddeler, kuvvetin büyüklüğünü ölçmek için kullanılır.",
+      "gorsel": {
+       "dosya": "s5u2k1-esneklik.jpg",
+       "alt": "Gerilen lastik, yay ve sıkılan sünger esnektir; askıdaki yaylara asılan yük arttıkça yaylar daha çok uzuyor."
+      }
+     },
+     {
+      "baslik": "Kuvvet nasıl ölçülür?",
+      "metin": "Kuvveti ölçen araca **dinamometre** denir. İçinde bir yay vardır. Kuvvet uygulandıkça yay uzar ve yaya bağlı bir ibre ölçekte bir değeri gösterir. Yay ne kadar çok uzarsa kuvvet o kadar büyüktür.\nÖlçüm yaparken önce dinamometrenin boşta iken **sıfırı** gösterip göstermediği kontrol edilir; sonra ibrenin gösterdiği değer göz hizasından okunur. Kuvvetin ölçüm aralığına uygun dinamometre seçilir.\nDinamometrenin göstergesi eşit bölmelere ayrılmıştır. Üzerinde yazan en büyük değer bölme sayısına bölünerek bir bölmenin kaç newton olduğu bulunur. Örneğin üzerinde 50 N yazan 5 bölmeli bir dinamometrede her bölme 10 N’dur.\nYayın kalınlığı arttıkça dinamometrenin ölçebileceği en büyük kuvvet de artar. Aynı maddeden yapılmış ince yaylı dinamometre ise kalın yaylıya göre daha **hassas** ölçüm yapar. Yayın yapıldığı maddenin cinsi de ölçüm aralığını ve hassasiyeti etkiler.",
+      "gorsel": {
+       "dosya": "s5u2k1-dinamometre.jpg",
+       "alt": "Saydam gövdeli dinamometre: içinde yay ve ibre, gövde üzerinde 0-10 N ölçek, alt kancada asılı yük. İbre 5 N değerini gösteriyor."
+      }
+     },
+     {
+      "baslik": "Kuvvetin birimi: Newton",
+      "metin": "Kuvvetin birimi **Newton**’dur ve **N** ile gösterilir. Yaklaşık 100 gramlık bir cismi Dünya’da tutmak için gereken kuvvet yaklaşık **1 N**’dur. Dolayısıyla 1 kg’lık bir cismi taşırken yaklaşık 10 N’luk bir kuvvete karşı koyarız.\nNewton, kuvvet birimidir; kg ise kütle birimidir. İkisi karıştırılmamalıdır.\nKuvvet birimine, bu alandaki çalışmalarından dolayı bilim insanı **Isaac Newton**’ın adı verilmiştir.",
+      "gorsel": {
+       "dosya": "s5u2k1-newton.jpg",
+       "alt": "Dinamometreye asılı elma; büyütülmüş ölçekte ibre 1 N'yi gösteriyor."
+      }
+     },
+     {
+      "baslik": "Basit malzemeyle dinamometre modeli",
+      "metin": "Dinamometre, evdeki malzemelerle de modellenebilir: bir yay ya da lastik bant, bir kâğıt şerit, bir cetvel, bir kanca (ataş) ve bir kefe (plastik bardak) kullanılabilir.\nModeli bilinen yüklerle **ayarlamak** (kalibre etmek) gerekir: örneğin 100 g’lık bir yük asılınca ibrenin durduğu yere 1 N yazılır, 200 g’lık yük için 2 N yazılır ve böyle devam edilir. Ölçümler tutarsız çıkarsa model yenilenir: daha uygun yay, daha net işaretleme gibi.",
+      "gorsel": {
+       "dosya": "s5u2k1-model.jpg",
+       "alt": "Tahtaya tutturulmuş cetvel, yay, ataş ibre ve içinde bilyeler olan bardaktan yapılmış basit dinamometre modeli."
+      }
+     },
+     {
+      "baslik": "Dinamometrenin Yapısı",
+      "metin": "Kuvvetin büyüklüğü içinde esnek sarmal yay bulunan dinamometre ile ölçülür. Dinamometrenin ölçtüğü kuvvetin birimi Newton’dır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k1-K1.jpg",
+       "alt": "Dinamometrenin Yapısı"
+      }
+     },
+     {
+      "baslik": "Yay Kalınlığı ve Hassasiyet",
+      "metin": "İnce yaya sahip dinamometre aynı kuvvette daha fazla uzadığı için daha hassas ölçüm yapar. Kalın yaya sahip dinamometre ise daha büyük kuvvetleri ölçmek için kullanılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k1-K2.jpg",
+       "alt": "Yay Kalınlığı ve Hassasiyet"
+      }
+     },
+     {
+      "baslik": "Kuvvetin Şekil Değiştirme Etkisi",
+      "metin": "Kuvvet; duran cisimleri hareket ettirebilir, yönünü değiştirebilir ve esnek cisimlerin şeklini değiştirebilir. Dinamometreler kuvvetin bu şekil değiştirme özelliğinden yararlanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k1-K3.jpg",
+       "alt": "Kuvvetin Şekil Değiştirme Etkisi"
+      }
+     },
+     {
+      "baslik": "Farklı ölçme sınırlı dinamometreler",
+      "metin": "Her dinamometrenin ölçebileceği en büyük bir kuvvet vardır. Ağır cisimler kalın yaylı, hafif cisimler ince yaylı dinamometreyle ölçülür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k1-F1.jpg",
+       "alt": "Farklı ölçme sınırlı dinamometreler"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u2k2",
+    "baslik": "Kütle ve Ağırlık İlişkisi",
+    "kodlar": [
+     "FB.5.2.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Kütle nedir?",
+      "metin": "Bir cismi oluşturan **madde miktarına kütle** denir. Kütle birimi **kilogram**dır (kg). Kütle, eşit kollu terazi ile ölçülür.\nKütle, cismin bulunduğu yere bağlı değildir: Bir çanta Dünya’da, Ay’da ya da uzayda aynı kütleye sahiptir.",
+      "gorsel": {
+       "dosya": "s5u2k2-kutle.jpg",
+       "alt": "Eşit kollu terazinin bir kefesinde elma, diğerinde kütle takımları; terazi dengede."
+      }
+     },
+     {
+      "baslik": "Ağırlık nedir?",
+      "metin": "Dünya’nın (ya da başka bir gök cisminin) bir cisme uyguladığı çekim kuvvetine **ağırlık** denir. Ağırlık bir kuvvettir; birimi **Newton**’dur (N). Ağırlık dinamometre ile ölçülür ve her zaman gök cisminin merkezine doğrudur.\nAğırlık, cismin bulunduğu yere göre değişir. Örneğin Dünya’da yaklaşık 600 N olan bir cismin ağırlığı Ay’da yaklaşık 100 N’dur; çünkü Ay’ın çekim kuvveti Dünya’nınkinin yaklaşık altıda biridir.\nDünya’nın şekli Ekvator’dan şişkin, kutuplardan basıktır (**geoit**). Kutuplar Dünya’nın merkezine daha yakın olduğu için yer çekimi kuvveti ve dolayısıyla ağırlık kutuplarda Ekvator’a göre daha fazladır. Deniz seviyesinden yukarılara çıkıldıkça yer çekimi azaldığı için ağırlık da azalır.",
+      "gorsel": {
+       "dosya": "s5u2k2-agirlik.jpg",
+       "alt": "Daldan düşen elma ve aşağı doğru çekim kuvveti oku."
+      }
+     },
+     {
+      "baslik": "Kütle ile ağırlık arasındaki ilişki",
+      "metin": "Aynı yerde (örneğin Dünya’da) kütle arttıkça ağırlık da artar. Dünya’da yaklaşık olarak 1 kg’lık kütlenin ağırlığı 10 N’dur; yani kütle 2 kat olursa ağırlık 2 kat, 3 kat olursa 3 kat artar.\nSınıf düzeyinde hesaplarda Dünya’da 1 kg için yaklaşık 10 N kullanılır.",
+      "gorsel": {
+       "dosya": "s5u2k2-ay.jpg",
+       "alt": "Aynı astronot Dünya'da ve Ay'da; Ay'daki ağırlık oku daha kısa, kütle aynı."
+      }
+     },
+     {
+      "baslik": "Benzerlikler ve farklılıklar",
+      "metin": "**Benzerlik:** Her ikisi de ölçülebilen büyüklüklerdir ve ölçü birimleri vardır; ikisi de cisimlerle ilgilidir.\n**Farklar:**\n- Kütle madde miktarıdır; ağırlık bir kuvvettir.\n- Kütle kg ile, ağırlık N ile ifade edilir.\n- Kütle terazi ile, ağırlık dinamometre ile ölçülür.\n- Kütle yer değiştirince değişmez; ağırlık değişir.",
+      "gorsel": {
+       "dosya": "s5u2k2-g1b.jpg",
+       "alt": "Eşit kollu terazi kütleyi (kg), el kantarı ağırlığı (N) ölçer"
+      }
+     },
+     {
+      "baslik": "Günlük hayattan örnekler",
+      "metin": "Marketteki 1 kg’lık şeker paketini Ay’a götürseniz kütlesi yine 1 kg olur, ancak onu kaldırmak çok daha kolay gelir; çünkü ağırlığı azalmıştır. Astronotların Ay’da yüksek zıplayabilmesinin nedeni de budur.\nGünlük konuşmada ‘kaç kilosun?’ deriz ve aslında kütleyi kastederiz. Bilimsel olarak ağırlık, Newton ile söylenmelidir.",
+      "gorsel": {
+       "dosya": "s5u2k2-e8c.jpg",
+       "alt": "Ay yüzeyinde zıplayan astronot"
+      }
+     },
+     {
+      "baslik": "Dikkat edilecek nokta: kütleyi ‘yok olmuş’ sanmayın",
+      "metin": "Uzay yolculuklarında astronotlar yüzer gibi görünür; bu onların kütlelerinin yok olduğu anlamına gelmez. Kütle madde miktarı olduğundan her yerde korunur. Ağırlık hissi ise çekim kuvvetinin etkisine bağlıdır.",
+      "gorsel": {
+       "dosya": "s5u2k2-g1c.jpg",
+       "alt": "Uzay istasyonunda süzülen astronot: kütle değişmez"
+      }
+     },
+     {
+      "baslik": "Kütle ve Ağırlık Ölçümü",
+      "metin": "Kütle değişmeyen madde miktarıdır ve eşit kollu terazi ile ölçülür. Ağırlık ise cisme etki eden yer çekimi kuvvetidir ve dinamometre ile ölçülür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k2-K1.jpg",
+       "alt": "Kütle ve Ağırlık Ölçümü"
+      }
+     },
+     {
+      "baslik": "Yer Çekimi Yönü ve Konum",
+      "metin": "Yer çekimi kuvvetinin yönü her zaman Dünya’nın merkezine doğrudur. Kutuplar merkeze daha yakın olduğu için ağırlık kutuplarda daha fazla, yükseklere çıkıldıkça ise daha azdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k2-K2.jpg",
+       "alt": "Yer Çekimi Yönü ve Konum"
+      }
+     },
+     {
+      "baslik": "Dünya ve Ay’da Kütle ile Ağırlık",
+      "metin": "Bir cismin kütlesi Dünya’da ve Ay’da aynı kalır, hiçbir yerde değişmez. Ay Dünya’dan küçük olduğu için Ay’daki ağırlık Dünya’daki ağırlığın yaklaşık altıda biridir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k2-K3.jpg",
+       "alt": "Dünya ve Ay’da Kütle ile Ağırlık"
+      }
+     },
+     {
+      "baslik": "Yükseldikçe ağırlık azalır",
+      "metin": "Dünya'nın merkezinden uzaklaştıkça yer çekimi azalır; bu yüzden aynı cismin ağırlığı dağın zirvesinde daha azdır. Kütlesi değişmez.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k2-F1.jpg",
+       "alt": "Yükseldikçe ağırlık azalır"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u2k3",
+    "baslik": "Sürtünme Kuvveti",
+    "kodlar": [
+     "FB.5.2.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Sürtünme kuvveti nedir?",
+      "metin": "Birbirine temas eden iki yüzey arasında, hareketi **engellemeye çalışan** kuvvete sürtünme kuvveti denir. Sürtünme kuvveti her zaman hareketin ya da hareket etme eğiliminin **tersi yöndedir**.\nBir kutuyu yerde iterken kutu yavaşlar ve durur; bunun nedeni zeminin kutuya uyguladığı sürtünme kuvvetidir.",
+      "gorsel": {
+       "dosya": "s5u2k3-surtunme.jpg",
+       "alt": "Sağa itilen kolinin altında, harekete zıt yönde sola doğru sürtünme kuvveti oku."
+      }
+     },
+     {
+      "baslik": "Sürtünmeyi etkileyen etkenler",
+      "metin": "- **Yüzeyin pürüzlülüğü:** Yüzey ne kadar pürüzlüyse sürtünme o kadar büyüktür. Buz üstünde sürtünme azdır, halıda fazladır.\nBu etken deneylerle sınanabilir; örneğin kutuyu farklı zeminlerde dinamometreyle çekip kuvvetleri karşılaştırabiliriz.",
+      "gorsel": {
+       "dosya": "s5u2k3-yuzey.jpg",
+       "alt": "Aynı rampalardan halı, tahta ve buz yüzeylere inen oyuncak arabalar farklı uzaklıklara gidiyor."
+      }
+     },
+     {
+      "baslik": "Sürtünmenin yararları",
+      "metin": "Sürtünme olmasaydı yürüyemez, araç sürüp durduramaz, bir şeyi elimizde tutamazdık. Sürtünmenin yararlı olduğu örnekler:\n- Ayakkabı tabanındaki girintiler kaymayı önler.\n- Fren balatası ile disk arasındaki sürtünme aracı durdurur.\n- Kibrit çakılırken sürtünme sayesinde ısı oluşur.\n- Kışın yola kum serpilince araçlar kaymaz.",
+      "gorsel": {
+       "dosya": "s5u2k3-yarar.jpg",
+       "alt": "Karlı yolda zincir takılmış araba lastiği ve tırtıklı bot tabanı kaymayı önlüyor."
+      }
+     },
+     {
+      "baslik": "Sürtünmenin zararları",
+      "metin": "Sürtünme bazı durumlarda istenmeyen sonuçlar verir:\n- Makine parçaları sürtünmeyle **aşınır**.\n- Sürtünme **ısı** açığa çıkarır; motor ve parçalar ısınır.\n- Hareket eden cisimler yavaşlar, enerji kaybı olur.\nBu yüzden makinelerde yağ kullanılır; tekerlek, rulman ve cilalı yüzeyler sürtünmeyi azaltır.",
+      "gorsel": {
+       "dosya": "s5u2k3-e9a.jpg",
+       "alt": "Aşınmış ayakkabı tabanı ve araba lastiği"
+      }
+     },
+     {
+      "baslik": "Sürtünmeyi artırma ve azaltma",
+      "metin": "**Artırmak için:** Yüzeyi pürüzlü yapmak (tırtıklı lastik, zımpara), kum ya da tuz serpmek, tırtıklı tabanlı ayakkabı giymek.\n**Azaltmak için:** Yağlamak, cilalamak, yüzeyi düzgünleştirmek, kaymak yerine tekerlek kullanmak, hava akımına uygun biçimli (akış çizgili) tasarım yapmak.\nSürtünmenin yalnızca katı yüzeyler arasında değil, hava ve su ile de olduğunu unutma: paraşütte hava, yüzerken su sürtünme etkisi gösterir.\nHavanın cisimlerin hareketini zorlaştırmasına **hava direnci**, suyun zorlaştırmasına **su direnci** denir. Otomobil, uçak, gemi ve denizaltı gibi araçlar hava ve su direncinden en az etkilenecek biçimde tasarlanır.",
+      "gorsel": {
+       "dosya": "s5u2k3-yag.jpg",
+       "alt": "Bisiklet zincirine yağ damlatılıyor; yağlama sürtünmeyi azaltır."
+      }
+     },
+     {
+      "baslik": "Tümevarım: gözlemden genellemeye",
+      "metin": "Fen bilimlerinde çok sayıda gözlemden ortak bir **örüntü** bulup genel bir sonuca varmaya tümevarım denir. Örneğin, kutuyu buz, cam ve halı üzerinde çektiğimizde buz ve cam üzerinde daha az kuvvet gerektiğini görürsek ‘düz ve kaygan yüzeylerde sürtünme az olur’ genellemesini yaparız.\nGenellemeler yeni bir durumu tahmin etmek için kullanılır (örneğin cilalı mermerde sürtünme az mıdır?) ve yeni gözlemlerle sınanır.",
+      "gorsel": {
+       "dosya": "s5u2k3-g2c.jpg",
+       "alt": "Aynı kutu buz, tahta ve halı yüzeylerinde dinamometreyle çekiliyor"
+      }
+     },
+     {
+      "baslik": "Farklı Yüzeylerde Alınan Yol",
+      "metin": "Yüzeyin pürüzlülüğü arttıkça cisme etki eden sürtünme kuvveti büyür. Bu nedenle pürüzlü yüzeyde hareket eden araç daha kısa mesafede yavaşlayıp durur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k3-K1.jpg",
+       "alt": "Farklı Yüzeylerde Alınan Yol"
+      }
+     },
+     {
+      "baslik": "Sürtünme Kuvvetinin Yönü",
+      "metin": "Sürtünme kuvveti birbirine temas eden yüzeyler arasında oluşur. Yönü her zaman cismin hareket yönüne zıttır ve hareketi zorlaştırır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k3-K2.jpg",
+       "alt": "Sürtünme Kuvvetinin Yönü"
+      }
+     },
+     {
+      "baslik": "Hava ve Su Direnci Tasarımları",
+      "metin": "Taşıtların ön kısımlarının sivri yapılması hava ve su direncini azaltarak hareketi kolaylaştırır. Paraşütlerin geniş yapılması ise hava direncini artırarak güvenli iniş sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u2k3-K3.jpg",
+       "alt": "Hava ve Su Direnci Tasarımları"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s5u3",
+  "sira": 3,
+  "baslik": "Canlıların Yapısına Yolculuk",
+  "emoji": "🔬",
+  "konular": [
+   {
+    "id": "s5u3k1",
+    "baslik": "Hücre ve Organelleri",
+    "kodlar": [
+     "FB.5.3.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Hücre nedir?",
+      "metin": "Bütün canlılar **hücre** denilen çok küçük yapı birimlerinden oluşur. Hücreler o kadar küçüktür ki çıplak gözle göremeyiz; onları ancak **mikroskop** ile inceleyebiliriz. Bazı canlılar tek bir hücreden, bazıları ise milyarlarca hücreden meydana gelir.\nHücreler canlılığın temel özelliklerini taşır: beslenir, enerji üretir, madde alıp verir ve çoğalabilir.\n1665 yılında **Robert Hooke**, mikroskopla şişe mantarını incelerken gördüğü küçük odacıklara “hücre” adını vermiştir.",
+      "gorsel": {
+       "dosya": "s5u3k1-sogan.jpg",
+       "alt": "Işık mikroskobunda tuğla gibi dizilmiş soğan zarı hücreleri ve içlerindeki çekirdekler."
+      }
+     },
+     {
+      "baslik": "Hücrenin ortak kısımları",
+      "metin": "Bitki ve hayvan hücrelerinin ortak kısımları şunlardır:\n- **Hücre zarı:** Hücreyi çevreler, madde giriş çıkışını denetler.\n- **Sitoplazma:** Hücre zarı ile çekirdek arasında bulunan, yarı akışkan, saydam sıvıdır. Organeller bu sıvı içinde yer alır.\n- **Çekirdek:** Hücrenin yönetim merkezidir; hücrenin faaliyetlerini yönetir ve kalıtım bilgisini taşır.\n- **Mitokondri:** Besinlerden hücrenin kullanacağı enerjiyi elde eden organeldir.\nHücrede başka organeller de vardır: **ribozom** protein üretir, **endoplazmik retikulum** hücre içinde madde taşır, **golgi aygıtı** salgı maddelerini üretip paketler, **lizozom** hücre içi sindirimi yapar. Hayvan hücrelerindeki **sentrozom** hücre bölünmesinde görev alır.",
+      "gorsel": {
+       "dosya": "s5u3k1-hucre.jpg",
+       "alt": "Gerçekçi hayvan hücresi kesiti: hücre zarı, sitoplazma, çekirdek, mitokondri ve ribozom etiketlerle gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Organel ne demek?",
+      "metin": "Hücrenin içinde belirli bir görevi yapan küçük yapılara **organel** denir. Bir fabrikadaki bölümler gibi düşünebilirsin: her organelin ayrı bir işi vardır ve hepsi birlikte hücrenin yaşamasını sağlar.",
+      "gorsel": {
+       "dosya": "s5u3k1-e9b.jpg",
+       "alt": "Hücre ve organelleri"
+      }
+     },
+     {
+      "baslik": "Bitki hücresine özgü kısımlar",
+      "metin": "Bitki hücrelerinde hayvan hücrelerinde bulunmayan iki yapı vardır:\n- **Hücre duvarı:** Hücre zarının dışında yer alan sert bir katmandır. Hücreye şekil verir, destek sağlar ve korur. Bu yüzden bitki hücreleri genellikle köşeli ve düzgün görünür.\n- **Kloroplast:** Yeşil renkli bir organeldir. Güneş ışığını kullanarak besin üretimini yapar. Yaprak gibi ışık alan kısımlardaki hücrelerde bulunur.",
+      "gorsel": {
+       "dosya": "s5u3k1-bitki.jpg",
+       "alt": "Bitki hücresi kesiti: hücre duvarı, hücre zarı, sitoplazma, çekirdek, kloroplast ve koful etiketli."
+      }
+     },
+     {
+      "baslik": "Koful",
+      "metin": "Koful, hücrede su, besin ve atık maddelerin depolandığı kesedir. Bitki hücrelerinde genellikle **büyük** ve az sayıda, hayvan hücrelerinde ise **küçük** ve çok sayıda bulunur.",
+      "gorsel": {
+       "dosya": "s5u3k1-koful.jpg",
+       "alt": "Solda bitki hücresinde tek büyük koful, sağda hayvan hücresinde çok sayıda küçük koful."
+      }
+     },
+     {
+      "baslik": "Bitki ve hayvan hücresi karşılaştırması",
+      "metin": "**Benzerlikler:** İkisinde de hücre zarı, sitoplazma, çekirdek, mitokondri ve koful vardır.\n**Farklılıklar:**\n- Hücre duvarı yalnızca bitki hücresinde bulunur.\n- Kloroplast yalnızca bitki hücrelerinin yeşil kısımlarında bulunur.\n- Bitki hücresinde koful büyüktür, hayvan hücresinde küçüktür.\n- Bitki hücresi genellikle köşeli, hayvan hücresi genellikle yuvarlak (oval) şekillidir.",
+      "gorsel": {
+       "dosya": "s5u3k1-karsilastirma.jpg",
+       "alt": "Solda köşeli, kloroplastlı bitki hücresi; sağda yuvarlak hayvan hücresi."
+      }
+     },
+     {
+      "baslik": "Mikroskobun Kısımları",
+      "metin": "Mikroskop, çıplak gözle görülemeyen çok küçük yapıları mercekleri sayesinde büyüterek incelememizi sağlar. Gözleme her zaman en küçük büyütmeli objektifle başlanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k1-K1.jpg",
+       "alt": "Mikroskobun Kısımları"
+      }
+     },
+     {
+      "baslik": "Hücrenin Temel Kısımları",
+      "metin": "Çekirdek hücrenin yönetim merkezidir, hücre zarı madde giriş çıkışını kontrol eder. Sitoplazma içinde yer alan organeller hücrenin yaşamsal faaliyetlerini yürütür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k1-K3.jpg",
+       "alt": "Hücrenin Temel Kısımları"
+      }
+     },
+     {
+      "baslik": "Mitokondri ve enerji",
+      "metin": "Mitokondri besinlerden enerji üreten organeldir; çok çalışan kas hücrelerinde sayısı fazladır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k1-F1.jpg",
+       "alt": "Mitokondri ve enerji"
+      }
+     },
+     {
+      "baslik": "Çekirdek: hücrenin yönetim merkezi",
+      "metin": "Çekirdek hücrenin yönetim merkezidir; hücrenin çalışmasını ve kalıtım bilgisini yönetir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k1-F2.jpg",
+       "alt": "Çekirdek: hücrenin yönetim merkezi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u3k2",
+    "baslik": "Hücreden Organizmaya",
+    "kodlar": [
+     "FB.5.3.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Canlıda düzenli bir yapı var",
+      "metin": "Çok hücreli bir canlının vücudu rastgele yığılmış hücrelerden oluşmaz. Hücreler **düzenli basamaklar** hâlinde bir araya gelir. Bu basamaklar küçükten büyüğe şöyledir:\n**Hücre → Doku → Organ → Sistem → Organizma**\nBu düzen bir benzetmeyle düşünülebilir: tuğlalar duvarı, duvarlar odayı, odalar evi, evler de köyü oluşturur. Hücreden organizmaya uzanan bu basamaklı (hiyerarşik) yapı, canlının bir bütün olarak çalışmasını sağlar.",
+      "gorsel": {
+       "dosya": "s5u3k2-e9c.jpg",
+       "alt": "Kas hücresi, kas dokusu, kalp ve dolaşım sistemi"
+      }
+     },
+     {
+      "baslik": "Hücre ve doku",
+      "metin": "**Hücre** canlının yapı ve görev birimidir. Yapıları ve görevleri aynı olan hücrelerin bir araya gelmesiyle **doku** oluşur. Örneğin kas hücreleri birleşerek kas dokusunu, sinir hücreleri sinir dokusunu oluşturur.",
+      "gorsel": {
+       "dosya": "s5u3k2-doku.jpg",
+       "alt": "Mikroskop görünümünde kas dokusu, sinir dokusu ve örtü dokusu."
+      }
+     },
+     {
+      "baslik": "Organ ve sistem",
+      "metin": "Birkaç farklı dokunun bir araya gelerek belirli bir görevi yapmasıyla **organ** oluşur. Mide, kalp, akciğer birer organdır. Mide; kas, sinir ve diğer dokulardan oluşur.\nBirlikte çalışan organların oluşturduğu yapıya **sistem** denir. Örneğin kemikler, kaslar ve eklemler birlikte **destek ve hareket sistemini** oluşturur: kas hücreleri kas dokusunu, dokular kol gibi organları, organlar da sistemi meydana getirir.",
+      "gorsel": {
+       "dosya": "s5u3k2-organizma.jpg",
+       "alt": "Kas hücresinden kas dokusuna, koldan destek ve hareket sistemine, oradan insan organizmasına uzanan düzen oklarla gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Organizma",
+      "metin": "Sistemlerin birlikte çalışmasıyla **organizma** (canlı) ortaya çıkar. İnsan, kedi ve çınar ağacı birer organizmadır.",
+      "gorsel": {
+       "dosya": "s5u3k2-e9d.jpg",
+       "alt": "Parkta koşan çocuk: organizma"
+      }
+     },
+     {
+      "baslik": "Bitkilerde düzen",
+      "metin": "Bitkilerde de hücreler dokuları, dokular organları oluşturur. Kök, gövde, yaprak, çiçek bitkinin organlarıdır. Bitkilerin organlarının birlikte çalışmasıyla bitki organizması oluşur.",
+      "gorsel": {
+       "dosya": "s5u3k2-bitkiduzen.jpg",
+       "alt": "Yaprak hücresinden yaprak dokusuna, yaprağa ve bitkiye uzanan düzen."
+      }
+     },
+     {
+      "baslik": "Örnek zincir",
+      "metin": "İnsandan bir örnek verelim:\n- Kalp kası hücresi (hücre)\n- Kalp kası dokusu (doku)\n- Kalp (organ)\n- Dolaşım sistemi (sistem)\n- İnsan (organizma)\nHer basamak bir öncekinin birleşmesiyle oluşur ve daha karmaşık bir görev üstlenir.",
+      "gorsel": {
+       "dosya": "s5u3k2-kalp.jpg",
+       "alt": "Kalp kası hücresi, kalp kası dokusu, kalp, dolaşım sistemi ve insan basamakları."
+      }
+     },
+     {
+      "baslik": "Hücreden Organizmaya Hiyerarşi",
+      "metin": "Benzer görevli hücreler dokuları, farklı dokular organları, organlar sistemleri, sistemler ise organizmayı oluşturur. Canlıların yapısı basitten karmaşığa doğru düzenli bir hiyerarşiye sahiptir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k2-K1.jpg",
+       "alt": "Hücreden Organizmaya Hiyerarşi"
+      }
+     },
+     {
+      "baslik": "Kas Hücresinden İnsana Düzen",
+      "metin": "Aynı görevi yapan kas hücrelerinin birleşmesiyle kas dokusu oluşur. Dokular ve organlar uyum içinde çalışarak canlı organizmanın yaşamını sürdürmesini sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k2-K2.jpg",
+       "alt": "Kas Hücresinden İnsana Düzen"
+      }
+     },
+     {
+      "baslik": "İç İçe Yapılar Modeli",
+      "metin": "İç içe geçen modellerde en küçük parça hücreyi, en büyük parça ise organizmayı temsil eder. Yapı düzeyi hücreden organizmaya doğru gidildikçe büyür ve karmaşıklaşır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k2-K3.jpg",
+       "alt": "İç İçe Yapılar Modeli"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u3k3",
+    "baslik": "Destek ve Hareket Sistemi",
+    "kodlar": [
+     "FB.5.3.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Destek ve hareket sistemi nedir?",
+      "metin": "Vücuda şekil veren, organları koruyan ve hareket etmemizi sağlayan yapıların tümüne **destek ve hareket sistemi** denir. Bu sistemde üç temel parça vardır: **iskelet (kemikler ve kıkırdaklar), eklemler ve kaslar.**",
+      "gorsel": {
+       "dosya": "s5u3k3-e10a.jpg",
+       "alt": "İnsan iskeleti"
+      }
+     },
+     {
+      "baslik": "İskelet ve kemikler",
+      "metin": "İskeletimizi oluşturan kemikler sert ve dayanıklıdır; kalsiyum bakımından zengindir. İskeletin görevleri şunlardır:\n- Vücuda şekil ve destek verir.\n- İç organları korur (kafatası beyni, kaburgalar kalp ve akciğerleri korur).\n- Kasların tutunmasına yer sağlar, hareketi mümkün kılar.\nBaşlıca iskelet bölümleri: kafatası, omurga, göğüs kafesi (kaburgalar), kol ve bacak kemikleri.\nKemikler şekillerine göre **uzun**, **kısa** ve **yassı** kemikler olarak üç gruba ayrılır.",
+      "gorsel": {
+       "dosya": "s5u3k3-iskelet.jpg",
+       "alt": "Önden insan iskeleti: kafatası, kaburgalar, omurga, leğen kemiği ve uyluk kemiği etiketli."
+      }
+     },
+     {
+      "baslik": "Kıkırdak",
+      "metin": "Kıkırdak, kemikten daha esnek ve yumuşak bir dokudur. Burun ucu ve kulak kepçesi gibi yerlerde bulunur. Kemik uçlarını da kaplayarak sürtünmeyi azaltır ve çarpmalara karşı yastık görevi görür.",
+      "gorsel": {
+       "dosya": "s5u3k3-kikirdak.jpg",
+       "alt": "Yandan insan başı; kulak kepçesi ve burun ucundaki kıkırdak mavi renkle gösterilmiş."
+      }
+     },
+     {
+      "baslik": "Eklemler",
+      "metin": "İki kemiğin birleştiği yerlere **eklem** denir. Eklemler üç gruba ayrılır:\n- **Oynar eklemler:** Hareket serbesttir (omuz, dirsek, diz, kalça).\n- **Yarı oynar eklemler:** Kısıtlı hareket sağlar (omurlar arası).\n- **Oynamaz eklemler:** Hareket yoktur, kemikler birbirine kenetlenmiştir (kafatası kemikleri arası).",
+      "gorsel": {
+       "dosya": "s5u3k3-eklem.jpg",
+       "alt": "Üç eklem çeşidi yan yana: dirsekte oynar eklem, omurlar arasında kıkırdak disklerle yarı oynar eklem, kafatası kemikleri arasında oynamaz eklem."
+      }
+     },
+     {
+      "baslik": "Kaslar ve hareket",
+      "metin": "Kaslar kasılıp gevşeyerek kemikleri hareket ettirir.\nKaslar üç gruba ayrılır:\n- **Çizgili kaslar** iskeleti sarar; kol, bacak ve parmaklardaki kaslar bu gruptadır. Yürüme, koşma, yazma gibi hareketleri sağlar.\n- **Düz kaslar** mide ve bağırsak gibi iç organların yapısında bulunur.\n- **Kalp kası** yalnızca kalpte bulunur ve kalbin ömür boyu durmadan çalışmasını sağlar.",
+      "gorsel": {
+       "dosya": "s5u3k3-kas.jpg",
+       "alt": "Bükülen kolda ön kol kası kasılıyor, arka kol kası gevşiyor."
+      }
+     },
+     {
+      "baslik": "Yapıları sınıflandırma",
+      "metin": "Destek ve hareket sistemindeki yapıları özelliklerine göre sınıflandırabiliriz:\n- **Sert ve destek veren:** kemikler\n- **Esnek ve yastık görevli:** kıkırdaklar\n- **Birleşim yerleri:** eklemler\n- **Kasılıp gevşeyerek hareket ettiren:** kaslar",
+      "gorsel": {
+       "dosya": "s5u3k3-e10b.jpg",
+       "alt": "Kemik, kas ve eklem"
+      }
+     },
+     {
+      "baslik": "Kemik Çeşitleri",
+      "metin": "İskeletimizdeki kemikler şekillerine göre uzun, kısa ve yassı kemikler olarak üçe ayrılır. Uzun kemiklerin uçlarında sürtünmeyi azaltan kıkırdak doku bulunur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k3-K1.jpg",
+       "alt": "Kemik Çeşitleri"
+      }
+     },
+     {
+      "baslik": "Eklem Çeşitleri ve Kıkırdak",
+      "metin": "Kemiklerin birleştiği eklemler hareket yeteneğine göre oynar, yarı oynar ve oynamaz olarak sınıflandırılır. Kıkırdak, kemiklerin birbirine sürtünerek aşınmasını önler.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k3-K2.jpg",
+       "alt": "Eklem Çeşitleri ve Kıkırdak"
+      }
+     },
+     {
+      "baslik": "Kas Çeşitleri",
+      "metin": "Kol ve bacaklarımızda isteğimizle çalışan çizgili kaslar, iç organlarımızda düz kaslar bulunur. Kalp kası ise yalnızca kalpte yer alır ve yaşam boyu durmadan çalışır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k3-K3.jpg",
+       "alt": "Kas Çeşitleri"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u3k4",
+    "baslik": "Destek ve Hareket Sisteminin Sağlığı",
+    "kodlar": [
+     "FB.5.3.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Neden korumalıyız?",
+      "metin": "Destek ve hareket sistemi vücudumuza şekil verir, organlarımızı korur ve hareket etmemizi sağlar. Bu sistem zarar görürse yürümek, oturmak, yazı yazmak gibi günlük işleri yapmakta zorlanırız. Bu yüzden sağlığına özen göstermeliyiz.",
+      "gorsel": {
+       "dosya": "s5u3k4-e10c.jpg",
+       "alt": "Kask, dizlik ve dirseklikle kaykay süren çocuk"
+      }
+     },
+     {
+      "baslik": "Dengeli beslenme",
+      "metin": "Kemiklerin gelişmesi ve sağlam kalması için **kalsiyum** gerekir. Süt, yoğurt, peynir ve yeşil yapraklı sebzeler kalsiyum bakımından zengindir. **D vitamini** kalsiyumun vücutta kullanılmasına yardımcı olur; Güneş ışığında kısa süre vakit geçirmek ve doktorun önerdiği besinler D vitamini almaya yardımcı olur. Kasların gelişmesi için yeterli protein de gereklidir.",
+      "gorsel": {
+       "dosya": "s5u3k4-beslenme.jpg",
+       "alt": "Süt, yoğurt, peynir, yumurta, balık, sebze ve meyveden oluşan dengeli besinler."
+      }
+     },
+     {
+      "baslik": "Düzenli spor ve hareket",
+      "metin": "Yürüyüş, bisiklet, yüzme gibi düzenli hareketler kasları güçlendirir ve kemiklerin sağlam kalmasına yardımcı olur. Hareketsiz kalmak ise kasların zayıflamasına yol açar. Spora başlamadan önce ısınma hareketleri yapmak, kas ve eklemleri sakatlıklardan korur.",
+      "gorsel": {
+       "dosya": "s5u3k4-e10d.jpg",
+       "alt": "Havuzda yüzen çocuk"
+      }
+     },
+     {
+      "baslik": "Doğru duruş ve taşıma",
+      "metin": "Sıra başında ve masada dik oturmak, sırt çantasını iki omuzda taşımak, ağır yükleri tek tarafa yüklememek omurga sağlığı için önemlidir. Çanta çok ağır olmamalıdır. Uzun süre telefon ya da tablete eğilerek bakmak boyun ve omurga sorunlarına yol açabilir.\nYerden ağır bir yük kaldırırken belden eğilmek yerine dizler bükülmeli, yük bacak kaslarının gücüyle kaldırılmalıdır.",
+      "gorsel": {
+       "dosya": "s5u3k4-canta.jpg",
+       "alt": "Çantasını iki askıyla taşıyan dik duruşlu öğrenci doğru, tek omzunda taşıyıp eğilen öğrenci yanlış."
+      }
+     },
+     {
+      "baslik": "Kazalardan korunma",
+      "metin": "Bisiklet, paten ve kaykay gibi etkinliklerde **kask, dirseklik ve dizlik** kullanılmalıdır. Arabada emniyet kemeri takılmalıdır. Yüksek yerlerden atlamamak ve ağır eşyaları doğru şekilde kaldırmak (dizleri bükerek) kırık ve çıkık riskini azaltır.\nKırık, çıkık ya da burkulma olduğunda zedelenen bölge hareket ettirilmemeli; bilgisi olmayan kişiler müdahale etmemeli, hemen sağlık görevlisinden yardım istenmelidir.",
+      "gorsel": {
+       "dosya": "s5u3k4-kask.jpg",
+       "alt": "Kask, dizlik ve dirseklik takarak bisiklet süren çocuk."
+      }
+     },
+     {
+      "baslik": "Doğru bilgiyi bulma",
+      "metin": "Sağlıkla ilgili bilgiye ulaşırken **güvenilir kaynak** kullanmak gerekir: doktor, hemşire, Sağlık Bakanlığı gibi resmî kurumların sayfaları, bilimsel kitaplar. Sosyal medyada gördüğümüz her bilgi doğru olmayabilir. Bulduğumuz bilgiyi en az iki bağımsız kaynakla karşılaştırarak doğrulamalı ve kaydetmeliyiz."
+     },
+     {
+      "baslik": "Doğru ve Yanlış Oturuş",
+      "metin": "Ders çalışırken veya ekran karşısında sırtımızı dik tutmak omurga sağlığımızı korur. Uzun süre aynı konumda hareketsiz kalmaktan kaçınılmalıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k4-K1.jpg",
+       "alt": "Doğru ve Yanlış Oturuş"
+      }
+     },
+     {
+      "baslik": "Doğru Yük Kaldırma",
+      "metin": "Yerden ağır bir eşya kaldırırken belden eğilmek yerine dizleri bükerek bacaklardan destek alınmalıdır. Mümkünse yük iki ele dengeli biçimde dağıtılmalıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k4-K2.jpg",
+       "alt": "Doğru Yük Kaldırma"
+      }
+     },
+     {
+      "baslik": "Kemik Sağlığı ve Alçı",
+      "metin": "Kırılan kemikler doktor tarafından alçıya alınarak hareketsiz tutulur ve zamanla iyileşir. Kalsiyum, D vitamini ve protein yönünden dengeli beslenmek kemikleri güçlendirir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u3k4-K3.jpg",
+       "alt": "Kemik Sağlığı ve Alçı"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s5u4",
+  "sira": 4,
+  "baslik": "Işığın Dünyası",
+  "emoji": "💡",
+  "konular": [
+   {
+    "id": "s5u4k1",
+    "baslik": "Işığın Yayılması",
+    "kodlar": [
+     "FB.5.4.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Işık kaynakları",
+      "metin": "Kendi ışığını üretip yayan varlıklara **ışık kaynağı** denir. İki gruba ayrılır:\n- **Doğal ışık kaynakları:** Güneş, yıldızlar, yıldırım, ateş böceği.\n- **Yapay ışık kaynakları:** Ampul, mum, el feneri, masa lambası, televizyon ekranı.\nAy, ayna ve kitap gibi cisimler kendi ışıklarını üretmez; yalnızca üzerlerine düşen ışığı yansıtırlar. Bu yüzden ışık kaynağı değildirler.",
+      "gorsel": {
+       "dosya": "s5u4k1-kaynaklar.jpg",
+       "alt": "Işık kaynakları: Güneş, mum, el feneri ve ampul."
+      }
+     },
+     {
+      "baslik": "Işık her yöne yayılır",
+      "metin": "Bir ışık kaynağı ışığını tek yöne değil **her yöne** yayar. Odanın ortasındaki bir ampulü hangi köşeden bakarsak bakalım görürüz. Bunun nedeni, ampulden çıkan ışığın her doğrultuda ilerlemesidir. Işığın bir doğrultuda ilerleyen çizgisel yoluna **ışın** denir.\nIşın, ucunda ok bulunan düz bir çizgiyle gösterilir; okun yönü ışığın ilerleme yönünü belirtir.",
+      "gorsel": {
+       "dosya": "s5u4k1-heryone.jpg",
+       "alt": "Karanlıkta yanan ampulden her yöne çıkan düz ışın okları."
+      }
+     },
+     {
+      "baslik": "Işık doğrusal yol izler",
+      "metin": "Işık, başka bir ortamla karşılaşmadığı sürece **doğrusal (düz çizgi)** bir yol izler. Üç delikli bir kartonun deliklerini aynı hizaya getirdiğimizde mum ışığını görürüz; ortadaki kartonu kaydırınca ışığı göremeyiz. Bu, ışığın düz bir çizgi boyunca ilerlediğini gösterir. Sisli havada araba farlarının ışık demetinin düz çizgi gibi görünmesi de aynı nedenledir.\nMüslüman bilim insanı **İbnülheysem**, karanlık oda deneyleriyle ışığın düz bir çizgi boyunca ilerlediğini göstermiştir.",
+      "gorsel": {
+       "dosya": "s5u4k1-dogrusal.jpg",
+       "alt": "El fenerinin ışığı aynı hizadaki üç kartonun deliklerinden geçip perdede bir ışık lekesi oluşturuyor."
+      }
+     },
+     {
+      "baslik": "Gözlem ve kayıt",
+      "metin": "Işığın yayılışını bilimsel olarak gözlemlemek için düzenekler kurabiliriz: delikli kartonlar, el feneri ve karanlık bir ortam kullanılır. Gözlem sonuçları tabloya yazılır ve çıkarım yapılır: Işık her yönde doğrusal ilerler.",
+      "gorsel": {
+       "dosya": "s5u4k1-d11a.jpg",
+       "alt": "Deneyde gözlemini deftere yazan öğrenci"
+      }
+     },
+     {
+      "baslik": "Işığın Her Yöne Doğrusal Yayılması",
+      "metin": "Bir ışık kaynağından çıkan ışık ışınları aynı ortamda her yöne ve doğrusal olarak yayılır. Işınların ok ucu ışığın ilerleme yönünü gösterir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k1-K1.jpg",
+       "alt": "Işığın Her Yöne Doğrusal Yayılması"
+      }
+     },
+     {
+      "baslik": "Delikli Kartonlar Deneyi",
+      "metin": "Kartonlardaki delikler aynı hizada olduğunda mum ışığı doğrusal olarak gözlemciye ulaşır. Kartonlardan biri kaydırıldığında ışık bükülemediği için alev görülmez.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k1-K2.jpg",
+       "alt": "Delikli Kartonlar Deneyi"
+      }
+     },
+     {
+      "baslik": "Düz ve Kıvrımlı Boru Deneyi",
+      "metin": "Işık doğrusal yayıldığı için düz borunun içinden geçerek göze ulaşabilir. Kıvrımlı boruda ise boru duvarına çarpan ışık ilerleyemez ve mum alevi görülmez.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k1-K3.jpg",
+       "alt": "Düz ve Kıvrımlı Boru Deneyi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u4k2",
+    "baslik": "Madde ve Işık",
+    "kodlar": [
+     "FB.5.4.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Işık madde ile karşılaşınca",
+      "metin": "Işık bir maddeye ulaştığında madde ışığı tamamen, kısmen geçirebilir ya da hiç geçirmeyebilir. Maddelerin ışığı geçirme durumları farklıdır. Bu farka göre maddeleri üç gruba ayırırız.",
+      "gorsel": {
+       "dosya": "s5u4k2-e11a.jpg",
+       "alt": "Işığı geçiren, kısmen geçiren ve geçirmeyen maddeler"
+      }
+     },
+     {
+      "baslik": "Saydam maddeler",
+      "metin": "**Saydam** maddeler ışığın büyük bölümünü geçirir. Bu maddelerin arkasındaki cisimleri net görürüz. Örnekler: temiz cam, berrak su, şeffaf plastik, gözlük camı, ince şeffaf naylon.",
+      "gorsel": {
+       "dosya": "s5u4k2-saydam.jpg",
+       "alt": "Cam bardağın arkasındaki oyuncak ayı net görünüyor: saydam madde."
+      }
+     },
+     {
+      "baslik": "Yarı saydam maddeler",
+      "metin": "**Yarı saydam** maddeler ışığın bir bölümünü geçirir. Arkasındaki cisimleri **bulanık** görürüz. Örnekler: buzlu cam, yağlı kâğıt, ince beyaz perde, sütlü su.",
+      "gorsel": {
+       "dosya": "s5u4k2-yarisaydam.jpg",
+       "alt": "Buzlu camın arkasındaki oyuncak ayı bulanık görünüyor: yarı saydam madde."
+      }
+     },
+     {
+      "baslik": "Opak maddeler",
+      "metin": "**Opak (saydam olmayan)** maddeler ışığı geçirmez. Arkasındaki cisimleri göremeyiz. Örnekler: tahta, metal, taş, karton, tuğla, kalın kumaş.",
+      "gorsel": {
+       "dosya": "s5u4k2-opak.jpg",
+       "alt": "El feneri ışığı tahta levhadan geçmiyor: opak madde."
+      }
+     },
+     {
+      "baslik": "Renk ve geçirgenlik farklı şeylerdir",
+      "metin": "Bir maddenin renkli olması onun opak olduğu anlamına gelmez. Kırmızı renkli şeffaf bir folyo ışığı geçirir, yani saydamdır. Beyaz renkli kalın karton ise ışığı geçirmediği için opaktır. Sınıflandırmada ışığı geçirme durumuna bakılır, renge değil.",
+      "gorsel": {
+       "dosya": "s5u4k2-e11b.jpg",
+       "alt": "Işığı geçiren kırmızı şişe ve geçirmeyen kırmızı top"
+      }
+     },
+     {
+      "baslik": "Kalınlık ve sınıflandırma",
+      "metin": "Aynı maddenin kalınlığı arttıkça geçen ışık azalabilir. Örneğin tek kat kâğıt mendil yarı saydam iken çok katlı hâli opak gibi davranabilir. Gündelik hayatta sera örtüsü saydam, banyo penceresi yarı saydam, kapı ise opak maddeden yapılır; çünkü kullanım amacına göre uygun madde seçilir.\nSaydam ve yarı saydam bir maddenin kalınlığı arttıkça ışığı geçirme durumu azalır, kalınlığı azaldıkça artar. Sisli havada uzaktaki cisimlerin zor görünmesi ve denizin derin yerlerinde tabanın görülememesi buna örnektir.",
+      "gorsel": {
+       "dosya": "s5u4k2-d11b.jpg",
+       "alt": "İnce tülden çok, kalın perdeden az ışık geçer"
+      }
+     },
+     {
+      "baslik": "Maddelerin Işık Geçirgenliği",
+      "metin": "Saydam maddeler ışığı geçirir ve arkaları net görülür. Yarı saydam maddeler ışığı kısmen geçirir, opak maddeler ise ışığı hiç geçirmez.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k2-K1.jpg",
+       "alt": "Maddelerin Işık Geçirgenliği"
+      }
+     },
+     {
+      "baslik": "Işık Işınlarının Maddeyle Etkileşimi",
+      "metin": "Maddeler ışığı geçirme durumlarına göre saydam, yarı saydam ve saydam olmayan (opak) olmak üzere üç grupta incelenir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k2-K2.jpg",
+       "alt": "Işık Işınlarının Maddeyle Etkileşimi"
+      }
+     },
+     {
+      "baslik": "Kalınlığın Işık Geçirgenliğine Etkisi",
+      "metin": "Saydam veya yarı saydam bir maddenin kalınlığı artırıldığında ışık geçirgenliği azalır. Bu nedenle çok kalın camların arkasındaki cisimler bulanık görünebilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k2-K3.jpg",
+       "alt": "Kalınlığın Işık Geçirgenliğine Etkisi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u4k3",
+    "baslik": "Tam Gölgenin Oluşumu",
+    "kodlar": [
+     "FB.5.4.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Gölge nasıl oluşur?",
+      "metin": "Işık doğrusal yol izlediği için ışığın yoluna **opak bir cisim** girerse ışık o cismi aşamaz. Cismin arkasında ışığın ulaşamadığı karanlık bir bölge oluşur. Bu bölgeye **tam gölge** denir. Tam gölgenin oluşması için üç şeye ihtiyaç vardır: **ışık kaynağı, opak engel ve gölgenin düşeceği perde (yüzey).**",
+      "gorsel": {
+       "dosya": "s5u4k3-golge.jpg",
+       "alt": "El feneri, opak top ve perde; topun arkasında perdede tam gölge oluşuyor."
+      }
+     },
+     {
+      "baslik": "Gölgenin özellikleri",
+      "metin": "- Gölge her zaman ışık kaynağının **ters tarafında** oluşur.\n- Gölgenin şekli, engelin ışığa bakan yüzünün şekline benzer.\n- Işık kaynağının konumunun değişmesi gölgeyi etkiler.\n- Saydam maddelerin gölgesi hemen hemen oluşmaz; yarı saydam maddeler silik, açık renkli gölge oluşturur; opak maddeler koyu ve belirgin tam gölge oluşturur.",
+      "gorsel": {
+       "dosya": "s5u4k3-sekil.jpg",
+       "alt": "Yıldız ve kare biçimli kartonların perdede aynı biçimli gölgeleri oluşuyor."
+      }
+     },
+     {
+      "baslik": "Gölgenin boyutunu ne değiştirir?",
+      "metin": "Gölgenin boyutu şu değişkenlere bağlıdır:\n- **Engelin ışık kaynağına uzaklığı:** Engel kaynağa yaklaştıkça gölge büyür, uzaklaştıkça küçülür.\n- **Engelin perdeye uzaklığı:** Engel perdeye yaklaştıkça gölge küçülür; perdeden uzaklaştıkça büyür.\n- **Engelin boyutu:** Engel büyüdükçe gölgesi de büyür.",
+      "gorsel": {
+       "dosya": "s5u4k3-boyut.jpg",
+       "alt": "Top fenere uzakken perdedeki gölge küçük, fenere yaklaşınca büyük."
+      }
+     },
+     {
+      "baslik": "Değişkenler ve deney",
+      "metin": "Bir deneyde değiştirdiğimiz değişkene **bağımsız değişken**, ölçtüğümüz/sonuç olarak gözlediğimiz değişkene **bağımlı değişken**, sabit tuttuğumuz değişkenlere ise **kontrol edilen değişken** denir. Örneğin engelin kaynağa uzaklığını değiştirdiğimizde bağımsız değişken uzaklık, bağımlı değişken gölge boyudur; engelin boyutu ve perdenin yeri sabit tutulur.",
+      "gorsel": {
+       "dosya": "s5u4k3-e11d.jpg",
+       "alt": "El feneri, top ve perdeyle gölge deneyi"
+      }
+     },
+     {
+      "baslik": "Güneş ve gölge",
+      "metin": "Gün boyunca Güneş'in gökyüzündeki yeri değişir; bu yüzden gölgelerimizin boyu ve yönü değişir. Sabah ve akşam Güneş ufka yakın olduğu için gölgeler uzundur; öğle vakti Güneş yükseldiğinde gölgeler en kısa hâlini alır. Gölge her zaman Güneş'in karşı tarafına düşer. Eskiden insanlar bu fikirle Güneş saatini yapmıştır.\n**Güneş saati**, gün boyunca Güneş’in konumu değiştikçe cisimlerin gölge boyunun ve yönünün değişmesinden yararlanılarak yapılmış bir zaman ölçme aracıdır.",
+      "gorsel": {
+       "dosya": "s5u4k3-e11c.jpg",
+       "alt": "Aynı ağacın sabah uzun, öğlen kısa gölgesi"
+      }
+     },
+     {
+      "baslik": "Gölgeyi gözlemleme ve kayıt",
+      "metin": "Gölge gözlemlerinde bir lamba, bir engel (örneğin top ya da karton şekil) ve bir perde kullanılır. Ölçümler cetvelle yapılır ve tabloya kaydedilir. Böylece engelin konumu ile gölge boyutu arasındaki ilişki bulunur.",
+      "gorsel": {
+       "dosya": "s5u4k3-g1d.jpg",
+       "alt": "El feneri, top ve perde ile gölge deneyi; gölge cetvelle ölçülür"
+      }
+     },
+     {
+      "baslik": "Tam Gölgenin Oluşumu",
+      "metin": "Işık ışınları doğrusal yayıldığı için opak cismin arkasına geçemez. Opak cismin arkasında oluşan bu karanlık bölgeye tam gölge denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k3-K1.jpg",
+       "alt": "Tam Gölgenin Oluşumu"
+      }
+     },
+     {
+      "baslik": "Gölge Büyüklüğünü Etkileyen Uzaklık",
+      "metin": "Işık kaynağı ve ekran sabitken opak cisim ışık kaynağına yaklaştırılırsa tam gölge büyür. Cisim ışık kaynağından uzaklaştırılırsa gölge küçülür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k3-K2.jpg",
+       "alt": "Gölge Büyüklüğünü Etkileyen Uzaklık"
+      }
+     },
+     {
+      "baslik": "El gölgesiyle hayvan figürü",
+      "metin": "Opak cisimler ışığı geçirmediği için arkalarında kendi şekillerine benzeyen gölge oluşur; gölge oyunları bu ilkeye dayanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k3-F1.jpg",
+       "alt": "El gölgesiyle hayvan figürü"
+      }
+     },
+     {
+      "baslik": "Perde arkasında gölge oyunu",
+      "metin": "Gölge oyununda figür, ışık kaynağı ile perde arasına konur; figür perdeye yaklaştıkça gölgesi küçülür ve netleşir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u4k3-F2.jpg",
+       "alt": "Perde arkasında gölge oyunu"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s5u5",
+  "sira": 5,
+  "baslik": "Maddenin Doğası",
+  "emoji": "🧊",
+  "konular": [
+   {
+    "id": "s5u5k1",
+    "baslik": "Maddenin Tanecikli Yapısı",
+    "kodlar": [
+     "FB.5.5.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Madde taneciklerden oluşur",
+      "metin": "Etrafımızdaki her şey maddedir: su, hava, taş, süt, kalem... Bütün maddeler gözle göremediğimiz çok küçük **taneciklerden** oluşur. Bir kum tanesi bile bu anlamda tanecik değildir; kum tanesinin içinde de sayısız tanecik vardır.\nTaneciklerin arasında **boşluklar** bulunur ve tanecikler **hareket eder**. Maddeleri katı, sıvı ve gaz olarak ayırırken bu üç özelliğe bakarız: taneciklerin birbirine yakınlığı, aralarındaki boşluk ve hareketleri.\nMaddelerin çok küçük taneciklerden oluştuğu fikrini ilk kez MÖ 400’lü yıllarda düşünür **Demokritos** ortaya atmıştır.",
+      "gorsel": {
+       "dosya": "s5u5k1-e12a.jpg",
+       "alt": "Büyüteçle bakılan şeker: madde taneciklerden oluşur"
+      }
+     },
+     {
+      "baslik": "Katılarda tanecikler",
+      "metin": "Katı maddelerde tanecikler birbirine **çok yakındır** ve düzenli dizilmiştir. Tanecikler yalnızca **titreşim** hareketi yapar.\n- Şekilleri ve hacimleri belirlidir (taş, kalem, buz).\n- Taneciklerin arasındaki boşluk çok azdır, bu yüzden katılar sıkıştırılamaz.",
+      "gorsel": {
+       "dosya": "s5u5k1-kati.jpg",
+       "alt": "Kutu içinde düzenli ve birbirine çok yakın dizilmiş tanecikler: katı."
+      }
+     },
+     {
+      "baslik": "Sıvılarda tanecikler",
+      "metin": "Sıvılarda tanecikler birbirine yakındır ama katılardaki gibi sabit bir düzenleri yoktur; tanecikler **titreşim, dönme ve öteleme** hareketi yapar. Öteleme hareketi sıvılara akışkanlık kazandırır.\n- Hacimleri belirlidir, **şekilleri yoktur**; konuldukları kabın şeklini alırlar (su, süt, zeytinyağı).\n- Taneciklerin arası katılara göre biraz açıktır; yine de sıvılar sıkıştırılamaz.",
+      "gorsel": {
+       "dosya": "s5u5k1-sivi.jpg",
+       "alt": "Bardağın alt kısmında kabın şeklini almış, birbirine yakın ama düzensiz tanecikler: sıvı."
+      }
+     },
+     {
+      "baslik": "Gazlarda tanecikler",
+      "metin": "Gazlarda tanecikler birbirinden **uzaktır** ve her yöne hareket eder. Gaz tanecikleri de **titreşim, dönme ve öteleme** hareketi yapar.\n- Şekilleri de hacimleri de yoktur; içine konuldukları kabın tamamına yayılırlar (hava, balondaki gaz).\n- Taneciklerin arasında çok fazla boşluk olduğu için gazlar kolayca **sıkıştırılabilir**. Parfüm kokusunun odaya yayılması gaz taneciklerinin hareketi sayesinde olur.",
+      "gorsel": {
+       "dosya": "s5u5k1-gaz.jpg",
+       "alt": "Kapalı kavanozun her yerine dağılmış, aralarında çok boşluk olan tanecikler: gaz."
+      }
+     },
+     {
+      "baslik": "Boşluk ne demek?",
+      "metin": "Taneciklerin arasındaki **boşluk** gerçekten boştur; orada hava veya başka bir madde yoktur. Şekeri suya atıp karıştırdığımızda bardak taşmaz, çünkü şeker taneciklerini su taneciklerinin arasındaki boşluklar karşılar. Şeker yok olmaz, taneciklerine ayrılarak suyun içinde dağılır.",
+      "gorsel": {
+       "dosya": "s5u5k1-sikisma.jpg",
+       "alt": "Ucu kapalı şırıngada piston itilince gaz tanecikleri birbirine yaklaşıyor."
+      }
+     },
+     {
+      "baslik": "Katı, Sıvı ve Gaz Tanecik Modelleri",
+      "metin": "Bütün maddeler taneciklerden oluşur. Tanecikler arası boşluk en az katılarda, en fazla ise gazlarda bulunur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k1-K1.jpg",
+       "alt": "Katı, Sıvı ve Gaz Tanecik Modelleri"
+      }
+     },
+     {
+      "baslik": "Şırınga ile Sıkıştırılabilirlik Deneyi",
+      "metin": "Katı ve sıvı tanecikleri arasındaki boşluk çok az olduğu için sıkıştırılamaz. Gazların tanecikleri arasında büyük boşluklar bulunduğundan gazlar kolayca sıkıştırılabilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k1-K2.jpg",
+       "alt": "Şırınga ile Sıkıştırılabilirlik Deneyi"
+      }
+     },
+     {
+      "baslik": "Boyanın suda yayılması",
+      "metin": "Su tanecikleri sürekli hareket ettiği için boya tanecikleri zamanla suyun her yerine dağılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k1-F1.jpg",
+       "alt": "Boyanın suda yayılması"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u5k2",
+    "baslik": "Isı ve Sıcaklık",
+    "kodlar": [
+     "FB.5.5.2",
+     "FB.5.5.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Isı nedir?",
+      "metin": "**Isı**, sıcaklıkları farklı olan iki madde arasında sıcak olandan soğuk olana doğru aktarılan bir **enerjidir**. Isı bir madde değildir; maddeler arasında geçen enerjidir. Ellerimizi sıcak çaya yaklaştırdığımızda çaydan ellerimize ısı geçer.\nIsının birimi **joule (J)** ya da **kalori (cal)**’dir. Isı miktarı termometreyle ölçülmez, **kalorimetre kabı** ile hesaplanır.",
+      "gorsel": {
+       "dosya": "s5u5k2-soguma.jpg",
+       "alt": "Sıcak çay bardakları soğudukça buharı azalıyor, termometrelerdeki sıcaklık düşüyor."
+      }
+     },
+     {
+      "baslik": "Sıcaklık nedir?",
+      "metin": "**Sıcaklık**, bir maddenin ne kadar sıcak ya da soğuk olduğunu gösteren bir ölçüdür. **Termometre** ile ölçülür ve birimi genellikle **santigrat derece (°C)** olarak yazılır.\nBir madde ısı aldıkça taneciklerinin hareketi hızlanır ve sıcaklığı artar.",
+      "gorsel": {
+       "dosya": "s5u5k2-termometre.jpg",
+       "alt": "Sıcak suya daldırılmış termometre; sıcaklık °C ile ölçülür."
+      }
+     },
+     {
+      "baslik": "Isı ve sıcaklık aynı şey değildir",
+      "metin": "- **Isı** bir enerji aktarımıdır, sıcaklık ise bir ölçüdür.\n- Sıcaklığı termometreyle ölçeriz; ısıyı doğrudan termometreyle ölçmeyiz.\n- Aynı sıcaklıktaki bir kova su ile bir bardak suyun sıcaklığı eşittir.",
+      "gorsel": {
+       "dosya": "s5u5k2-oz2.svg",
+       "alt": "Aynı sıcaklıktaki kova ve bardaktaki suyun karşılaştırması. İkisinde de sıcaklık aynı gösterilirken kovadaki toplam enerji miktarının bardaktakinden fazla olduğu belirtilir."
+      }
+     },
+     {
+      "baslik": "Isı alışverişi",
+      "metin": "Sıcaklıkları farklı iki sıvı karıştırıldığında **sıcak sıvı ısı verir, soğuk sıvı ısı alır**. Sıcak sıvının sıcaklığı düşer, soğuk sıvınınki artar ve sonunda ikisi ortak bir sıcaklığa ulaşır. Bu sıcaklıkta ısı alışverişi durur; çünkü sıcaklıkları eşit olan maddeler arasında ısı alışverişi olmaz.\nÖrnek: 80 °C'deki 100 mL su ile 20 °C'deki 100 mL su karıştırılırsa (ısı kaybı olmazsa) karışım yaklaşık 50 °C olur.",
+      "gorsel": {
+       "dosya": "s5u5k2-alisveris.jpg",
+       "alt": "Sıcak sudan soğuk metal kaşığa doğru ısı okları."
+      }
+     },
+     {
+      "baslik": "Soğuk bir şey ısı vermez",
+      "metin": "Isı hep **sıcak olandan soğuk olana** akar. Eliniz buz tutunca buzdan size \"soğukluk\" geçmez; elinizdeki ısı buza geçer. Elimiz ısı kaybettiği için üşürüz.",
+      "gorsel": {
+       "dosya": "s5u5k2-buz.jpg",
+       "alt": "Buzlu bardağı tutan elden bardağa doğru ısı okları; elimiz ısı verdiği için üşür."
+      }
+     },
+     {
+      "baslik": "Termometre Sıvı Seviyesi Değişimi",
+      "metin": "Sıcaklık termometre ile ölçülür ve birimi derece Celsius’tur. Ortam ısındıkça termometre içindeki sıvı ısı alarak genleşir ve seviyesi yükselir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k2-K1.jpg",
+       "alt": "Termometre Sıvı Seviyesi Değişimi"
+      }
+     },
+     {
+      "baslik": "Isı Alışverişi ve Akış Yönü",
+      "metin": "Sıcaklıkları farklı iki madde temas ettiğinde ısı daima sıcaklığı yüksek maddeden düşük maddeye doğru akar. Bu akış sıcaklıklar eşitleninceye kadar sürer.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k2-K2.jpg",
+       "alt": "Isı Alışverişi ve Akış Yönü"
+      }
+     },
+     {
+      "baslik": "Farklı Sıcaklıktaki Sıvıların Karışımı",
+      "metin": "Sıcaklığı farklı sıvılar karıştırıldığında sıcak sıvı ısı verir, soğuk sıvı ısı alır. Isı alışverişi tamamlandığında karışımın son sıcaklığı iki sıcaklığın arasında bir değer olur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k2-K3.jpg",
+       "alt": "Farklı Sıcaklıktaki Sıvıların Karışımı"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u5k3",
+    "baslik": "Maddenin Hâl Değişimi",
+    "kodlar": [
+     "FB.5.5.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Madde ısı alınca ya da verince hâl değiştirir",
+      "metin": "Maddeler katı, sıvı ve gaz hâlinde bulunur. Bir madde yeterli ısı aldığında ya da verdiğinde hâl değiştirebilir. Buna **hâl değişimi** denir. Hâl değişiminde maddenin cinsi aynı kalır; yalnızca tanecikleri arasındaki uzaklık ve hareketi değişir. Buz, su ve su buharı aynı maddenin farklı hâlleridir.",
+      "gorsel": {
+       "dosya": "s5u5k3-e12b.jpg",
+       "alt": "Buz, su ve buhar"
+      }
+     },
+     {
+      "baslik": "Isı alarak olan hâl değişimleri",
+      "metin": "- **Erime:** Katının ısı alarak sıvıya dönüşmesi (buzun erimesi, çikolatanın erimesi).\n- **Buharlaşma:** Sıvının ısı alarak gaza dönüşmesi (çamaşırların kuruması).\n- **Kaynama:** Belirli bir sıcaklıkta sıvının her yerinden hızla buharlaşması.\n- **Süblimleşme:** Katının ısı alarak sıvı olmadan doğrudan gaza dönüşmesi (naftalin, kuru buz).",
+      "gorsel": {
+       "dosya": "s5u5k3-erime.jpg",
+       "alt": "Tabakta eriyen buz küpleri ve biriken su."
+      }
+     },
+     {
+      "baslik": "Isı vererek olan hâl değişimleri",
+      "metin": "- **Donma:** Sıvının ısı vererek katıya dönüşmesi (suyun buz olması).\n- **Yoğuşma:** Gazın ısı vererek sıvıya dönüşmesi (soğuk bardağın dışında biriken su damlaları; havadaki su buharı soğuk bardağa değince yoğuşur).\n- **Kırağılaşma:** Gazın ısı vererek sıvı olmadan doğrudan katıya dönüşmesi (soğuk gecelerde yaprakların üzerinde oluşan kırağı).",
+      "gorsel": {
+       "dosya": "s5u5k3-donma.jpg",
+       "alt": "Buzlukta buz kalıbında donmuş su."
+      }
+     },
+     {
+      "baslik": "Buharlaşma ile kaynama arasındaki fark",
+      "metin": "Buharlaşma her sıcaklıkta, **sıvının yüzeyinden** olur ve yavaştır. Kaynama ise belirli bir sıcaklıkta sıvının **her yerinden** olur ve kabarcıklar oluşur. Islak çamaşırın kuruması buharlaşmadır; çaydanlıkta suyun kaynaması kaynamadır.\nBuharlaşan sıvı çevresinden ısı alır. Ele dökülen kolonyanın serinlik vermesi bu yüzdendir; buzdolabı ve klimalar da bu ilkeyle çalışır.",
+      "gorsel": {
+       "dosya": "s5u5k3-kaynama.jpg",
+       "alt": "Solda güneşte kuruyan çamaşırlar (buharlaşma), sağda ocakta kabarcıklarla kaynayan su."
+      }
+     },
+     {
+      "baslik": "Gözlemden tahmine",
+      "metin": "Bilim insanları bir olayı gözlemlediklerinde, görmediklerini de tahmin ederler. Örneğin çikolata ile tereyağının ısı alınca eridiğini gözleyen biri, mum için de benzer bir tahmin yapabilir. Ancak tahmin her zaman deneyle sınanmalıdır."
+     },
+     {
+      "baslik": "Maddenin Hâl Değişim Döngüsü",
+      "metin": "Maddeler çevrelerinden ısı alarak veya çevrelerine ısı vererek fiziksel hâl değiştirir. Isı alan maddenin tanecik hareketliliği ve boşluğu artar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k3-K1.jpg",
+       "alt": "Maddenin Hâl Değişim Döngüsü"
+      }
+     },
+     {
+      "baslik": "Buzun Erimesi ve Sıcaklık Ölçümü",
+      "metin": "Katı hâldeki saf buz ısı aldığında sıvı hâle geçer. Erime olayı sırasında maddeye verilen ısı hâl değişimi için harcandığından sıcaklık sabit kalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k3-K2.jpg",
+       "alt": "Buzun Erimesi ve Sıcaklık Ölçümü"
+      }
+     },
+     {
+      "baslik": "Süblimleşme ve Kırağılaşma",
+      "metin": "Katı maddenin ısı alarak doğrudan gaz hâle geçmesine süblimleşme denir. Gaz maddenin ısı vererek doğrudan katı hâle geçmesine ise kırağılaşma adı verilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k3-K3.jpg",
+       "alt": "Süblimleşme ve Kırağılaşma"
+      }
+     },
+     {
+      "baslik": "Su döngüsü",
+      "metin": "Su doğada buharlaşma, yoğuşma ve yağış ile sürekli hâl değiştirerek döngü oluşturur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k3-F1.jpg",
+       "alt": "Su döngüsü"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u5k4",
+    "baslik": "Madde ve Isı: İletim ve Yalıtım",
+    "kodlar": [
+     "FB.5.5.5",
+     "FB.5.5.6"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Isı iletimi",
+      "metin": "Isı, bir maddenin içinde ya da birbirine değen maddeler arasında sıcak yerden soğuk yere doğru taşınır. Buna **iletim** denir: tanecikler aracılığıyla ısının madde içinde yayılması. Sıcak çorbaya daldırdığımız metal kaşığın sapının ısınması buna örnektir.",
+      "gorsel": {
+       "dosya": "s5u5k4-iletim.jpg",
+       "alt": "Sıcak suda metal kaşığın sapı ısınıyor, tahta kaşık ısınmıyor."
+      }
+     },
+     {
+      "baslik": "Isı iletkenleri",
+      "metin": "Isıyı **kolay ileten** maddelere **ısı iletkeni** denir. Metaller (bakır, demir, alüminyum) iyi iletkenlerdir. Bu yüzden tencere ve tavalar genellikle metalden yapılır, ısıyı yiyeceğe hızla aktarırlar.",
+      "gorsel": {
+       "dosya": "s5u5k4-e12c.jpg",
+       "alt": "Sıcak çayda ısınan metal kaşık"
+      }
+     },
+     {
+      "baslik": "Isı yalıtkanları",
+      "metin": "Isıyı **zor ileten** maddelere **ısı yalıtkanı** denir. Tahta, plastik, strafor, yün, pamuk, cam elyafı ve hava iyi yalıtkandır. Tencere sapları bu yüzden plastik ya da ahşaptan yapılır.\nBinalarda ısı yalıtımı için taş yünü, cam yünü, strafor köpük, ahşap ve çift cam gibi ısıyı zor ileten malzemeler kullanılır.",
+      "gorsel": {
+       "dosya": "s5u5k4-yun.jpg",
+       "alt": "Yün bere, atkı ve eldiven giymiş çocuk."
+      }
+     },
+     {
+      "baslik": "Isı yalıtımı neden önemli?",
+      "metin": "**Isı yalıtımı**, ısı alışverişini azaltmaktır. Kışın binanın içinden dışarıya ısı kaçışını, yazın dışarıdan içeri ısı girişini azaltır. Bu da yakıt, elektrik ve para **tasarrufu** sağlar. Termos, mont, mantolu bina yalıtıma örnektir.\nÖnemli: yün atkı veya mont ısı üretmez; vücudumuzdan çevreye ısı kaçışını yavaşlatır.\nBinalarda ısı yalıtımı yakıt tüketimini azaltır; böylece aile ve ülke ekonomisine katkı sağlar, hava kirliliğinin azalmasına da yardım eder.",
+      "gorsel": {
+       "dosya": "s5u5k4-ev.jpg",
+       "alt": "Tuğla duvarın dışında yalıtım levhası ve çift camlı pencere."
+      }
+     },
+     {
+      "baslik": "Yalıtım modeli tasarlama",
+      "metin": "Bir yalıtım modeli yaparken önce sorunu tanımlarız (ör. sıcak su kısa sürede soğuyor), sonra malzemeleri seçip modeli kurarız, test eder ve sonuçlara göre modeli geliştiririz. Bu süreç mühendislik tasarım döngüsünün basit bir halidir.",
+      "gorsel": {
+       "dosya": "s5u5k4-e12d.jpg",
+       "alt": "Termos: vakumla ısı yalıtımı"
+      }
+     },
+     {
+      "baslik": "Metallerin Isı İletkenliği Deneyi",
+      "metin": "Maddeler ısıyı iletme özelliğine göre ısı iletkeni ve ısı yalıtkanı olarak ayrılır. Metaller ısıyı iyi iletirken tahta ve plastik gibi maddeler ısı yalıtkanıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k4-K1.jpg",
+       "alt": "Metallerin Isı İletkenliği Deneyi"
+      }
+     },
+     {
+      "baslik": "Günlük Araçlarda İletken ve Yalıtkanlar",
+      "metin": "Tencere ve ütü gibi araçlarda ısının aktarılması gereken kısımlar ısı iletkeni maddelerden yapılır. Elimizin yanmaması için tutma yerlerinde ısı yalıtkanı maddeler kullanılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k4-K2.jpg",
+       "alt": "Günlük Araçlarda İletken ve Yalıtkanlar"
+      }
+     },
+     {
+      "baslik": "Termos ve Binalarda Isı Yalıtımı",
+      "metin": "Farklı sıcaklıktaki iki ortam arasında ısı akışını azaltmak için yapılan uygulamalara ısı yalıtımı denir. Binalarda ısı yalıtımı yakıt tasarrufu sağlar ve çevre kirliliğini azaltır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u5k4-K3.jpg",
+       "alt": "Termos ve Binalarda Isı Yalıtımı"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s5u6",
+  "sira": 6,
+  "baslik": "Yaşamımızdaki Elektrik",
+  "emoji": "💡",
+  "konular": [
+   {
+    "id": "s5u6k1",
+    "baslik": "Devre Elemanları ve Sembolleri",
+    "kodlar": [
+     "FB.5.6.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Basit elektrik devresi",
+      "metin": "Bir ampulün yanması için **elektriğin** kesintisiz bir yol izlemesi gerekir. Elektriğin dolaştığı bu yola **elektrik devresi** denir. En basit devre; bir **pil**, bir **ampul**, **bağlantı kabloları** ve istenirse bir **anahtardan** oluşur.\nÖnemli: Okulda yalnızca **pil, kalem pil gibi güvenli kaynaklarla** çalışırız. Prizdeki şebeke elektriği çok tehlikelidir; asla deney yapılmaz.",
+      "gorsel": {
+       "dosya": "s5u6k1-devre.jpg",
+       "alt": "Tahta üzerinde pil, bağlantı kablosu, ampul ve anahtardan oluşan basit elektrik devresi."
+      }
+     },
+     {
+      "baslik": "Devre elemanları ve görevleri",
+      "metin": "- **Pil:** Devreye elektrik enerjisi sağlar (enerji kaynağı).\n- **Ampul:** Elektrik enerjisini ışık enerjisine dönüştürür.\n- **Anahtar:** Devreyi açıp kapatır.\n- **Bağlantı kablosu:** Devre elemanlarını birbirine bağlar.",
+      "gorsel": {
+       "dosya": "s5u6k1-e13a.jpg",
+       "alt": "Pil, ampul, anahtar ve kablo"
+      }
+     },
+     {
+      "baslik": "Semboller",
+      "metin": "Devre elemanlarını her seferinde resmetmek zahmetlidir. Bunun yerine herkesin aynı anlayacağı **semboller** kullanılır:\n- **Pil:** İki paralel çizgi; **uzun ince çizgi artı (+)**, **kısa kalın çizgi eksi (−)** kutbu gösterir.\n- **Ampul:** İçinde çarpı olan daire.\n- **Kablo:** Düz çizgi.\n- **Anahtar:** Kapalı anahtar, uçları birleşik bir çizgi; açık anahtar, bir ucu havada duran eğik çizgi ile gösterilir.\nDevre elemanlarının sembollerle gösterilmesi, tüm dünyada ortak bir bilim dili oluşturur ve iletişimi kolaylaştırır.",
+      "gorsel": {
+       "dosya": "s5u6k1-sembol.jpg",
+       "alt": "Pil, ampul, anahtar ve bağlantı kablosunun gerçek görünüşleri ve devre sembolleri."
+      }
+     },
+     {
+      "baslik": "Devre şeması",
+      "metin": "Sembollerle çizilen devre resmine **devre şeması** denir. Şemada elemanlar, kablolar düz çizgilerle bağlanarak tek bir kapalı halka oluşturulur. Şema, gerçek devrenin sade ve ortak bir dille gösterilmiş hâlidir.",
+      "gorsel": {
+       "dosya": "s5u6k1-f1a.jpg",
+       "alt": "Pil, anahtar ve ampul sembolleriyle devre şeması"
+      }
+     },
+     {
+      "baslik": "Açık ve kapalı devre",
+      "metin": "**Anahtar kapalıysa** devre kapalıdır ve ampul yanar. **Anahtar açıksa** devre açıktır ve ampul yanmaz. Telin kopuk olması veya bir elemanın bağlanmaması da devreyi açık yapar.",
+      "gorsel": {
+       "dosya": "s5u6k1-acikkapali.jpg",
+       "alt": "Solda anahtar açık ve ampul sönük (açık devre), sağda anahtar kapalı ve ampul yanıyor (kapalı devre)."
+      }
+     },
+     {
+      "baslik": "Sembolü olan ve olmayan elemanlar",
+      "metin": "Pil, ampul, anahtar ve kablonun şemada sembolü vardır. Ampulün takıldığı **duy** ve pilin yerleştirildiği **pil yatağı** ise devrede kullanılır ama belirli bir sembolle gösterilmez.",
+      "gorsel": {
+       "dosya": "s5u6k1-f1b.jpg",
+       "alt": "Duya takılı ampul ve pil yatağındaki pil"
+      }
+     },
+     {
+      "baslik": "Sembolü Olan ve Olmayan Elemanlar",
+      "metin": "Pil, ampul, anahtar ve bağlantı kablosu devre şemasında sembolle gösterilir. Pil yatağı ve duy ise elektrik devresi kurulumunda kullanılsa da devre şemasında sembolleri yoktur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u6k1-K2.jpg",
+       "alt": "Sembolü Olan ve Olmayan Elemanlar"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u6k2",
+    "baslik": "Devre Şeması Çizme ve Deney Yapma",
+    "kodlar": [
+     "FB.5.6.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Önce şema, sonra deney",
+      "metin": "Bir elektrik devresi kurmadan önce devre şemasını çizeriz. Şema, hangi elemanlara ihtiyacımız olduğunu ve bunları nasıl bağlayacağımızı önceden planlamamızı sağlar. Sonra şemaya bakarak malzemeleri seçip devreyi kurarız.",
+      "gorsel": {
+       "dosya": "s5u6k2-g2a.jpg",
+       "alt": "Önce sembollerle devre şeması çizilir, sonra aynı devre gerçek malzemelerle kurulur"
+      }
+     },
+     {
+      "baslik": "Deney düzeneği tasarlama",
+      "metin": "Deney düzeneği, soruyu cevaplayacak şekilde kurulan düzenektir. Önce neyi araştırdığımızı belirleriz (örneğin: Pil sayısı ampulün parlaklığını etkiler mi?). Sonra devrede değiştireceğimiz şeyi seçer, geri kalan her şeyi sabit tutarız.\nDeneyde bizim değiştirdiğimiz etkene **bağımsız değişken**, buna bağlı olarak değişen sonuca **bağımlı değişken**, sabit tuttuğumuz etkenlere ise **kontrol edilen değişken** denir. Örneğin pil sayısını değiştirirsek (bağımsız) ampulün parlaklığı değişir (bağımlı); ampul sayısı ve kablolar aynı kalır (kontrol edilen).",
+      "gorsel": {
+       "dosya": "s5u6k2-e13b.jpg",
+       "alt": "Masada basit devre kuran öğrenciler"
+      }
+     },
+     {
+      "baslik": "Ölçme ve veri toplama",
+      "metin": "Bu devrelerde sayıyla ölçüm yapmak zorunlu değildir. Ampulün **yanıp yanmadığı** ya da **parlaklığı** (sönük, normal, parlak) gözlemlenerek kayıt tutulur. Verileri düzenli bir **tabloya** yazmak yorumlamayı kolaylaştırır."
+     },
+     {
+      "baslik": "Veri analizi ve tekrar",
+      "metin": "Tablodaki verilere bakarak desenleri buluruz. Aynı deneyi birkaç kez tekrarlayıp aynı sonucu alıyorsak sonucumuza daha çok güveniriz. Beklenmeyen bir sonuç çıkarsa önce deney hatası olup olmadığını (gevşek bağlantı, bitmiş pil, kopuk tel) kontrol ederiz.\nÖrneğin ampul sayısı aynı kalıp pil sayısı artırıldığında ampullerin parlaklığı artar; pil sayısı aynı kalıp ampul sayısı artırıldığında ise ampullerin parlaklığı azalır."
+     },
+     {
+      "baslik": "Gerçek Devreden Devre Şemasına",
+      "metin": "Gerçek devre elemanlarını tek tek çizmek zor olduğu için bunların yerine semboller kullanılarak devre şeması çizilir. Devre şeması sade ve anlaşılırdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u6k2-K1.jpg",
+       "alt": "Gerçek Devreden Devre Şemasına"
+      }
+     },
+     {
+      "baslik": "Açık ve Kapalı Anahtar Devreleri",
+      "metin": "Elektrik devresinde anahtar açık olduğunda elektrik enerjisi devreyi tamamlayamaz ve ampul yanmaz. Anahtar kapatıldığında devre tamamlanır ve ampul ışık verir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u6k2-K2.jpg",
+       "alt": "Açık ve Kapalı Anahtar Devreleri"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u6k3",
+    "baslik": "Ampul Parlaklığını Etkileyen Değişkenler",
+    "kodlar": [
+     "FB.5.6.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Ampul parlaklığı neye bağlı?",
+      "metin": "Bir devredeki ampulün parlaklığı **pil sayısına** ve **ampul sayısına** bağlı olarak değişir. Bu bölümde piller ve ampuller **art arda** bağlanır. Pilleri art arda bağlarken bir pilin artı ucu diğerinin eksi ucuna gelmelidir.",
+      "gorsel": {
+       "dosya": "s5u6k3-e13c.jpg",
+       "alt": "Bir ve iki pilli devrede ampul parlaklığı"
+      }
+     },
+     {
+      "baslik": "Pil sayısı artarsa",
+      "metin": "Devredeki ampul sayısı sabitken **pil sayısı artarsa** ampul daha **parlak** yanar. Pil sayısı azalırsa ampul sönükleşir.\nDikkat: Ampullerin dayanma sınırı vardır. Çok fazla pil bağlanırsa ampul zarar görüp yanabilir.",
+      "gorsel": {
+       "dosya": "s5u6k3-pil.jpg",
+       "alt": "Bir pilli devredeki ampul ile iki pilli devredeki daha parlak ampul."
+      }
+     },
+     {
+      "baslik": "Ampul sayısı artarsa",
+      "metin": "Devredeki pil sayısı sabitken **ampul sayısı artırılırsa** her bir ampul daha **sönük** yanar.\nPil sayısının etkisi araştırılırken ampul sayısı, ampul sayısının etkisi araştırılırken de pil sayısı sabit tutulur.",
+      "gorsel": {
+       "dosya": "s5u6k3-ampul.jpg",
+       "alt": "Bir ampullü devre ile iki ampullü devre; ampul sayısı artınca ampuller daha sönük."
+      }
+     },
+     {
+      "baslik": "Hipotez, değişkenler ve kontrol",
+      "metin": "**Hipotez**, bir problemle ilgili henüz sınanmamış, deneyle test edilebilen geçici bir tahmindir: Örneğin, \"Pil sayısı arttıkça ampul daha parlak yanar.\"\n- **Bağımsız değişken:** Bizim bilerek değiştirdiğimiz şey (pil sayısı).\n- **Bağımlı değişken:** Değişimin sonucunda ölçtüğümüz/gözlediğimiz şey (ampul parlaklığı).\n- **Kontrol edilen değişkenler:** Sabit tuttuğumuz şeyler (ampul türü, kablo, pil türü).\nBir deneyde aynı anda yalnızca tek bir bağımsız değişken değiştirilir."
+     },
+     {
+      "baslik": "Önermelerde bulunma",
+      "metin": "Farklı devrelerde parlaklığı karşılaştırarak şu önermelerde bulunabiliriz: \"Pil sayısı arttıkça parlaklık artar\", \"Ampul sayısı arttıkça parlaklık azalır\". Önermelerimizi her zaman gözlem ve verilere dayandırırız."
+     },
+     {
+      "baslik": "Pil Sayısının Parlaklığa Etkisi",
+      "metin": "Basit bir elektrik devresinde ampul sayısı sabit tutulup pil sayısı artırıldığında ampulün parlaklığı artar. Bu deneyde bağımsız değişken pil sayısıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u6k3-K1.jpg",
+       "alt": "Pil Sayısının Parlaklığa Etkisi"
+      }
+     },
+     {
+      "baslik": "Ampul Sayısının Parlaklığa Etkisi",
+      "metin": "Basit bir elektrik devresinde pil sayısı sabit tutulup ampul sayısı artırıldığında ampullerin parlaklığı azalır. Bu deneyde bağımsız değişken ampul sayısıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u6k3-K2.jpg",
+       "alt": "Ampul Sayısının Parlaklığa Etkisi"
+      }
+     },
+     {
+      "baslik": "Kontrollü Deney Değişkenleri Devresi",
+      "metin": "Bir değişkenin etkisini test etmek için yalnızca o değişkenin sayısı değiştirilir, diğer elemanlar aynı tutulur. Deney sonucunda gözlemlenen ampul parlaklığı bağımlı değişkendir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u6k3-K3.jpg",
+       "alt": "Kontrollü Deney Değişkenleri Devresi"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s5u7",
+  "sira": 7,
+  "baslik": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+  "emoji": "♻️",
+  "konular": [
+   {
+    "id": "s5u7k1",
+    "baslik": "Evsel Atıklar ve Sınıflandırılması",
+    "kodlar": [
+     "FB.5.7.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Evsel atık nedir?",
+      "metin": "Evlerde yaşarken kullandığımız ve artık işimize yaramayan maddelere **evsel atık** denir. Yiyecek artıkları, boş şişeler, gazeteler, konserve kutuları, kırık bardaklar, kullanılmış piller evsel atıklara örnektir. Her gün evimizde yeni atıklar oluşur; bunları nasıl ayırdığımız ve nereye attığımız çevreyi doğrudan etkiler.",
+      "gorsel": {
+       "dosya": "s5u7k1-e13d.jpg",
+       "alt": "Mutfakta dolu çöp kovası"
+      }
+     },
+     {
+      "baslik": "Geri dönüştürülebilen atıklar",
+      "metin": "Bazı atıklar işlenerek yeni ürünlerin ham maddesi olabilir. Buna **geri dönüşüm** denir. Başlıca geri dönüştürülebilen evsel atıklar:\n- **Kâğıt ve karton:** gazete, defter, temiz karton kutu.\n- **Plastik:** su şişesi, deterjan şişesi, yoğurt kabı.\n- **Cam:** cam şişe, kavanoz.\n- **Metal:** konserve (teneke) kutusu, alüminyum içecek kutusu.\nAtığın geri dönüşebilmesi için çoğunlukla **temiz ve kuru** olması gerekir.\nBir atığın hiçbir işlemden geçirilmeden, temizlenerek aynı ya da farklı bir amaçla tekrar kullanılmasına **yeniden kullanım** denir.",
+      "gorsel": {
+       "dosya": "s5u7k1-donusen.jpg",
+       "alt": "Geri dönüştürülebilen atıklar: kâğıt, karton, cam şişe, plastik şişe ve metal kutu."
+      }
+     },
+     {
+      "baslik": "Geri dönüştürülemeyen atıklar",
+      "metin": "Bazı atıklar (kirli, yağlı veya birçok maddenin karışımı olduğu için) geri dönüştürülemez ya da dönüşümü çok zordur. Örnekler: yağlı pizza kartonu, kullanılmış peçete ve ıslak mendil, bebek bezi, kırık ayna, porselen ve seramik parçalar.\nÖnemli: Ayna, porselen ve ampul camı, ambalaj camı (şişe ve kavanoz) ile **aynı kutuya atılmaz**; çünkü farklı yapıdadırlar ve geri dönüşümü bozarlar.",
+      "gorsel": {
+       "dosya": "s5u7k1-donusmeyen.jpg",
+       "alt": "Geri dönüştürülemeyen atıklar: kullanılmış peçete, kırık seramik ve çiklet ambalajı."
+      }
+     },
+     {
+      "baslik": "Özel ayrı toplanan atıklar",
+      "metin": "Kullanılmış **piller**, **elektronik atıklar**, **bitkisel atık yağlar** ve **ilaçlar** sıradan çöpe atılmaz; zararlı maddeler içerdikleri için özel toplama noktalarına götürülür. Örneğin pillerin içindeki ağır metaller toprağa ve suya karışırsa canlılara zarar verir.",
+      "gorsel": {
+       "dosya": "s5u7k1-ozel.jpg",
+       "alt": "Ayrı toplanan atıklar: atık pil kutusu ve piller, eski cep telefonu, atık yağ şişesi."
+      }
+     },
+     {
+      "baslik": "Organik atıklar ve kutular",
+      "metin": "Meyve-sebze kabukları gibi **organik atıklar** geri dönüşüm kutularına değil, ayrı toplanır; **kompost** yapılarak toprağı besleyen bir ürüne dönüştürülebilir.\nTürkiye'de Sıfır Atık uygulamasında ayrı toplama kutuları genellikle renklerle gösterilir: **mavi** kâğıt, **sarı** plastik, **yeşil** cam, **gri** metal. Atığı kutuya atmadan önce temizlemek ve ezmek hem yerden tasarruf sağlar hem de geri dönüşümü kolaylaştırır.\nİsrafı önlemek, kaynakları verimli kullanmak ve atık miktarını azaltmak için ülkemizde **Sıfır Atık** projesi yürütülmektedir.",
+      "gorsel": {
+       "dosya": "s5u7k1-kompost.jpg",
+       "alt": "Kompost kutusunda meyve kabukları ve sebze artıkları."
+      }
+     },
+     {
+      "baslik": "Evsel Atık Türleri",
+      "metin": "Yaşam alanlarında kullanım sonucu oluşan maddelere evsel atık denir. Evsel atıklar katı, sıvı, organik ve tıbbi atık gibi farklı türlere ayrılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u7k1-K1.jpg",
+       "alt": "Evsel Atık Türleri"
+      }
+     },
+     {
+      "baslik": "Geri Dönüşüm Kutularında Sınıflandırma",
+      "metin": "Atıkların türlerine göre ayrı kutularda toplanması geri dönüşüm sürecini hızlandırır. Bu sayede iş gücü ve enerjiden tasarruf edilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u7k1-K2.jpg",
+       "alt": "Geri Dönüşüm Kutularında Sınıflandırma"
+      }
+     },
+     {
+      "baslik": "Geri Dönüştürülebilen ve Dönüştürülemeyenler",
+      "metin": "Evsel atıkların çoğu geri dönüştürülebilirken yağlanmış kâğıt, kömür külü ve tıbbi atık gibi maddeler geri dönüştürülemez. Geri dönüştürülemeyen atıklara çöp denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u7k1-K3.jpg",
+       "alt": "Geri Dönüştürülebilen ve Dönüştürülemeyenler"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u7k2",
+    "baslik": "Kaynakların Etkili Kullanımı ve Geri Dönüşümün Önemi",
+    "kodlar": [
+     "FB.5.7.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Kaynaklar sınırlıdır",
+      "metin": "Ağaç, su, maden ve petrol gibi **doğal kaynaklar** sonsuz değildir. Çok hızlı tüketirsek gelecek kuşaklara yetmeyebilir. Bu yüzden kaynakları **etkili kullanmak**, yani israf etmemek ve atıkları yeniden değerlendirmek gerekir.\nDoğal kaynakların aşırı ve bilinçsizce tüketilmesi küresel ısınma, iklim değişikliği ve canlı çeşitliliğinin azalması gibi çevre sorunlarına yol açar.",
+      "gorsel": {
+       "dosya": "s5u7k2-f1c.jpg",
+       "alt": "Kesilmiş ağaç kütükleri ve açık maden ocağı"
+      }
+     },
+     {
+      "baslik": "Geri dönüşümün faydaları",
+      "metin": "Atıkları geri dönüştürmek:\n- Yeni ürün için gereken **ham madde ihtiyacını azaltır** (örneğin atık kâğıtla daha az ağaç kesilir).\n- Çöp depolama alanlarına giden atığı azaltır.\n- Çoğu zaman yeni ürünü sıfırdan üretmeye göre daha az enerji kullanılmasını sağlar.\n- Çevre kirliliğini azaltır.\nGeri dönüşüm ve yeniden kullanım, ham madde ihtiyacını ve enerji tüketimini azaltarak aile ve ülke ekonomisine katkı sağlar.",
+      "gorsel": {
+       "dosya": "s5u7k2-dongu.jpg",
+       "alt": "Plastik şişe toplama kutusuna, oradan geri dönüşüm tesisine gidip yeni ürüne dönüşüyor."
+      }
+     },
+     {
+      "baslik": "Atık azaltma: önce hiç oluşturma",
+      "metin": "En iyi atık, hiç oluşmayan atıktır. Atık yönetiminde sıra şöyle düşünülür: önce **azalt**, sonra **yeniden kullan**, sonra **geri dönüştür**. Geri dönüşüm de enerji ve emek gerektirir; bu yüzden tek çözüm değildir.",
+      "gorsel": {
+       "dosya": "s5u7k2-canta.jpg",
+       "alt": "Bez çanta doğru seçim, plastik poşetler yanlış seçim."
+      }
+     },
+     {
+      "baslik": "Atıkları azaltmanın yolları",
+      "metin": "- **Azaltma:** Gereksiz tüketimden kaçınmak (bez torba kullanmak).\n- **Yeniden kullanma:** Atılacak nesneyi başka amaçla kullanmak (cam kavanozu saklama kabı yapmak).\n- **Geri dönüşüm:** Atığı ham madde olarak yeni ürüne dönüştürmek.",
+      "gorsel": {
+       "dosya": "s5u7k2-kavanoz.jpg",
+       "alt": "Temizlenmiş cam kavanoz kalemlik olarak yeniden kullanılıyor."
+      }
+     },
+     {
+      "baslik": "Veriyle düşünmek",
+      "metin": "Geri dönüşümün önemini bilimsel olarak savunmak için veri toplarız: Haftada kaç kilo atık toplandı? Çöpe giden atık azaldı mı? Verileri tabloya yazıp karşılaştırırız. Sonuç çıkarırken yalnızca elimizdeki veriye dayanırız ve genellemeyi abartmayız."
+     },
+     {
+      "baslik": "Geri Dönüşüm Döngüsü",
+      "metin": "Geri dönüşüm sayesinde atıklar ham madde olarak tekrar üretim sürecine kazandırılır. Bu süreç doğal kaynakların ve enerjinin korunmasını sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u7k2-K1.jpg",
+       "alt": "Geri Dönüşüm Döngüsü"
+      }
+     },
+     {
+      "baslik": "Atık Yağ ve Pil Toplama",
+      "metin": "Atık yağların lavaboya dökülmesi ve pillerin çöpe atılması suyu ve toprağı kirletir. Bu atıklar mutlaka özel toplama noktalarına ulaştırılmalıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u7k2-K2.jpg",
+       "alt": "Atık Yağ ve Pil Toplama"
+      }
+     },
+     {
+      "baslik": "Kâğıt Geri Dönüşümü ve Ormanlar",
+      "metin": "Kâğıt ürünlerin geri dönüştürülmesi yeni kâğıt üretimi için daha az ağaç kesilmesini sağlar. Böylece ormanlar, canlı yuvaları ve temiz hava kaynakları korunur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u7k2-K3.jpg",
+       "alt": "Kâğıt Geri Dönüşümü ve Ormanlar"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s5u7k3",
+    "baslik": "Yakın Çevremizde Atık Yönetimi",
+    "kodlar": [
+     "FB.5.7.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Atık yönetimi nedir?",
+      "metin": "Atıkların oluşumundan son durumuna kadar planlı biçimde ele alınmasına **atık yönetimi** denir. Atıkları azaltmak, ayrı toplamak, geri dönüştürmek ve kalanı çevreye zarar vermeden bertaraf etmek bu sürecin parçalarıdır. Atık yönetimi yalnızca belediyelerin değil, evde ve okulda hepimizin işidir.",
+      "gorsel": {
+       "dosya": "s5u7k3-kutular.jpg",
+       "alt": "Mavi kâğıt, yeşil cam, sarı plastik ve gri metal geri dönüşüm kutuları."
+      }
+     },
+     {
+      "baslik": "Kendi deneyimini gözden geçirme",
+      "metin": "Kendi evimizde ve okulumuzda atıkları nasıl yönettiğimizi **gözlemleyip** not alırız: Hangi atıklardan çok oluşuyor? Ayırmak kolay mı? Kutular yakın mı? Bu gözlemleri bir **günlükte** toplarız ve gözden geçiririz.",
+      "gorsel": {
+       "dosya": "s5u7k3-okul.jpg",
+       "alt": "Okul koridorundaki atık ayrıştırma köşesinde atığını doğru kutuya atan öğrenci."
+      }
+     },
+     {
+      "baslik": "Çıkarım yapma ve değerlendirme",
+      "metin": "Günlüğümüzdeki bilgilerden **çıkarımlar** yaparız. Örneğin: \"Evde en çok plastik atık oluşuyor; çünkü şişeli içecek tüketiyoruz.\" Sonra çıkarımımızın doğru olup olmadığını, daha çok veriyle veya başka kişilerin deneyimiyle **değerlendiririz**. Tek bir gözlemden kesin sonuç çıkarmayız.",
+      "gorsel": {
+       "dosya": "s5u7k3-olc.jpg",
+       "alt": "Sınıfta biriken atık tartılıyor ve veri kayıt çizelgesine yazılıyor."
+      }
+     },
+     {
+      "baslik": "Uygulanabilir çözümler",
+      "metin": "Çözümler yaşadığımız yere uygun olmalıdır. Bahçesi olmayan bir evde kompost yerine belediyenin organik atık toplama noktası ya da balkonda küçük bir kompost kutusu uygun olabilir. Okulda kutuların net etiketli, görünür ve yakın olması ayrıştırmayı kolaylaştırır. Pil gibi özel atıklar için evde bir kutuda biriktirip toplama noktasına götürmek pratiktir.\nYakın çevrede atık yönetimini geliştirmek için okulda ve mahallede geri dönüşüm kampanyaları düzenlenebilir, bilgilendirici afişler hazırlanabilir.",
+      "gorsel": {
+       "dosya": "s5u7k3-mahalle.jpg",
+       "alt": "Mahallede cam kumbarası ve atık pil kutusu."
+      }
+     },
+     {
+      "baslik": "Sorumluluk ve süreklilik",
+      "metin": "Atık yönetimi alışkanlık hâline gelince etkili olur. Küçük adımlar (bez torba, kendi su şişeni taşımak, ayrı kutular) kalıcı hâle gelirse çevremizdeki atık miktarı azalır. Hatalar olduğunda suçlamak yerine nedenini bulup çözüm üretiriz.\nEvde ve okulda oluşan atık miktarını düzenli olarak takip etmek, tasarruf bilincini yaymak sürdürülebilir atık yönetiminin parçasıdır.",
+      "gorsel": {
+       "dosya": "s5u7k3-gonullu.jpg",
+       "alt": "Parkta eldiven takıp çöp toplayan gönüllü öğrenciler."
+      }
+     },
+     {
+      "baslik": "Yeniden Kullanım ve İleri Dönüşüm",
+      "metin": "Yeniden kullanımda ürün aynı amaçla tekrar kullanılır. İleri dönüşümde ise atık malzeme daha yüksek değere sahip farklı bir ürüne dönüştürülür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s5u7k3-K2.jpg",
+       "alt": "Yeniden Kullanım ve İleri Dönüşüm"
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

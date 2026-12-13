@@ -1,0 +1,86 @@
+{
+  "s8u3k1": {
+    "baslik": "Geniş Tabanın Sırrı",
+    "hicDusundunMu": "Koca deve kumda batmazken sen neden batıyorsun? Deve kumda batmıyor, çivi tahtaya kolayca giriyor. Aynı kuvvet geniş yüzeye yayılınca basınç azalıyor, sivri uca toplanınca artıyor.\n\nKar ayakkabısı, keskin bıçak, traktörün büyük tekerleği hep bunun eseri.\n\nDevenin tabanını çöle, ağaçkakanın gagasını ağaca göre kim hazırladı?",
+    "temsil": {
+      "baslik": "İki Yolcu",
+      "hikaye": "İki arkadaş diz boyu karla kaplı yola çıktı. Yusuf sivri topuklu çizmesini, Elif geniş kar ayakkabısını giymişti.\n\nYusuf her adımda dizine kadar gömüldü, ayağını zor çıkardı. Elif ise karın üstünde rahatça yürüyordu.\n\n“Haksızlık bu!” dedi Yusuf soluk soluğa. “İkimizin ağırlığı neredeyse aynı.”\n\n“Ağırlık aynı, bastığımız alan farklı,” dedi Elif. “Seninki küçücük yere yükleniyor, benimki geniş yere yayılıyor.”\n\nAkşam belgeselde kumda rahat rahat yürüyen bir deve gördüler. Ayak tabanları geniş ve yumuşaktı. Yusuf güldü: “Bu hangi mağazadan kum ayakkabısı almış?”\n\nElif, “Almadı,” dedi. “Daha çölü görmeden yurduna göre ayakkabısı giydirilmiş.” Yusuf ıslak çorabını kurutmaya koyarken devenin ayaklarını düşünmeye devam etti.",
+      "ders": "Canlılara ihtiyaçlarına uygun ölçüde yüzey ve uç vermek, onları bilen bir Zat’ın işidir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Devenin tabanı", "metin": "Geniş taban kumda batmayı önler. Çölün gemisine uygun omurga ve ayak." },
+      { "baslik": "Bak: Sivri diş ve gaga", "metin": "Küçük alan büyük basınç: ısırmak, delmek kolaylaşır. Her canlıya aletiyle birlikte rızık." },
+      { "baslik": "Bak: Oransal denge", "metin": "Cismi dikey kesince ağırlık ve alan birlikte azalır, basınç aynı kalır. Kural ince ve tutarlıdır." },
+      { "baslik": "Bak: Yumuşak zemin", "metin": "Kum ve kar batma miktarıyla basıncı gösterir. Görünmeyeni ölçmenin yolu var." },
+      { "baslik": "Bak: Alet yapan akıl", "metin": "İnsan bıçağı biler, kar ayakkabısı yapar. Kanunu keşfeden akıl da bir nimettir." }
+    ],
+    "birlik": "Devenin ayağında da kamyonun tekerinde de aynı basınç kuralı.\n\nKuralın Sahibi birdir.",
+    "delil": {
+      "giris": "Bir mühendis lastiği zemine göre seçer. Devenin tabanını kim seçti?",
+      "basamaklar": [
+        "Deve basınç hesabı bilmez.",
+        "Fakat ayağı kumda yürümeye uygundur.",
+        "Uygunluk doğuştandır.",
+        "Canlıyı ve çölü birlikte bilen gerekir.",
+        "O, Alîm olan Allah’tır."
+      ]
+    },
+    "soru": "Yükünü başkalarıyla paylaşarak hafifletebildiğin bir an oldu mu?"
+  },
+  "s8u3k2": {
+    "baslik": "Suyun Her Yöne İttiği",
+    "hicDusundunMu": "Küçük bir itişle koca bir arabayı kaldırmak mümkün! Delikli şişenin altındaki delik suyu daha uzağa fışkırtıyor. Derinlik ve yoğunluk basıncı artırıyor; kabın şekli değil.\n\nSıvı basıncı aynen iletiyor; bu sayede küçük kuvvetle büyük yük kaldırılıyor.\n\nDerin denizde yaşayan balıkları bu basınca göre kim hazırladı?",
+    "temsil": {
+      "baslik": "Küçük Kolun Büyük İşi",
+      "hikaye": "Yusuf babasıyla tamirciye gitti. Usta küçük bir kolu tek eliyle indirip kaldırdı; koca araba yavaş yavaş havaya yükseldi.\n\nYusuf’un ağzı açık kaldı: “Amca, sen çok güçlüsün!”\n\nUsta güldü, ellerini sildi: “Güç bende değil, borudaki sıvının huyunda. Küçük pistona bastığım basıncı büyük pistona aynen iletiyor. Ben çok yol alıyorum, araba az.”\n\nElif, “Bu huyu sıvıya siz mi öğrettiniz?” diye sordu.\n\n“Ben mi? Ben sadece kullanıyorum. Yarın bu huyundan vazgeçse kriko bir demir yığını olur, arabaların freni de tutmaz.”\n\nDönüş yolunda babası frene basınca araba yumuşacık durdu. Yusuf emniyet kemerini tuttu. “Bizi durduran da o huy,” dedi. “Ne güzel ki hiç sözünden dönmüyor.”",
+      "ders": "Sıvının güvenilir davranışı, hizmetimize verilmiş bir ilahi kanundur."
+    },
+    "sanat": [
+      { "baslik": "Bak: Eşit seviye", "metin": "Bileşik kaplarda su aynı düzeye gelir; su kuleleri evlere bu sayede su gönderir." },
+      { "baslik": "Bak: Her yöne iletim", "metin": "Fren sistemi ayağın bastığını tekerleklere ulaştırır. Bir kanun hayat korur." },
+      { "baslik": "Bak: Balıkların ayarı", "metin": "Derinde yaşayan canlılar o basınca uygun yaratılmıştır." },
+      { "baslik": "Bak: Kazanç ve bedel", "metin": "Kuvvetten kazanılır, yol uzar; iş aynı kalır. Kâinatta bedelsiz kazanç yok, ölçü var." },
+      { "baslik": "Bak: Kanımız da sıvı", "metin": "Damarlarda basınçla dolaşır, her yere ulaşır. İçimizde de aynı ilim işler." }
+    ],
+    "birlik": "Bardak, baraj, okyanus: aynı derinlikte aynı basınç.\n\nKüçükte ve büyükte tek hüküm.",
+    "delil": {
+      "giris": "Bir hidrolik sistem mühendis ister. Sıvının huyunu kim tasarladı?",
+      "basamaklar": [
+        "Su basıncı nereye ileteceğini düşünmez.",
+        "Fakat her yöne aynen iletir.",
+        "Şaşmaz huy bir kanundur.",
+        "Kanun koyucusuz olmaz.",
+        "O, suyu yaratan Allah’tır."
+      ]
+    },
+    "soru": "Küçük bir iyiliğin büyük bir yükü kaldırabileceğine dair örneğin var mı?"
+  },
+  "s8u3k3": {
+    "baslik": "Üstümüzdeki Görünmeyen Deniz",
+    "hicDusundunMu": "Şu an görünmeyen koca bir denizin dibinde yaşıyorsun! Başının üstünde kilometrelerce hava var ve seni her yönden bastırıyor. Ezilmiyorsun; çünkü içindeki basınç dengeliyor.\n\nPipetle meyve suyu içmen, vantuzun yapışması bununla. Toriçelli bunu cıvayla ölçtü. Dağa çıktıkça basınç azalıyor.\n\nİç ve dış dengeyi kim ayarladı?",
+    "temsil": {
+      "baslik": "Denizin Dibindeki Köy",
+      "hikaye": "Elif kahvaltıda ansızın, “Biz bir denizin dibinde yaşıyoruz,” dedi.\n\nYusuf güldü: “Ayaklarım kupkuru. Hani deniz?”\n\nElif bardağa su doldurdu, ağzına bir kâğıt koydu, lavabonun üstünde yavaşça ters çevirdi. Elini çekti. Kâğıt düşmedi, su dökülmedi. “Görünmeyen deniz alttan itiyor,” dedi.\n\nYusuf üç kez denedi, üçünde de hayret etti. “Bu kadar güçlüyse beni niye ezmiyor?”\n\nDede pipetiyle ayranını içerken, “Bedenin içten aynı güçle karşılık veriyor,” dedi. “Öyle güzel denkleştirilmiş ki onca yıl fark etmemişsin. Bir nimet tam yerinde olunca insan onu görmez.”\n\nYusuf omzunu yokladı, sonra derin bir nefes aldı. “Demek üstümdeki deniz aynı zamanda soluduğum hava,” dedi şaşkınlıkla.",
+      "ders": "Üzerimizdeki büyük basıncı fark ettirmeden dengeleyen düzen, Rabbimizin nimetidir."
+    },
+    "sanat": [
+      { "baslik": "Bak: İç-dış denge", "metin": "Vücut içi basınç dış havayı dengeler. Dengesi olmasa her adım zorlaşırdı." },
+      { "baslik": "Bak: Atmosfer kalkanı", "metin": "Aynı hava nefes verir, bizi korur, sesi taşır. Bir örtüye çok görev." },
+      { "baslik": "Bak: Yayılan gaz", "metin": "Gaz bulunduğu kabı tamamen doldurur, her köşeye ulaşır. Rızık her ciğere gider." },
+      { "baslik": "Bak: Sıkışabilen hava", "metin": "Lastik ve top bu sayede yaylanır. Hizmete uygun bir huy." },
+      { "baslik": "Bak: Ölçen barometre", "metin": "Görünmeyen ağırlık bile ölçülür; hava tahminine yardım eder." }
+    ],
+    "birlik": "Dağda, denizde, odada aynı hava kuralları geçerli.\n\nHepsini kuşatan bir Sahip.",
+    "delil": {
+      "giris": "Başında ağır bir yük olsa fark ederdin. Bu yükü kim hissettirmiyor?",
+      "basamaklar": [
+        "Hava bizi korumayı düşünmez.",
+        "Fakat ağırlığı bedenle dengelenmiştir.",
+        "Denge doğuştan ve her an sürer.",
+        "Bedeni ve havayı birlikte bilen biri gerekir.",
+        "O, gözeten Allah’tır."
+      ]
+    },
+    "soru": "Fark etmeden taşıdığın nimetlerden birini say: ona teşekkürün ne?"
+  }
+}

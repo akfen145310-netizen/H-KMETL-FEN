@@ -1,0 +1,58 @@
+{
+  "s6u1k1": {
+    "baslik": "Güneş’in Sofrasında Sekiz Yolcu",
+    "hicDusundunMu": "Şu anda oturduğun yerde bile uzayda hızla yol alıyorsun! Sekiz gezegen, sayısız uydu, göktaşı ve kuyruklu yıldız bir yıldızın çevresinde yol alıyor. Kütlenin büyük kısmı Güneş’te olduğu için hepsi ona bağlı.\n\nJüpiter dev, Merkür küçücük. Venüs fırın gibi sıcak, Neptün buz gibi. İçlerinden yalnız birinde çiçek açıyor.\n\nBu kalabalık aileye yollarını kim çizdi, senin evini neden bu kadar özel hazırladı?",
+    "temsil": {
+      "baslik": "Sekiz Kulvarlı Pist",
+      "hikaye": "Yusuf rüyasında uçsuz bucaksız bir koşu pisti gördü. Ortada gözleri kamaştıran bir meşale yanıyor, çevresinde sekiz koşucu dönüyordu. İlk dördü küçük ve taş gibi sağlamdı; son dördü kocaman, gaz gibi ve etekleri halkalıydı.\n\nYıllarca izledi. Bir tek çarpışma olmadı. Hiçbiri kulvarından taşmadı, hiçbiri “Yoruldum” deyip durmadı.\n\nYanındaki Elif, “Koşucuların gözü var mı?” diye sordu.\n\n“Yok.”\n\n“Kulağı? Aklı?”\n\n“Onlar da yok.”\n\nElif meşaleye baktı: “O hâlde kulvarlarını kendileri çizmiyor. Gözü olmayan koşucuyu yolunda tutan, pistin tamamını baştan sona gören biridir.”\n\nYusuf üçüncü koşucuya dikkatle eğildi. Üzerinde masmavi denizler, ağaçlar, kuşlar ve pencereden göğe bakan küçük bir çocuk vardı. Uyandığında o çocuğun kendisi olduğunu anladı. Yatağında doğruldu: “Beni uyurken bile düşürmeden taşıdın,” dedi.",
+      "ders": "Bu pist Güneş sistemidir. Düzenli dönen gezegenler, onları gören ve yöneten bir Sahibi haber verir: Allah."
+    },
+    "sanat": [
+      { "baslik": "Bak: Her biri ayrı bir eser", "metin": "Karasal gezegenler taşlı, gaz devleri gazdan. Satürn’ün halkaları, Jüpiter’in büyüklüğü… Aynı ailede birbirine benzemeyen güzellikler. Dilediğine dilediği şekli veren Musavvir’dir." },
+      { "baslik": "Bak: Seçilmiş yuva", "metin": "Dünya ne Venüs gibi kavurur ne Neptün gibi dondurur. Havası, suyu, sıcaklığı canlılara göre hazırlanmış bir misafir evidir. Evi döşeyen Rahmân’dır." },
+      { "baslik": "Bak: Koruyan büyük kardeş", "metin": "Büyük gezegenlerin çekimi birçok göktaşının yolunu etkiler. Bilim insanları bunun Dünya’ya da faydası olabileceğini söylüyor. Koruma bazen uzaktan gelir." },
+      { "baslik": "Bak: Ölçülü yörünge", "metin": "Her cisim yörünge denen yolda dolanır. Ne Güneş’e düşer ne boşluğa kaçar. Çekim ile hız arasında ince bir denge kurulmuştur. Dengeyi tutan Adl’dir." },
+      { "baslik": "Bak: Yenilenen modeller", "metin": "Eskiden Dünya merkezde sanılıyordu; 2006’da Plüton cüce gezegen sayıldı. Bilgimiz düzeltilir, ama düzen hiç değişmeden bekliyordu. İnsan öğrenen, Allah ise bilendir." }
+    ],
+    "birlik": "Merkür’den Neptün’e kadar hepsi aynı merkeze bağlı, aynı çekim kuralına uyuyor.\n\nBir ailede tek reis, bir orduda tek komutan düzeni sağlar. Göklerdeki ailede de emir birdir.",
+    "delil": {
+      "giris": "Bir Güneş sistemi modeli yapmak için günlerce hesap edersin, yine de ölçeği tam tutturamazsın. Peki gerçeğini kuran kimdir?",
+      "basamaklar": [
+        "Gezegenlerin aklı, gözü, kulağı yoktur.",
+        "Fakat yolları ölçülü ve uzun süredir düzenlidir.",
+        "Tesadüf karışsa çarpışmalar bu düzeni bozardı.",
+        "Bütün yolları birden bilen ve sürdüren bir ilim ve kudret gerekir.",
+        "O, göklerin ve yerin Rabbi Allah’tır."
+      ]
+    },
+    "soru": "Sekiz gezegen içinde sana can veren bu eve sahip olmak sana neler hissettiriyor?"
+  },
+  "s6u1k2": {
+    "baslik": "Gölgenin Randevusu",
+    "hicDusundunMu": "Güpegündüz güneş sönse ve kuşlar akşam oldu sanıp yuvalarına dönse! Gündüz vakti gökyüzü kararıyor: Ay, Güneş’in önüne geçmiş. Bir başka gece dolunay yavaş yavaş soluyor: Dünya’nın gölgesi üstüne düşmüş.\n\nAma bu her ay olmuyor. Ay’ın yolu biraz eğik; çoğu zaman gölge ıskalıyor.\n\nÜstelik insanlar tutulmanın saatini yıllar öncesinden hesaplayabiliyor. Hesaplanabilen bu randevuyu kim kuruyor?",
+    "temsil": {
+      "baslik": "Perdenin Arkasındaki Saat Ustası",
+      "hikaye": "Büyük bir şehir meydanında dev bir saat vardı. Üç kolu vardı: altın, mavi ve gümüş. Kollar ayrı ayrı dönüyor, bazen üçü tam üst üste geliyordu. O an meydan loşlaşıyordu.\n\nİlk kez gören bir çocuk korkuyla bağırdı: “Saat bozuldu! Güneş söndü!”\n\nYaşlı bir adam sakince cebinden eski bir takvim çıkardı: “Hayır evlat, bunu geçen yıl buraya yazmıştım. Günü, saati, dakikasıyla.”\n\nElif takvime eğildi: “Saat bozuk olsaydı önceden yazabilir miydiniz?”\n\n“Asla,” dedi adam. “Yazabiliyorsam kolları yöneten hiç şaşmıyor demektir. Ben saati kurmadım; sadece yıllarca izleyip düzenini öğrendim.”\n\nBiraz sonra altın kol yeniden göründü, meydan aydınlandı. Çocuk korkusunu unutmuştu. Artık karanlığa değil, o karanlığı bile vaktinde getirip vaktinde kaldıran ustalığa hayran kalmıştı.",
+      "ders": "Tutulma bir felaket değil, düzenin bir göstergesidir. Güneş’i, Ay’ı ve Dünya’yı ölçüyle yürüten Allah’tır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Şaşılacak bir uyum", "metin": "Güneş, Ay’dan çok büyük ama çok uzakta. Bu yüzden gökte neredeyse aynı boyda görünürler; Ay bazen Güneş’i tam örtebilir. Bu ince denk düşme düşündürücüdür." },
+      { "baslik": "Bak: Yeni ay ve dolunay", "metin": "Güneş tutulması yeni ayda, Ay tutulması dolunayda olur. Gölgeler bile bir takvime uyar." },
+      { "baslik": "Bak: Herkese açık sayfa", "metin": "Ay tutulması geniş bir bölgeden, çıplak gözle güvenle izlenir. Gökte okunacak bir sayfa açılır." },
+      { "baslik": "Bak: Göz emaneti", "metin": "Güneş tutulmasına filtresiz bakılmaz. Göz nimeti korunmalıdır. Bize tedbir aklı da verilmiştir." },
+      { "baslik": "Bak: Hesap kitabı", "metin": "Tutulma hesabı, Güneş ve Ay’ın hesapsız dolaşmadığını gösterir. Her şeyi hesaplayan Hasîb’dir." }
+    ],
+    "birlik": "Tutulmada üç gök cismi aynı doğrultuya gelir. Üçü ayrı ayrı ellerde olsaydı hesap tutmazdı.\n\nRandevuyu veren tek bir Zat’tır.",
+    "delil": {
+      "giris": "Gelecekteki bir olayı şimdiden hesaplayabilmek ne demektir?",
+      "basamaklar": [
+        "Güneş, Ay ve Dünya randevulaşamaz.",
+        "Fakat buluşmaları hesaplanabilecek kadar düzenlidir.",
+        "Düzen, karışıklığa bırakılmadıklarını gösterir.",
+        "Aklımız bu hesabı bulur; hesabı koyan ise aklımızdan önceydi.",
+        "O, her şeyi ölçüyle takdir eden Allah’tır."
+      ]
+    },
+    "soru": "Bir tutulmayı izlerken korku yerine hayret ve dua ile ne söylemek istersin?"
+  }
+}

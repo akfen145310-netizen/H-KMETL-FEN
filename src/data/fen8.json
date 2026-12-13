@@ -1,0 +1,2573 @@
+[
+ {
+  "id": "s8u1",
+  "sira": 1,
+  "baslik": "Mevsimler ve İklim",
+  "emoji": "🌍",
+  "konular": [
+   {
+    "id": "s8u1k1",
+    "baslik": "Mevsimlerin Oluşumu",
+    "kodlar": [
+     "F.8.1.1.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "A. Dünya'nın Şekli ve Hareketleri",
+      "metin": "Dünya'mız kutuplardan basık, Ekvator'dan şişkin kendine has bir şekle sahiptir ve bu şekle **\"Geoit\"** adı verilir. Dünya'nın uzay boşluğundaki hareketlerini iki ana başlıkta inceleriz:",
+      "gorsel": {
+       "dosya": "s8u1k1-b1a.jpg",
+       "alt": "Uzaydan küre şeklinde görünen Dünya"
+      }
+     },
+     {
+      "baslik": "1. Dünya'nın Kendi Ekseni Etrafındaki Dönme Hareketi",
+      "metin": "Dünya, kendi dönme ekseni etrafında batıdan doğuya (saat yönünün tersine) doğru döner ve bu hareketini **24 saatte** tamamlar.\n- Kendi ekseni etrafında dönmesi sonucunda gece ve gündüz birbirini takip eder (ardalanır).\n- Gece ve gündüz ardalanmasına bağlı olarak, gün içinde Güneş ışınlarının yeryüzüne geliş açısı sürekli değişir ve bu durum **\"günlük sıcaklık farklarının\"** meydana gelmesine neden olur.",
+      "gorsel": {
+       "dosya": "s8u1k1-b1b.jpg",
+       "alt": "Güneş'e bakan yüzde gündüz, diğer yüzde gece"
+      }
+     },
+     {
+      "baslik": "2. Dünya'nın Güneş Etrafındaki Dolanma Hareketi ve Mevsimlerin Oluşumu",
+      "metin": "Dünya, Güneş etrafında **\"elips\"** şeklinde bir yörüngede dolanma hareketi yapar. Bu yörüngede dolanırken Dünya'nın dönme ekseni yörünge düzlemine tam dik değildir, **23 derece 27 dakikalık** bir eğikliğe sahiptir.\n- Mevsimlerin oluşmasında iki temel olay etkilidir: Dünya'nın Güneş etrafında dolanması ve dönme ekseninin eğik olması.\n- Dünya'nın Güneş etrafındaki elips şeklindeki yörüngesinden dolayı Güneş'e olan uzaklığı yıl içinde sürekli değişir (Örneğin 3 Ocak'ta Güneş'e en yakın konumdadır). Ancak Dünya'nın Güneş'e olan uzaklığının değişmesi mevsimlerin oluşumunda etkili DEĞİLDİR.\n- Kuzey ve Güney yarım kürelerde aynı anda birbirinin tam tersi (farklı) mevsimlerin yaşanmasının temel sebebi dönme ekseninin eğikliği ve Dünya'nın Güneş etrafındaki dolanma hareketidir.",
+      "gorsel": {
+       "dosya": "s8u1k1-b1c.jpg",
+       "alt": "Dört mevsimde aynı ağaç"
+      }
+     },
+     {
+      "baslik": "B. Güneş Işınlarının Geliş Açısı, Aydınlanma Alanı ve Gölge Boyu İlişkisi",
+      "metin": "- Güneş ışınlarının yeryüzüne düşme açısı büyüdükçe (90 dereceye, yani dik açıya yaklaştıkça) ışınların yeryüzünde aydınlattığı alan küçülür (daralır). Alan küçüldüğü için birim yüzeye düşen (aktarılan) enerji miktarı artar ve bu durum o bölgede yaz mevsiminin yaşanmasına neden olur.\n- Güneş ışınlarının yeryüzüne düşme açısı küçüldükçe (eğik açıyla geldikçe) aydınlanan alan büyür (genişler). Alan büyüdüğü için ışınların enerjisi daha geniş bir yüzeye dağılır, birim yüzeye düşen ışık miktarı ve ısı enerjisi azalır, bu da o bölgede kış mevsiminin yaşanmasına neden olur.\n- Güneş ışınlarının geliş açısı ile cisimlerin gölge boyu arasında ters orantı vardır; ışınlar dik veya dike yakın açıya yaklaştıkça gölge boyu kısalır, eğik açıya yaklaştıkça gölge boyu uzar.\n- Bir bölgede öğle vakti bir cismin gölgesinin yönüne ve en uzun/kısa günlerin yaşandığı tarihlere bakılarak o bölgenin Dünya üzerinde hangi yarım kürede yer aldığı hakkında çıkarım yapılabilir.",
+      "gorsel": {
+       "dosya": "s8u1k1-oz11.svg",
+       "alt": "Güneş ışınlarının dik ve eğik geliş açılarına göre aydınlanan alanı ve gölge boyunu gösteren eğitim şeması. Dik gelen ışın dar alanda kısa gölge oluştururken eğik gelen ışın geniş alanda uzun gölge oluşturur."
+      }
+     },
+     {
+      "baslik": "C. Önemli Tarihler (Mevsim Geçişleri ve Ekinokslar)",
+      "metin": "- **21 Haziran (Gün Dönümü):** Kuzey yarım kürede yaz, Güney yarım kürede kış mevsiminin başlangıcıdır. Kuzey yarım kürede yılın en uzun gündüzü, en kısa gecesi yaşanır. Bu tarihte Güneş ışınları Kuzey yarım küredeki Yengeç Dönencesi'ne öğle vakti tam dik (90 derece) açıyla gelir.\n- **21 Aralık (Gün Dönümü):** Kuzey yarım kürede kış, Güney yarım kürede yaz mevsiminin başlangıcıdır. Kuzey yarım kürede yılın en uzun gecesi yaşanırken, Güney yarım kürede en uzun gündüz yaşanır. Güneş ışınları Güney yarım küredeki Oğlak Dönencesi'ne öğle vakti tam dik açıyla gelir.\n- **21 Mart ve 23 Eylül (Ekinoks):** Eksen eğikliği yine vardır; ancak Güneş ışınları Ekvator'a dik geldiği için iki yarım küre Güneş'ten eşit yararlanır ve eksen eğikliğinin yarım küreler arasında yarattığı fark geçici olarak ortadan kalkar. Tüm dünyada gece ve gündüz süreleri birbirine eşittir (12 saat gündüz, 12 saat gece yaşanır). Güneş ışınları Ekvator çizgisine öğle vakti dik düşer.\n- Bir yarım kürede (Örneğin Kuzey yarım kürede 21 Haziran'da) en uzun gündüz yaşandıktan sonra, gündüz süreleri günden güne kısalmaya başlasa dahi, bir sonraki ekinoks tarihine (23 Eylül) kadar gündüz süresi gece süresinden daha uzun olmaya devam eder.\n- Farklı yarım kürelerde olup Ekvator'a eşit uzaklıkta bulunan noktalarda yılın aynı gününde farklı mevsimler yaşanır; ancak yılın belirli farklı aylarında (örneğin biri için Ocak, diğeri için Temmuz) Güneş ışınlarının düşme açıları paralellik gösterdiği için sıcaklık ortalamaları birbirine eşit olabilir.",
+      "gorsel": {
+       "dosya": "s8u1k1-b1d.jpg",
+       "alt": "21 Haziran ve 21 Aralık'ta farklı gölge boyları"
+      }
+     },
+     {
+      "baslik": "D. Dönenceler, kutup daireleri ve gündüz süresi",
+      "metin": "- **Dönenceler:** Yengeç Dönencesi 23°27' Kuzey, Oğlak Dönencesi 23°27' Güney enlemindedir. Dönencelerin enlemi eksen eğikliğine eşittir.\n- **Kutup daireleri:** 66°33' Kuzey ve Güney enlemlerindedir. Kutup dairesi ile kutup arasında yılda en az bir gün Güneş hiç batmaz, en az bir gün de hiç doğmaz.\n- **Işınların 90° geldiği bölge:** Öğle vakti Güneş ışınları yalnızca iki dönence arasındaki bölgeye dik düşebilir. Bu bölgenin dışında ışınlar hiçbir zaman 90° gelmez.\n- **21 Haziran'da gündüz süresi:** Ekvator'dan Kuzey Kutbu'na gidildikçe gündüz süresi uzar; Kuzey Kutup Dairesi'nin kuzeyinde 24 saat gündüz yaşanır. Güney Yarım Küre'de durum tersidir. 21 Aralık'ta bu tablo yer değiştirir.",
+      "gorsel": {
+       "dosya": "s8u1k1-oz5.svg",
+       "alt": "Dünya üzerinde Ekvator, Yengeç Dönencesi, Oğlak Dönencesi ve kutup dairelerinin enlem çizgilerini gösteren şema."
+      }
+     },
+     {
+      "baslik": "E. Dört mevsim tablosu (tahmin etmek için)",
+      "metin": "- **21 Mart:** Kuzey Yarım Küre'de ilkbaharın, Güney Yarım Küre'de sonbaharın başlangıcı (ekinoks).\n- **21 Haziran:** Kuzey'de yazın, Güney'de kışın başlangıcı (gün dönümü).\n- **23 Eylül:** Kuzey'de sonbaharın, Güney'de ilkbaharın başlangıcı (ekinoks).\n- **21 Aralık:** Kuzey'de kışın, Güney'de yazın başlangıcı (gün dönümü).\n- **Tahmin kuralı:** Bir yarım kürede yaşanan mevsimin tersi diğer yarım kürede yaşanır. Önce tarihe bakıp Kuzey Yarım Küre'deki mevsimi bul, sonra sorunun hangi yarım küreyi sorduğuna göre ters çevir.",
+      "gorsel": {
+       "dosya": "s8u1k1-b2b.jpg",
+       "alt": "Yaz ve kış"
+      }
+     },
+     {
+      "baslik": "F. Mevsimleri bir modelle gösterelim",
+      "metin": "Bir el feneri Güneş'i, eğik tutulan bir küre Dünya'yı temsil eder. Küre fenerin çevresinde dört konuma götürülürken eksen eğikliği her zaman aynı yöne bakar. Kuzey kutbu fenere dönükken Kuzey Yarım Küre'ye ışık daha dik düşer (yaz); küre yörüngenin karşı tarafındayken aynı yarım küre ışığı eğik alır (kış). Eksen eğikliği olmasaydı ışık yıl boyunca hep Ekvator'a dik düşer ve mevsimler oluşmazdı.",
+      "gorsel": {
+       "dosya": "s8u1k1-b2a.jpg",
+       "alt": "Lamba ve küreyle mevsim modeli kuran öğrenciler"
+      }
+     },
+     {
+      "baslik": "21 Haziran konumu",
+      "metin": "21 Haziran'da Güneş ışınları Yengeç Dönencesi'ne dik gelir: Kuzey Yarım Küre'de en uzun gündüz yaşanır, yaz başlar; Güney Yarım Küre'de kış başlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u1k1-F1.jpg",
+       "alt": "21 Haziran konumu"
+      }
+     },
+     {
+      "baslik": "21 Aralık konumu",
+      "metin": "21 Aralık'ta ışınlar Oğlak Dönencesi'ne dik gelir: Kuzey Yarım Küre'de en uzun gece yaşanır ve kış başlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u1k1-F2.jpg",
+       "alt": "21 Aralık konumu"
+      }
+     },
+     {
+      "baslik": "21 Mart ve 23 Eylül konumu",
+      "metin": "21 Mart ve 23 Eylül'de ışınlar Ekvator'a dik gelir; aydınlanma çizgisi kutuplardan geçtiği için her yerde gece ve gündüz eşittir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u1k1-F3.jpg",
+       "alt": "21 Mart ve 23 Eylül konumu"
+      }
+     },
+     {
+      "baslik": "Dünya'nın yörüngesi ve dört tarih",
+      "metin": "Dünya yörüngesinde dolanırken eksen eğikliği hep aynı yönü gösterir. Bu yüzden yıl boyunca ışınların dik geldiği yer değişir ve mevsimler oluşur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u1k1-F4.jpg",
+       "alt": "Dünya'nın yörüngesi ve dört tarih"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u1k2",
+    "baslik": "İklim ve Hava Hareketleri",
+    "kodlar": [
+     "F.8.1.2.1",
+     "F.8.1.2.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "A. Hava Olayları",
+      "metin": "Dünya'mızın etrafını saran atmosfer tabakası %78 azot, %21 oksijen ve %1 oranında diğer gazlardan (karbon dioksit, su buharı vb.) oluşur. Havada meydana gelen sıcaklık farkları ve havadaki nem (su buharı) hava olaylarının temel sebebidir. Havadaki nem yağışları, sıcaklık farkı ise rüzgârı oluşturur. Dar bir alanda, kısa süre (günlük, saatlik) içinde görülen değişken doğa olaylarına hava olayları denir. Hava olaylarını inceleyen bilim dalına \"Meteoroloji\", uzmanlarına ise \"Meteorolog\" denir. Tahminidir, değişkenlik fazladır.",
+      "gorsel": {
+       "dosya": "s8u1k2-b2c.jpg",
+       "alt": "Fırtına ve şimşek: hava olayları"
+      }
+     },
+     {
+      "baslik": "1. Basınç Merkezleri ve Rüzgâr",
+      "metin": "Sıcaklık değişimleri havanın yoğunluğunu değiştirerek basınç farklarını oluşturur.\n- **Yüksek Basınç Alanı:** Havanın soğuk olduğu bölgelerdir. Soğuyan havanın tanecikleri birbirine yaklaşır, yoğunluğu artar ve ağırlaşarak aşağı doğru çöker. Bu duruma \"alçalıcı hava hareketi\" denir. Hava yeryüzüne baskı yaptığı için bulut oluşumu görülmez, hava genellikle açıktır ve yağış beklenmez.\n- **Alçak Basınç Alanı:** Havanın sıcak olduğu bölgelerdir. Isınan hava genleşir, yoğunluğu azalır ve hafifleyerek yukarı doğru çıkar. Bu duruma \"yükselici hava hareketi\" denir. Yükselen hava soğuyarak içindeki nemi yoğuşturur ve bulutları oluşturur. Bu nedenle yağış görülme ihtimali yüksektir.\n- **Rüzgâr:** Daima yüksek basınç alanından (soğuk bölge), alçak basınç alanına (sıcak bölge) doğru gerçekleşen yatay yönlü hava hareketidir. İki bölge arasındaki sıcaklık (ve basınç) farkı ne kadar fazlaysa rüzgârın şiddeti o kadar büyük olur.\n- Şekil betimi: Deniz kenarında gündüzleri karalar hızlı ısındığı için alçak basınç (yükselici hava), denizler daha serin olduğu için yüksek basınç (alçalıcı hava) alanıdır. Bu yüzden gündüz rüzgâr denizden karaya eser. Gece ise tam tersi olur.",
+      "gorsel": {
+       "dosya": "s8u1k2-oz11.svg",
+       "alt": "Gündüz vaktinde deniz ve kara arasındaki basınç farkını gösteren şema. Soğuk deniz üzerindeki yüksek basınç alanından alçalan hava, sıcak kara üzerindeki alçak basınç alanına doğru yatay rüzgâr oluşturur ve kara üzerinde bulut oluşumuyla yükselir."
+      }
+     },
+     {
+      "baslik": "2. Yağış Türleri",
+      "metin": "Su döngüsünün bir parçası olan yağışlar, oluştukları yere ve sıcaklığa göre sınıflandırılır:\n- **Gökyüzüne yakın yerlerde (Atmosferde) oluşanlar:** Su buharının soğuk hava tabakasıyla karşılaşıp su damlacıklarına dönüşmesiyle Yağmur, 0°C'nin altındaki soğuk hava tabakasıyla karşılaşıp aniden buz kristallerine dönüşmesiyle Kar, yağmur damlalarının fırtınayla aniden donup buz toplarına dönüşmesiyle Dolu oluşur.\n- **Yeryüzüne yakın yerlerde oluşanlar:** Su buharının soğuk nesneler (yaprak, araba camı) üzerinde su damlacıkları oluşturmasına Çiy, 0°C'nin altında doğrudan buz kristallerine dönüşmesine Kırağı, su buharının yeryüzüne çok yakın yerlerde yoğuşarak havada asılı kalmasına Sis denir.",
+      "gorsel": {
+       "dosya": "s8u1k2-b3a.jpg",
+       "alt": "Yağmur, kar ve dolu: yağış türleri"
+      }
+     },
+     {
+      "baslik": "B. İklim ve İklim Değişikliği",
+      "metin": "**İklim:** Geniş bir bölgede, uzun yıllar boyunca (en az 30-35 yıl) gözlemlenen sıcaklık, nem, rüzgâr ve yağış gibi tüm hava olaylarının ortalamasıdır. İklim kesinlik bildirir (Kurak, yağışlı, sıcak, ılıman gibi ifadeler kullanılır). Bu alanda çalışan bilim dalına \"Klimatoloji\", uzmanına \"Klimatolog\" denir. Bir bölgenin iklimini Ekvator'a olan uzaklık, denizden yükseklik (rakım), yeryüzü şekilleri ve denize uzaklık etkiler.\n**Küresel İklim Değişikliği:** İnsanların sanayi, ulaşım ve enerji üretimi için fosil yakıtları (kömür, petrol, doğal gaz) yoğun olarak kullanması ve ormanları tahrip etmesi sonucunda atmosfere salınan karbon dioksit (CO2), metan vb. sera gazlarının miktarı aşırı artmıştır.\n- **Sera Etkisi ve Küresel Isınma:** Bu gazlar, yeryüzünden yansıyan ısı ışınlarını (kızılötesi) tutarak (sera etkisi) Dünya'nın ortalama sıcaklığının artmasına yani küresel ısınmaya neden olur.\n- **Sonuçları:** Buzulların erimesi, deniz seviyelerinin yükselmesi, kıyı şeritlerinin sular altında kalması, kuraklık, çölleşme ve şiddetli meteorolojik afetlerin (kasırga, sel) artması küresel iklim değişikliğinin sonuçlarıdır.\n- **Önlemler:** Yenilenemez enerji yerine yenilenebilir (güneş, rüzgâr) enerji kaynakları kullanılmalı, enerji tasarrufu yapılmalı, geri dönüşüm yaygınlaştırılmalı ve yeşil alanlar artırılmalıdır.",
+      "gorsel": {
+       "dosya": "s8u1k2-oz13.svg",
+       "alt": "Güneş ışınlarının Dünya'ya ulaşmasını ve yerden yansıyan ısı ışınlarının atmosferdeki sera gazları tarafından tutularak küresel ısınmaya yol açmasını gösteren sera etkisi şeması."
+      }
+     },
+     {
+      "baslik": "C. Hava olayı mı, iklim mi?",
+      "metin": "- **Alan:** Hava olayı dar bir alanı, iklim geniş bir bölgeyi anlatır.\n- **Süre:** Hava olayı kısa sürelidir (saatlik, günlük). İklim, uzun yıllar boyunca (en az 30-35 yıl) görülen hava olaylarının ortalamasıdır.\n- **Kesinlik:** Hava olayları değişkendir ve tahmin edilir (“yarın yağmur yağacak”). İklim kesinlik bildirir (“Karadeniz'de yağış boldur”).\n- **Bilim dalı ve uzman:** Hava olaylarını **meteoroloji** (uzmanı meteorolog), iklimi **klimatoloji** (uzmanı iklim bilimci, yani klimatolog) inceler. Klimatolog uzun yıllık verileri toplar, ortalamalarını hesaplar ve iklimdeki eğilimleri araştırır.\n- **Örnek:** “Bugün Ankara'da sağanak var” bir hava olayıdır; “Ankara'da kışlar soğuk, yazlar kurak geçer” iklim bilgisidir.",
+      "gorsel": {
+       "dosya": "s8u1k2-b2d.jpg",
+       "alt": "Yağmurlu bir gün ve çöl: hava olayı ile iklim farkı"
+      }
+     },
+     {
+      "baslik": "D. Hava durumunu ölçen aletler",
+      "metin": "- **Termometre:** Sıcaklığı ölçer.\n- **Barometre:** Açık hava basıncını ölçer.\n- **Anemometre:** Rüzgârın hızını ölçer; rüzgâr gülü yönünü gösterir.\n- **Yağış ölçer:** Yağış miktarını ölçer.\n- **Higrometre:** Havadaki nemi ölçer.\nBu aletlerle yapılan günlük ölçümler meteorologlara hava tahmini, klimatologlara ise uzun yıllık iklim ortalamaları için veri sağlar.",
+      "gorsel": {
+       "dosya": "s8u1k2-b3b.jpg",
+       "alt": "Termometre, barometre, rüzgâr ölçer ve yağmur ölçer"
+      }
+     },
+     {
+      "baslik": "Çiy ve kırağı",
+      "metin": "Gece soğuyan yüzeylerde su buharı yoğuşursa çiy, sıcaklık 0 °C'nin altındaysa doğrudan donarak kırağı oluşur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u1k2-F1.jpg",
+       "alt": "Çiy ve kırağı"
+      }
+     },
+     {
+      "baslik": "Yükselici ve alçalıcı hava",
+      "metin": "Alçak basınç alanında hava yükselir, soğur ve bulut oluşur; yüksek basınç alanında hava alçalır, gökyüzü açık olur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u1k2-F2.jpg",
+       "alt": "Yükselici ve alçalıcı hava"
+      }
+     },
+     {
+      "baslik": "Hava ve iklim farkı",
+      "metin": "Hava durumu kısa sürede değişen atmosfer olaylarıdır; iklim ise geniş bir bölgede uzun yıllar boyunca gözlenen ortalama hava koşullarıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u1k2-F3.jpg",
+       "alt": "Hava ve iklim farkı"
+      }
+     },
+     {
+      "baslik": "Nem ölçümü",
+      "metin": "Havadaki nem higrometre ya da psikrometre ile ölçülür. Klimatoloji uzmanları bu ölçümlerle uzun süreli iklim verisi oluşturur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u1k2-F4.jpg",
+       "alt": "Nem ölçümü"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s8u2",
+  "sira": 2,
+  "baslik": "DNA ve Genetik Kod",
+  "emoji": "🧬",
+  "konular": [
+   {
+    "id": "s8u2k1",
+    "baslik": "DNA ve Genetik Kod",
+    "kodlar": [
+     "F.8.2.1.1",
+     "F.8.2.1.2",
+     "F.8.2.1.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "A. Hücrenin Yönetim Merkezi ve Kalıtsal Materyaller",
+      "metin": "Canlıların vücudunu oluşturan milyarlarca hücrenin her birinin çekirdeğinde kalıtsal bilgilerin depolandığı yönetici bir molekül bulunur.\n- **DNA (Deoksiribonükleik Asit):** Hücre içindeki solunum, beslenme, üreme ve protein sentezi gibi tüm yaşamsal faaliyetleri yöneten, kalıtsal özellikleri taşıyan çift zincirli ve sarmal yapıdaki moleküldür.\n- **Kromozom:** DNA molekülünün özel protein kılıflarla sarılarak kısalıp kalınlaşmasıyla oluşan yapıdır. Hücre bölünmesi sırasında belirginleşir. Farklı tür canlılar aynı kromozom sayısına sahip olabilir; kromozom sayısı canlının gelişmişliği veya vücut büyüklüğü hakkında kesinlikle bilgi vermez.\n- **Gen:** DNA molekülü üzerinde yer alan ve saç rengi, göz rengi, kan grubu gibi belirli bir kalıtsal özelliği (karakteri) şifreleyen anlamlı görev birimleridir. Bir DNA molekülü üzerinde çok sayıda gen bulunabilir.\n- **Nükleotid:** DNA'nın en küçük yapı taşıdır (yapı birimidir).\n- **Kalıtsal materyallerin karmaşıktan basite (veya büyükten küçüğe) doğru sıralanışı:** **Kromozom > DNA > Gen > Nükleotid** şeklindedir.",
+      "gorsel": {
+       "dosya": "s8u2k1-oz11.svg",
+       "alt": "Kalıtsal materyallerin karmaşıktan basite doğru sıralanışını gösteren şema: En solda X şeklindeki kromozom, ondan uzanan çift sarmal DNA, DNA üzerindeki belirli bir bölgeyi gösteren gen ve en sağda fosfat, şeker ile organik bazdan oluşan nükleotid yer alır."
+      }
+     },
+     {
+      "baslik": "B. Nükleotidlerin Yapısı ve DNA'nın Dizilimi",
+      "metin": "Bir nükleotidin yapısında üç temel bölüm bulunur: **Fosfat, Deoksiriboz şekeri ve Azotlu organik baz.** Tüm nükleotidlerde fosfat ve şeker tamamen aynıdır, ancak organik bazlar farklılık gösterir.\n- **DNA'nın yapısında dört çeşit organik baz bulunur:** Adenin (A), Timin (T), Guanin (G) ve Sitozin (C).\n- **İsimlendirme:** Nükleotidler, yapılarında bulundurdukları organik baza göre isimlendirilirler (Örneğin; yapısında Adenin bazı bulunduran nükleotide \"Adenin Nükleotidi\" denir).\n- Şekil betimi: Karşılıklı iki iplikten oluşan bükülmüş bir merdiven şeklindeki DNA modelinde; yanlardaki direkleri şeker ve fosfat bağları oluştururken, ortadaki basamakları birbirine anahtar-kilit uyumuyla bağlanan organik baz çiftleri oluşturur.\n- **Eşleşme Kuralı:** Kusursuz bir DNA molekülünün karşılıklı zincirlerinde her zaman **Adenin nükleotidinin karşısına Timin, Guanin nükleotidinin karşısına ise Sitozin nükleotidi** gelir.\n- **Canlılardaki Genetik Çeşitlilik:** Yeryüzündeki tüm canlıların DNA'larında bulunan nükleotid çeşitleri (A, T, G, C) tamamen aynıdır. Ancak canlıların birbirinden farklı özelliklere sahip olmasının temel sebebi, DNA'larındaki bu dört çeşit nükleotidin **sayısının ve diziliş sırasının** her canlıda birbirinden farklı olmasıdır.",
+      "gorsel": {
+       "dosya": "s8u2k1-oz12.svg",
+       "alt": "Bir nükleotidin üç temel parçasını (fosfat, deoksiriboz şekeri ve organik baz) ile DNA'nın çift zincirli yapısında Adenin ile Timin ve Guanin ile Sitozin bazlarının birbirine anahtar-kilit uyumuyla eşleşmesini gösteren şema."
+      }
+     },
+     {
+      "baslik": "C. DNA'nın Kendini Eşlemesi ve Onarımı",
+      "metin": "Hücre bölünmeden önce, genetik bilgiyi yeni oluşacak hücrelere aktarabilmek için DNA molekülü kendi kopyasını çıkarır. Bu olaya **DNA'nın kendini eşlemesi** denir.\n- Öncelikle DNA'nın çift zinciri bir fermuar gibi birbirinden ayrılır.\n- Sitoplazmada serbest hâlde bulunan nükleotidler çekirdek içerisine girerek açılan zincirlerdeki uygun organik bazların karşısına yerleşir (A ile T, G ile C).\n- Eşlenme tamamlandığında, başlangıçtaki DNA molekülüyle nükleotid dizilimi tamamen aynı olan iki yeni DNA molekülü oluşur.\n- Oluşan bu iki yeni DNA molekülünün her birinde, biri eski (başlangıçtaki DNA'ya ait kalıp zincir), diğeri ise sitoplazmadan gelen nükleotidlerle yeni sentezlenmiş zincir olmak üzere iki iplik bulunur.\n- DNA eşlenirken veya zararlı ışınlar gibi dış etkenlerle bazı dizilim hataları oluşabilir. Eğer DNA'nın tek bir zincirindeki nükleotid eksikse veya yanlış eşleşmişse, DNA karşısındaki sağlam zincire bakarak bu hatayı onarabilir. Ancak karşılıklı iki zincirin aynı bölgesinde nükleotid eksikliği varsa (karşılıklı kopma), DNA bu hatayı onaramaz ve mutasyonlar ortaya çıkar.",
+      "gorsel": {
+       "dosya": "s8u2k1-oz13.svg",
+       "alt": "DNA'nın kendini eşlemesini gösteren süreç şeması: Üstteki ana DNA fermuar gibi açılır, sitoplazmadan gelen serbest nükleotidler uygun bazların karşısına yerleşir ve altta biri eski biri yeni zincirden oluşan iki özdeş DNA molekülü meydana gelir."
+      }
+     },
+     {
+      "baslik": "D. DNA modelini birlikte kuralım",
+      "metin": "- Bir **nükleotid** modelde üç parça ile gösterilir: bir fosfat, bir deoksiriboz şekeri ve bir organik baz (A, T, G veya C).\n- Şeker ve fosfatlar DNA'nın iki yan omurgasını, organik bazlar ise iki omurga arasındaki basamakları oluşturur.\n- Basamaklarda **A-T** ve **G-C** eşleşir. Bir zincirin dizilimi biliniyorsa karşı zincirin dizilimi yazılabilir (örneğin A-A-G-T-C dizilimine T-T-C-A-G karşılık gelir).\n- Bu iki zincir birbiri etrafında bükülerek **çift sarmal** (bükülmüş merdiven) yapıyı oluşturur. Modeli 1953'te James Watson ve Francis Crick ortaya koymuştur.\n- Modelde her nükleotid için bir fosfat ve bir şeker gerektiğinden, malzeme sayısı sınırlıysa en az bulunan malzeme modelin uzunluğunu belirler.",
+      "gorsel": {
+       "dosya": "s8u2k1-b3c.jpg",
+       "alt": "Çift sarmal DNA"
+      }
+     },
+     {
+      "baslik": "E. Gen, protein ve özellik",
+      "metin": "Gen, belirli bir proteinin yapımı için bilgi taşıyan DNA bölgesidir. Proteinler hücrelerin yapısında ve işleyişinde görev aldığı için genler sonuçta göz rengi, saç şekli gibi özelliklerin ortaya çıkmasını sağlar. Aynı türün bireyleri aynı genlere sahiptir, ancak bu genlerin nükleotid dizilimi bireyler arasında küçük farklar gösterebilir.",
+      "gorsel": {
+       "dosya": "s8u2k1-b4c.jpg",
+       "alt": "Farklı göz renkleri"
+      }
+     },
+     {
+      "baslik": "F. Hücre bölünmesi ve kromozom",
+      "metin": "Hücre bölünmeden önce DNA kendini eşler; bölünme sırasında DNA kısalıp kalınlaşarak kromozomlara dönüşür. Böylece her yeni hücreye eşit ve eksiksiz kalıtsal bilgi aktarılır. İnsanın vücut hücrelerinde 46 kromozom (23 çift) bulunur. Kromozom sayısı bir türün özelliğidir; gelişmişlik düzeyi hakkında bilgi vermez.",
+      "gorsel": {
+       "dosya": "s8u2k1-b3d.jpg",
+       "alt": "Kromozom"
+      }
+     },
+     {
+      "baslik": "Hücre çekirdeğinden DNA'ya",
+      "metin": "Kalıtsal bilgi çekirdekteki kromozomlarda bulunur. Kromozomlar DNA'dan, DNA'nın belirli bir özelliği taşıyan bölümleri de genlerden oluşur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k1-F1.jpg",
+       "alt": "Hücre çekirdeğinden DNA'ya"
+      }
+     },
+     {
+      "baslik": "Eşleşen bazlar",
+      "metin": "DNA'da adenin karşısına timin, guanin karşısına sitozin gelir. Bu yüzden bir DNA'da A sayısı T'ye, G sayısı C'ye eşittir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k1-F2.jpg",
+       "alt": "Eşleşen bazlar"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u2k2",
+    "baslik": "Kalıtım",
+    "kodlar": [
+     "F.8.2.2.1",
+     "F.8.2.2.2",
+     "F.8.2.2.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "A. Kalıtımla İlgili Temel Kavramlar",
+      "metin": "Canlıların sahip olduğu saç rengi, göz rengi, kan grubu, tohum şekli gibi özelliklerin her birine \"karakter\" denir. Bu karakterlerin nesilden nesile aktarılmasını inceleyen bilim dalına Kalıtım (Genetik) adı verilir.\n- **Alel Gen:** Bir karakterin oluşumunda etkili olan özelliklerin her biridir. Alel genlerin biri anneden, diğeri babadan gelir ve yavru bireyde karakteri oluşturmak için çiftler halinde bulunurlar.\n- **Baskın (Dominant) Gen:** Bulunduğu gen çiftinde her zaman kendi özelliğini fenotipe (dış görünüşe) yansıtan gendir. Büyük harfle (A, B, U) gösterilir.\n- **Çekinik (Resesif) Gen:** Sadece kendisi gibi çekinik bir genle yan yana geldiğinde özelliğini gösterebilen, baskın genin yanında gizli kalan gendir. Küçük harfle (a, b, u) gösterilir.\n- **Genotip ve Fenotip:** Canlının sahip olduğu genetik kodların tamamına (iç yapısına) genotip denir. Genotipin ve çevresel faktörlerin etkisiyle ortaya çıkan dış görünüşe ise fenotip denir.\n- **Saf Döl (Homozigot):** Karakteri oluşturan alel genlerin ikisinin de aynı olması durumudur. (AA: Saf döl baskın, aa: Saf döl çekinik).\n- **Melez Döl (Heterozigot):** Karakteri oluşturan alel genlerin birbirinden farklı olması durumudur. (Aa: Melez döl baskın). Melez döl, dış görünüşte her zaman baskın karakterin özelliğini gösterir ancak çekinik geni genotipinde \"taşıyıcı\" olarak gizler.",
+      "gorsel": {
+       "dosya": "s8u2k2-b4a.jpg",
+       "alt": "Baba ve oğul: özellikler kalıtımla aktarılır"
+      }
+     },
+     {
+      "baslik": "B. Çaprazlamalar ve İhtimal Hesaplamaları",
+      "metin": "Anne ve babadan gelen alel genlerin yavruda yan yana gelme olasılıklarının hesaplanmasına çaprazlama denir.\n- *Şekil betimi: İki melez döl (Aa) sarı tohumlu bezelyenin çaprazlanması: Birinci gen ile birinci gen (AA), birinci ile ikinci (Aa), ikinci ile birinci (Aa) ve ikinci ile ikinci (aa) gen eşleşir. Oluşan yavrular: %25 oranında saf döl baskın, %50 oranında melez döl baskın, %25 oranında saf döl çekinik olur.\n- **Bağımsız Olasılık Kuralı:** Çaprazlama sonucunda bulunan oranlar kesin olarak oluşacak yavru sayısını veya sırasını göstermez, sadece her bir yavru için var olan matematiksel ihtimali (olasılığı) gösterir. Örneğin, yeşil tohumlu olma ihtimali %25 ise, oluşan 100 bezelyenin 100'ü de yeşil olabilir ya da hiçbiri yeşil olmayabilir.\n- **Çekinik fenotipli (dış görünüşlü) bir yavrunun oluşabilmesi için çekinik genin kesinlikle hem anneden hem de babadan gelmesi zorunludur. Eğer anne veya babadan sadece biri baskın saf (AA) özelliğe sahipse, hiçbir yavru çekinik (aa) dış görünüşlü olamaz.**",
+      "gorsel": {
+       "dosya": "s8u2k2-b4d.jpg",
+       "alt": "Mor çiçekli bezelyelerin çaprazlanması: 3 mor, 1 beyaz"
+      }
+     },
+     {
+      "baslik": "C. Cinsiyete Bağlı Kalıtım",
+      "metin": "İnsanlarda 46 adet kromozom bulunur. Bunların 44 tanesi vücut kromozomu, 2 tanesi ise cinsiyet kromozomudur.\n- Dişilerde cinsiyet kromozomları özdeştir (XX). Erkeklerde ise birbirinden farklıdır (XY).\n- Cinsiyet oluşumu çaprazlandığında (XX ve XY); yavruların kız (XX) olma ihtimali %50, erkek (XY) olma ihtimali her zaman %50'dir.\n- Bir ailenin kaç çocuğu olursa olsun (örneğin art arda 5 kız çocuğu olsa bile), doğacak her yeni çocuğun kız veya erkek olma ihtimali asla değişmez, daima %50'dir. Doğacak çocuğun cinsiyetini, babadan (spermden) gelecek olan X veya Y kromozomu belirler.",
+      "gorsel": {
+       "dosya": "s8u2k2-oz12.svg",
+       "alt": "Anne ve babadan gelen cinsiyet kromozomlarının eşleşmesini gösteren şema. XX ve XY kromozomlarının birleşmesiyle yüzde 50 XX ve yüzde 50 XY ihtimali gösterilir."
+      }
+     },
+     {
+      "baslik": "D. Akraba Evlilikleri ve Kalıtsal Hastalıklar",
+      "metin": "Akraba evliliği genetik hastalığa kesinlikle neden olmaz. Sadece, aynı soydan geldikleri için eşlerde ortak bozuk genlerin (çekinik hastalık genlerinin) bulunma ihtimali daha yüksektir.\n- İki eşte de \"taşıyıcı\" (Aa) olarak gizli duran çekinik hastalık geni, akraba evliliklerinde yavruda (aa) şeklinde yan yana gelme riskini (ihtimalini) artırır.\n- Akraba evliliği yapmayan ve tamamen sağlıklı görünen (ancak genotipinde hastalık genini gizleyen taşıyıcı) bireylerin çocuklarında da bu hastalıkların ortaya çıkma riski vardır."
+     },
+     {
+      "baslik": "E. Eşey hücreleri (gametler) ve çaprazlama",
+      "metin": "Her birey bir karakter için iki alel taşır; eşey hücresine (sperm, yumurta, polen) bu ikisinden yalnızca biri geçer. Bu yüzden Aa genotipli bir bireyin eşey hücrelerinin yarısı A, yarısı a taşır. Çaprazlamada ebeveynlerin eşey hücreleri, bir karenin (Punnett karesi) satır ve sütunlarına yazılır; karenin içi yavruların olası genotiplerini verir.",
+      "gorsel": {
+       "dosya": "s8u2k2-g5a.jpg",
+       "alt": "Aa x Aa çaprazlama tablosu: AA, Aa, Aa, aa"
+      }
+     },
+     {
+      "baslik": "F. Tek karakter çaprazlaması: bezelye örneği",
+      "metin": "Bezelyede düz tohum (D) buruşuk tohuma (d) baskındır.\n- **DD x dd:** Tüm yavrular Dd olur; hepsi melez döl ve düz tohumludur (%100 düz).\n- **Dd x Dd:** Yavruların genotip oranı 1 DD : 2 Dd : 1 dd, fenotip oranı 3 düz : 1 buruşuk olur (%75 düz, %25 buruşuk).\n- **Dd x dd:** Yavrular %50 Dd (düz) ve %50 dd (buruşuk) olur.\n- Diğer canlılarda da karakterlerin ebeveynlerden yavruya aktarılması aynı kurallara uyar. İnsanda çocuğun cinsiyetini babadan gelen eşey kromozomu (X veya Y) belirler.",
+      "gorsel": {
+       "dosya": "s8u2k2-b4b.jpg",
+       "alt": "Bezelyede tohum ve çiçek rengi"
+      }
+     },
+     {
+      "baslik": "G. Fenotipe bakarak genotipi bulma",
+      "metin": "- Çekinik fenotipli bir birey her zaman aa genotipindedir (genotipi kesin bilinir).\n- Baskın fenotipli bir birey AA ya da Aa olabilir; yalnızca görünüşünden hangisi olduğu anlaşılamaz.\n- İki baskın fenotipli ebeveynin çekinik fenotipli bir yavrusu varsa, iki ebeveyn de kesinlikle Aa (melez döl) genotipindedir.\n- Baskın fenotipli bir birey ile çekinik fenotipli bir bireyin yavrularının hepsi baskın görünüyorsa baskın ebeveyn büyük olasılıkla AA, yavrulardan bazıları çekinikse baskın ebeveyn Aa'dır."
+     },
+     {
+      "baslik": "Saf döl ve melez döl",
+      "metin": "Bir özellik için iki aynı gen taşıyan bireye saf döl (homozigot), farklı gen taşıyana melez döl (heterozigot) denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k2-F1.jpg",
+       "alt": "Saf döl ve melez döl"
+      }
+     },
+     {
+      "baslik": "Cinsiyetin belirlenmesi",
+      "metin": "Yumurta hücresi her zaman X taşır; cinsiyeti babadan gelen sperm belirler. Her doğumda kız ya da erkek olma olasılığı yüzde 50'dir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k2-F2.jpg",
+       "alt": "Cinsiyetin belirlenmesi"
+      }
+     },
+     {
+      "baslik": "Kalıtsal hastalıklar",
+      "metin": "Renk körlüğü ve hemofili anne babadan genlerle aktarılan kalıtsal hastalıklardır. Akraba evliliği bu hastalıkların görülme olasılığını artırır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k2-F3.jpg",
+       "alt": "Kalıtsal hastalıklar"
+      }
+     },
+     {
+      "baslik": "Baskın ve çekinik özellik",
+      "metin": "Bezelyede düzgün tohum, sarı tohum ve mor çiçek baskındır. Çekinik özellik ancak iki çekinik gen bir araya gelince ortaya çıkar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k2-F4.jpg",
+       "alt": "Baskın ve çekinik özellik"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u2k3",
+    "baslik": "Mutasyon ve Modifikasyon",
+    "kodlar": [
+     "F.8.2.3.1",
+     "F.8.2.3.2",
+     "F.8.2.3.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "A. Mutasyon",
+      "metin": "DNA'nın kendini eşlemesi sırasında veya çeşitli çevresel faktörlerin etkisiyle DNA'nın diziliminde, yapısında veya kromozom sayısında meydana gelen kalıcı değişikliklere **mutasyon** denir.\n- **Mutasyona Neden Olan Faktörler (Mutajenler):** Radyasyon, X ışınları, ultraviyole (UV) ışınlar, bazı kimyasal maddeler, aşırı sıcaklık ve zararlı ilaçlar DNA'nın yapısını bozabilir.\n- **Örnek:** Bir DNA diziliminde nükleotidlerin yanlış eşleşmesi veya karşılıklı zincirlerde nükleotid eksikliği olması mutasyona örnektir ve bu durum o genin şifrelediği proteinin hatalı üretilmesine veya hiç üretilememesine yol açar.\n- **Fenotip Etkisi:** Bir canlının genlerinde meydana gelen mutasyon, o canlının fenotipinde (dış görünüşünde) eksik organ oluşumu (örneğin taç yaprağı olmayan çiçek) gibi belirgin değişikliklere ve anormalliklere neden olabilir.\n- **Kalıtsallık Durumu:** Mutasyonlar canlının üreme hücrelerinde (sperm, yumurta, polen) meydana gelirse dölden döle aktarılır, yani kalıtsaldır. Ancak sadece vücut hücrelerinde (deri, karaciğer, yaprak) meydana gelirse sadece o canlıyı etkiler, yavrulara kesinlikle aktarılmaz (kalıtsal değildir).\n- **Mutasyonun Etkileri:** Çoğu mutasyon zararlıdır (Kanser, Albinoluk, Down Sendromu, Altı parmaklılık, Hemofili gibi). Ancak nadiren de olsa canlıya yaşama ve üreme avantajı sağlayan, kalıtsal çeşitliliğe (varyasyona) yol açan yararlı mutasyonlar da vardır (Çekirdeksiz üzüm, bakterilerin antibiyotiğe direnç kazanması gibi).",
+      "gorsel": {
+       "dosya": "s8u2k3-oz11.svg",
+       "alt": "Normal DNA dizilimi ile mutasyon sonucu değişen nükleotid dizilimini gösteren şema. Değişen baz eşleşmesinin farklı protein üretimine yol açtığı sade bir akışla gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "B. Modifikasyon",
+      "metin": "Çevre şartlarının (sıcaklık, ışık, nem, besin vb.) etkisiyle canlının dış görünüşünde (fenotipinde) meydana gelen kalıtsal olmayan geçici değişikliklere **modifikasyon** denir.\n- **Gen İşleyişi:** Modifikasyonda genlerin veya DNA'nın yapısı (dizilimi) kesinlikle değişmez; sadece çevrenin etkisiyle genlerin işleyişi (çalışma şekli) değişir.\n- **Geçicilik:** Çevresel etken ortadan kalktığında canlı genellikle eski hâline geri dönebilir ve bu özellikler yavrulara asla aktarılmaz.",
+      "gorsel": {
+       "dosya": "s8u2k3-b5b.jpg",
+       "alt": "Toprağa göre mavi ya da pembe açan ortanca"
+      }
+     },
+     {
+      "baslik": "Sıkça Karşılaşılan Modifikasyon Örnekleri:",
+      "metin": "- **Sıcaklık Etkisi:** Çuha (çuha çiçeği) bitkisinin tohumları 15-20°C sıcaklıkta yetiştirilirse kırmızı, 30-35°C sıcaklıkta yetiştirilirse beyaz renkli çiçek açar. Bitkilerin genotipi aynı olmasına rağmen ortam sıcaklığı çiçek rengini belirler.\n- **Sıcaklık Etkisi:** Himalaya tavşanlarının sırtındaki beyaz kıllar kazınıp üzerine buz yastığı bağlandığında, o bölgeden siyah kılların çıkması. Siyah çıkan kıllar kesilip tavşan sıcak ortama alındığında tekrar beyaz kıl çıkar.\n- **Sıcaklık Etkisi:** Bazı böcek (arı) türlerinin yumurtalarının yetiştirildiği ortam sıcaklığı değiştikçe (16°C, 30°C, 35°C) böceğin vücut renginin çok koyudan açığa doğru değişmesi.\n- **Beslenme Etkisi:** Arı larvalarının arı sütüyle beslenenlerinin kraliçe arı, polenle beslenenlerinin ise işçi arı olması.\n- **Işık Etkisi:** Karanlıkta çimlendirilen tohumların sarı, ışıkta çimlendirilenlerin ise yeşil yapraklı olması; yazın güneşlenen insanların teninin bronzlaşması.",
+      "gorsel": {
+       "dosya": "s8u2k3-oz2.svg",
+       "alt": "Çuha çiçeğinin 15-20 °C sıcaklıkta kırmızı, 30-35 °C sıcaklıkta beyaz çiçek açtığını gösteren karşılaştırmalı şema."
+      }
+     },
+     {
+      "baslik": "C. Mutasyon ve modifikasyon karşılaştırması",
+      "metin": "- **Neyi değiştirir?** Mutasyon DNA'nın dizilimini (veya kromozom sayısını) değiştirir. Modifikasyonda gen dizilimi aynı kalır, yalnızca genin işleyişi çevre etkisiyle değişir.\n- **Neden olur?** Mutasyon, eşlenme hatası ve radyasyon, UV, X ışını, bazı kimyasallar gibi mutajenlerle oluşur. Modifikasyon, sıcaklık, ışık, besin, nem gibi ortam koşullarıyla oluşur.\n- **Kalıcılık:** Mutasyon kalıcıdır. Modifikasyon geçicidir; etken kalkınca özellik genellikle eski hâline döner.\n- **Kalıtsallık:** Mutasyon üreme hücresinde olursa kalıtsaldır, vücut hücresinde olursa kalıtsal değildir. Modifikasyon kalıtsal değildir.\n- **Etkisi:** Mutasyon çoğunlukla zararlıdır, ama yararlı olanlar da vardır. Modifikasyon, canlının çevreye uyumunu sağlayan geçici bir ayarlanmadır.",
+      "gorsel": {
+       "dosya": "s8u2k3-b5a.jpg",
+       "alt": "Albino geyik (mutasyon) ve güneşte bronzlaşan deri (modifikasyon)"
+      }
+     },
+     {
+      "baslik": "D. Hangisi mutasyon, hangisi modifikasyon? Üç soruyla karar ver",
+      "metin": "1. Etken DNA'nın diziliminde kalıcı bir değişiklik yaptı mı? Evet ise mutasyondur.\n2. Etken ortadan kalkınca özellik eski hâline dönüyor mu? Evet ise modifikasyondur.\n3. Özellik yavruya aktarılıyor mu? Üreme hücresindeki mutasyon aktarılır; modifikasyon aktarılmaz.\n**İpucu:** Genotipleri aynı olan bireyler arasındaki fark çevre kaynaklıdır (modifikasyon). Çevre aynı olduğu hâlde farklılık varsa genotip farkı ya da mutasyon düşünülür.",
+      "gorsel": {
+       "dosya": "s8u2k3-f7a.jpg",
+       "alt": "Güneşte bronzlaşan kollar (modifikasyon) ve albino tavşan (mutasyon)"
+      }
+     },
+     {
+      "baslik": "Mutasyona yol açan etkenler",
+      "metin": "Radyasyon, morötesi ışınlar, bazı kimyasallar ve sigara DNA'nın yapısını bozarak mutasyona yol açabilir. Üreme hücrelerindeki mutasyonlar yavrulara aktarılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k3-F1.jpg",
+       "alt": "Mutasyona yol açan etkenler"
+      }
+     },
+     {
+      "baslik": "Aynı genler, farklı çevre",
+      "metin": "Himalaya tavşanında kürk rengi sıcaklığa göre değişir. Bu modifikasyondur: genler değişmez, kalıtsal değildir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k3-F2.jpg",
+       "alt": "Aynı genler, farklı çevre"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u2k4",
+    "baslik": "Adaptasyon",
+    "kodlar": [
+     "F.8.2.4.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "A. Adaptasyon (Çevreye Uyum) Nedir?",
+      "metin": "Canlıların bulundukları ortamda (ekosistemde) hayatta kalma, beslenme, barınma, avlanma ve üreme şansını artıran **kalıtsal** özellikler kazanmasına **adaptasyon** denir.\n- **Kalıtsallık Durumu:** Adaptasyonlar doğrudan canlının genetik yapısında (DNA'sında) şifrelenmiş olan özelliklerdir. Bu nedenle kazanılan tüm adaptasyonlar nesilden nesile kesinlikle aktarılır (kalıtsaldır).\n- **Süreç:** Adaptasyonlar, canlının bilerek ve isteyerek aniden yaptığı değişiklikler değildir. Uzun yıllar (milyonlarca yıl) süren doğal seçilim süreçlerinin bir sonucudur.",
+      "gorsel": {
+       "dosya": "s8u2k4-b5c.jpg",
+       "alt": "Karlı ortamda beyaz kürklü kutup tilkisi"
+      }
+     },
+     {
+      "baslik": "B. Adaptasyonun Temel Kuralları ve Örnekleri",
+      "metin": "Adaptasyon örneklerini incelerken aynı ekosistem ile farklı ekosistem kurgularına dikkat edilmelidir:\n- **Farklı Ortam / Aynı Tür:** Farklı ekosistemlerde (örneğin çöl ve kutuplarda) yaşayan \"aynı tür\" canlılar, bulundukları ortama uyum sağlayabilmek için birbirinden \"farklı\" adaptasyonlar geliştirirler. Örneğin; çöl tilkisi ısı kaybını artırmak için ince, uzun kulaklara ve kum rengi posta sahipken, kutup tilkisi ısı kaybını engellemek için küçük/kısa kulaklara ve karda gizlenebilmek için beyaz posta sahiptir.\n- **Aynı Ortam / Farklı Tür:** Aynı ekosistemde yaşayan \"farklı tür\" canlılar, hayatta kalmak için birbirine \"benzer\" adaptasyonlar geliştirebilir. Örneğin; çölde yaşayan çöl faresi ve çöl tilkisinin her ikisinin de uzun kulaklı ve kum renkli olması veya suda yaşayan balık ve balinaların vücutlarının yüzmeye uygun hidrodinamik (mekik) yapıda olması.",
+      "gorsel": {
+       "dosya": "s8u2k4-b6a.jpg",
+       "alt": "Geniş kulaklı çöl tilkisi ve küçük kulaklı kutup tilkisi"
+      }
+     },
+     {
+      "baslik": "Önemli Adaptasyon Çeşitleri (Hayatta Kalma Stratejileri):",
+      "metin": "- **Kamuflaj (Saklanma):** Canlıların bulundukları ortamın zeminine, rengine veya desenine uyum sağlayarak avcılarından saklanması veya avlarına hissettirmeden yaklaşmasıdır. Şekil betimi: Bir ağaç dalında duran yaprak böceğinin, şekil ve renk olarak tamamen kurumuş bir yaprağa benzemesi sayesinde kuşlar tarafından fark edilememesi.\n- **Mimikri (Taklit Etme):** Bazı zararsız canlıların, avcılardan korunmak için kendilerinden çok daha tehlikeli, zehirli veya yırtıcı canlıların desenlerine, renklerine ya da seslerine sahip olmasıdır. Zehirli arıların etrafında uçan bazı zararsız sineklerin de bu arılar gibi sarı-siyah şeritlere sahip olması bunun en net örneğidir. Zehirli ok kurbağasının çok parlak renklenmesi de düşmanlarına \"ben zehirliyim, bana bulaşma\" mesajı veren bir uyarı adaptasyonudur.\n- **Bitkisel Adaptasyon:** Kaktüslerin su kaybını minimuma indirmek için yapraklarının iğne şeklinde, gövdelerinin ise su depo edecek kadar kalın olması bitkisel bir adaptasyon örneğidir.",
+      "gorsel": {
+       "dosya": "s8u2k4-b5d.jpg",
+       "alt": "Kurak ortamda yaşayan kaktüsler"
+      }
+     },
+     {
+      "baslik": "C. Doğal Seçilim ve Varyasyon",
+      "metin": "- **Varyasyon (Tür İçi Çeşitlilik):** Aynı türe ait bireyler arasında, genetik yapıdan (mutasyonlardan veya eşeyli üremeden) kaynaklanan farklılıklardır. İnsanlardaki ten renkleri, köpeklerdeki kürk farklılıkları, kaplumbağaların desenleri birer varyasyondur. Varyasyonlar, doğal seçilime malzeme sağlar.\n- **Doğal Seçilim:** Çevre şartlarına (iklim, hastalık, besin kıtlığı, avcı) en uygun özellikleri taşıyan canlıların hayatta kalması, uyum sağlayamayan zayıf canlıların ise zamanla elenerek yok olmasıdır.\n- **Örnek:** Renkli kumaşlar üzerine rastgele dağıtılmış farklı renklerdeki boncuklardan (böcekleri temsil eder), kumaşla zıt renkte olanların (kamufle olamayanların) avcılar tarafından kolayca görülüp toplanması (elenmesi), kumaşla aynı renkte olanların ise hayatta kalıp çoğalması doğal seçilimin bir sonucudur.",
+      "gorsel": {
+       "dosya": "s8u2k4-oz11.svg",
+       "alt": "Yeşil ve sarı böceklerin bulunduğu başlangıç popülasyonuna kuş avcıların gelmesiyle zıt renkteki sarı böceklerin elendiğini, yaprakla aynı renkteki yeşil böceklerin ise hayatta kalıp çoğaldığını gösteren doğal seçilim şeması."
+      }
+     },
+     {
+      "baslik": "D. Adaptasyon çeşitleri: yapısal ve davranışsal",
+      "metin": "- **Yapısal adaptasyonlar:** Çöl tilkisinin uzun kulakları (ısı kaybı), kutup tilkisinin küçük kulakları ve beyaz postu, devenin hörgücünde yağ depolaması, balinaların kalın yağ tabakası, yunus ve balığın hidrodinamik vücudu, kaktüsün iğne yaprakları.\n- **Davranışsal adaptasyonlar:** Kuşların göç etmesi, ayının kış uykusuna yatması, çöl hayvanlarının sıcak saatlerde saklanıp geceleri aktif olması.\n- Bu özellikler canlıların yapısındaki kalıtsal farklardan gelir; canlı bunları sonradan istemeyle kazanmaz.",
+      "gorsel": {
+       "dosya": "s8u2k4-b6b.jpg",
+       "alt": "Göç eden kuşlar: davranışsal adaptasyon"
+      }
+     },
+     {
+      "baslik": "E. Gözlem yaparak adaptasyonu açıklama yolu",
+      "metin": "Bir canlıda dikkatini çeken özelliği üç adımda yorumla:\n1. **Yapı:** Hangi özellik var? (uzun kulak, kalın yağ tabakası, yeşil renk)\n2. **İşlev:** Bu özellik canlıya ne kazandırıyor? (ısı kaybı, sıcak tutma, gizlenme)\n3. **Ortam:** Canlı nerede yaşıyor ve özellik bu ortamda neden avantaj sağlıyor?\nAdaptasyon, ortamla uyumlu olduğu için anlamlıdır; aynı özellik başka ortamda dezavantaj olabilir.",
+      "gorsel": {
+       "dosya": "s8u2k4-b6c.jpg",
+       "alt": "Doğada dürbünle gözlem yapan bilim insanı"
+      }
+     },
+     {
+      "baslik": "F. Örnek: böcek ilacına direnç",
+      "metin": "Bir tarlada böcek ilacı kullanıldığında bazı böcekler ölür, ilaca dayanıklı olanlar hayatta kalıp çoğalır. Dayanıklılık, popülasyonda ilaç kullanılmadan önce de var olan (çoğunlukla mutasyonla ortaya çıkmış) varyasyonlardan biridir. İlaç dirençli olanları seçer, onlar da özelliği yavrularına aktarır. Dolayısıyla böcekler direnci “isteyerek kazanmaz”; doğal seçilim, var olan varyasyonlardan uygun olanı öne çıkarır.",
+      "gorsel": {
+       "dosya": "s8u2k4-b6d.jpg",
+       "alt": "Yaprak üzerinde ilaca dirençli böcekler"
+      }
+     },
+     {
+      "baslik": "Devenin adaptasyonları",
+      "metin": "Devenin uzun kirpikleri kuma, hörgücündeki yağ açlığa, geniş tabanları kuma batmaya karşı uyumdur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k4-F1.jpg",
+       "alt": "Devenin adaptasyonları"
+      }
+     },
+     {
+      "baslik": "Kuşlarda gaga çeşitliliği",
+      "metin": "Gaganın şekli kuşun beslenme biçimine uygundur. Bu yapılar uzun zaman içinde doğal seçilimle ortama uyum sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k4-F2.jpg",
+       "alt": "Kuşlarda gaga çeşitliliği"
+      }
+     },
+     {
+      "baslik": "Bukalemunun kamuflajı",
+      "metin": "Bukalemun bulunduğu ortama göre renk değiştirerek düşmanlarından gizlenir. Bu, yapısal ve davranışsal bir uyumdur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k4-F3.jpg",
+       "alt": "Bukalemunun kamuflajı"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u2k5",
+    "baslik": "Biyoteknoloji",
+    "kodlar": [
+     "F.8.2.5.1",
+     "F.8.2.5.2",
+     "F.8.2.5.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Biyoteknoloji ve genetik mühendisliği",
+      "metin": "Biyoteknoloji; temel bilimlerin ve mühendislik ilkelerinin, canlılara veya onlardan elde edilen maddelere uygulanarak insanların ihtiyaç duyduğu ürünlerin üretilmesi veya geliştirilmesidir. Genetik mühendisliği ise biyoteknolojinin bir alt dalı olup, genlerin yapısı, dizilimi ve değiştirilmesiyle doğrudan ilgilenen bilim dalıdır.",
+      "gorsel": {
+       "dosya": "s8u2k5-b7a.jpg",
+       "alt": "Laboratuvarda çalışan biyoteknoloji uzmanı"
+      }
+     },
+     {
+      "baslik": "A. Genetik Mühendisliği Uygulamaları",
+      "metin": "- **Gen Aktarımı:** Bir canlıdaki genin, başka bir canlıya aktarılarak o canlının yeni özellikler kazanmasını sağlamaktır. Örneğin; ateş böceğinden alınan ışık saçma geninin tütün bitkisine aktarılması.\n- **Gen Tedavisi:** Hastalıklı veya hatalı çalışan genlerin, sağlıklı kopyalarıyla değiştirilmesi veya etkisiz hale getirilmesidir. Genellikle kalıtsal hastalıkların tedavisinde kullanılır.\n- **Klonlama (Genetik Kopyalama):** Bir canlının veya bir hücrenin genetik olarak tamamen kopyasının oluşturulmasıdır. İlk klonlanan memeli canlı \"Dolly\" adlı koyundur.\n- **Klonlama Süreci:** Çekirdeği alınan bir vücut hücresi, çekirdeği boşaltılmış bir yumurta hücresine yerleştirilir. Oluşan embriyo taşıyıcı anneye aktarılır. Doğan yavru, çekirdeği (DNA'sı) alınan canlının genetik kopyasıdır.\n- **DNA Parmak İzi:** Her bireyin DNA diziliminin (tek yumurta ikizleri hariç) kendine özgü olması prensibine dayanır. Suçluların tespiti ve babalık davalarında kullanılır.\n- **Geleneksel Islah:** İnsanlar tarafından istenilen özelliklere sahip canlıların seçilip eşleştirilerek bu özelliklerin sonraki nesillerde toplanmasıdır. (Örneğin; daha çok süt veren ineklerin çiftleştirilmesi).",
+      "gorsel": {
+       "dosya": "s8u2k5-oz11.svg",
+       "alt": "Klonlama sürecini gösteren dört aşamalı şema: A koyununun vücut hücresinden çekirdek alınması, B koyununun yumurta hücresinin çekirdeğinin çıkarılması, birleştirilen hücrenin embriyo oluşturup taşıyıcı C koyununa aktarılması ve DNA'sı alınan A koyunuyla aynı genetik yapıya sahip klon kuzunun doğması."
+      }
+     },
+     {
+      "baslik": "B. Biyoteknolojinin Uygulama Alanları",
+      "metin": "1.  **Tıp ve Eczacılık:** Aşı, ilaç, hormon (insülin), vitamin üretimi, yapay organ ve doku çalışmaları.\n2.  **Tarım ve Hayvancılık:** Soğuğa ve böceklere dirençli bitkiler (GDO), daha verimli hayvan ırkları, raf ömrü uzun meyveler.\n3.  **Gıda:** Besin değeri artırılmış gıdalar, protein miktarı yüksek ürünler.\n4.  **Çevre:** Atık suların temizlenmesi, petrol kirliliğini temizleyen bakterilerin geliştirilmesi.",
+      "gorsel": {
+       "dosya": "s8u2k5-b7b.jpg",
+       "alt": "Serada yetiştirilen domatesler"
+      }
+     },
+     {
+      "baslik": "C. Biyoteknolojinin Olumlu ve Olumsuz Etkileri",
+      "metin": "- **Olumlu Etkiler:** Hastalıkların tedavisi, gıda üretiminin artması, çevre kirliliğinin önlenmesi, nesli tükenmekte olan canlıların korunması.\n- **Olumsuz Etkiler:** Biyoçeşitliliğin azalması, alerjik reaksiyonlar, ekolojik dengenin bozulması, genetik bilgilerin kötüye kullanılması ve etik sorunlar.",
+      "gorsel": {
+       "dosya": "s8u2k5-b8a.jpg",
+       "alt": "Petri kaplarında bakteri kolonileri"
+      }
+     },
+     {
+      "baslik": "D. Aşılama",
+      "metin": "Aşılama da bir biyoteknolojik uygulamadır. Aşıda zayıflatılmış ya da öldürülmüş mikroorganizmalar (veya onların zararsız parçaları) vücuda verilir. Bağışıklık sistemi bu mikrobu tanır ve “hafızasına” kaydeder. Aynı mikrop gerçekten vücuda girdiğinde bağışıklık sistemi hızlı ve güçlü yanıt verir, hastalık ya hiç oluşmaz ya da hafif geçer.",
+      "gorsel": {
+       "dosya": "s8u2k5-b7c.jpg",
+       "alt": "Çocuğa aşı yapan sağlık çalışanı"
+      }
+     },
+     {
+      "baslik": "E. Gen aktarımı nasıl yapılır? İnsülin örneği",
+      "metin": "Şeker hastalığında kullanılan insülin hormonunu üreten insan geni, bakteri DNA'sına aktarılır. Bakteri hızla çoğaldığı için kısa sürede çok sayıda insülin üreten bakteri elde edilir ve insülin büyük miktarda üretilir. Burada genetik mühendisliği araçlarıyla bir canlının geni başka bir canlıya aktarılmış, biyoteknoloji ile ürün üretilmiştir.",
+      "gorsel": {
+       "dosya": "s8u2k5-oz12.svg",
+       "alt": "İnsülin hormonu üretiminde gen aktarımını gösteren şema: İnsan DNA'sından kesilen insülin geninin bakteri halkasal DNA'sına aktarılması, gen aktarılan bakterilerin hızla çoğalması ve çok miktarda insülin hormonu üretilmesi."
+      }
+     },
+     {
+      "baslik": "F. Etik ikilemler ve yarar-zarar tartışması",
+      "metin": "Biyoteknolojik uygulamalar hem fayda hem risk taşır; karar verirken kanıta dayalı sorular sorulur:\n- **GDO'lu bitkiler:** Verimi artırabilir ve zararlıya dayanıklı olabilir; ancak doğal türlerle tozlaşarak biyoçeşitliliği etkileyebilir, bazı kişilerde alerji riski taşıyabilir.\n- **Klonlama:** Hastalık araştırmalarına katkı sağlayabilir; ancak canlıların kopyalanması etik ve genetik çeşitlilik açısından tartışmalıdır.\n- **Gen tedavisi:** Kalıtsal hastalıkları tedavi etme umudu verir; uzun vadeli etkileri ve maliyeti tartışılır.\n- **DNA bilgisi:** Suç araştırmasına yardım eder, ancak kişisel genetik bilgilerin korunması gerekir.\nBir uygulamayı savunurken veya karşı çıkarken yarar-zarar dengesi, bilimsel veri ve etik ilkeler birlikte değerlendirilmelidir.",
+      "gorsel": {
+       "dosya": "s8u2k5-b8b.jpg",
+       "alt": "Etik konuları tartışan bilim insanları"
+      }
+     },
+     {
+      "baslik": "G. Gelecekte neler olabilir? (tahmin)",
+      "metin": "Bugünkü gelişmelerden hareketle şu tahminler yapılabilir: kök hücrelerden hastanın kendi hücreleriyle organ ve doku üretilmesi, kişinin genetik yapısına göre ilaç tasarlanması, kuraklığa ve hastalığa dayanıklı bitkilerin geliştirilmesi, nesli tükenen türlerin korunması için genetik çalışmalar, biyolojik temelli atık arıtımı. Bir tahmini değerlendirirken “Bugünkü hangi uygulamaya dayanıyor?” ve “Hangi riskleri taşıyor?” soruları sorulur.",
+      "gorsel": {
+       "dosya": "s8u2k5-b7d.jpg",
+       "alt": "Robotlu modern laboratuvar"
+      }
+     },
+     {
+      "baslik": "Bitkilerde aşılama",
+      "metin": "Aşılamada bir bitkinin filizi başka bir bitkiye eklenir. Böylece istenen özellikte meyve kısa sürede elde edilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k5-F1.jpg",
+       "alt": "Bitkilerde aşılama"
+      }
+     },
+     {
+      "baslik": "Gen tedavisi",
+      "metin": "Gen tedavisinde hatalı genin yerine sağlıklı gen yerleştirilerek kalıtsal hastalıklar tedavi edilmeye çalışılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k5-F2.jpg",
+       "alt": "Gen tedavisi"
+      }
+     },
+     {
+      "baslik": "Biyoteknoloji ürünleri",
+      "metin": "Biyoteknoloji ilaç ve aşı üretiminde, gıda sanayisinde ve dayanıklı bitki elde etmede kullanılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u2k5-F3.jpg",
+       "alt": "Biyoteknoloji ürünleri"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s8u3",
+  "sira": 3,
+  "baslik": "Basınç",
+  "emoji": "🎈",
+  "konular": [
+   {
+    "id": "s8u3k1",
+    "baslik": "Katılarda Basınç",
+    "kodlar": [
+     "F.8.3.1.1",
+     "F.8.3.1.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Katılarda Basınç",
+      "metin": "Katı maddeler ağırlıkları nedeniyle bulundukları yüzeye dikey yönde bir kuvvet uygularlar. Birim yüzeye etki eden bu dik kuvvete basınç denir. Katı basıncı, cismin zemine uyguladığı kuvvet (ağırlık) ve temas ettiği yüzey alanı ile doğrudan ilişkilidir.",
+      "gorsel": {
+       "dosya": "s8u3k1-b8c.jpg",
+       "alt": "Kar ayakkabısı ve bot: yüzey alanı ve basınç"
+      }
+     },
+     {
+      "baslik": "A. Katı Basıncını Etkileyen Değişkenler",
+      "metin": "- **Ağırlık (Kuvvet) İlişkisi:** Katıların basıncı, cismin zemine uyguladığı dik kuvvet (çoğu zaman ağırlığı) ile doğru orantılıdır. Yüzey alanı sabit tutulmak şartıyla, ağırlık arttıkça zemine uygulanan basınç ve dolayısıyla esnek zemindeki (kum, kar, sünger vb.) batma/çökme miktarı artar.\n- **Yüzey Alanı İlişkisi:** Katıların basıncı, kuvvetin uygulandığı (yere temas eden) yüzey alanı ile ters orantılıdır. Ağırlık (uygulanan kuvvet) sabit kalmak şartıyla, yere temas eden yüzey alanı büyüdükçe basınç azalır, yüzey alanı küçüldükçe basınç artar.\n- Şekil betimi: Özdeş iki tuğla düşünelim. Tuğlalardan biri geniş yüzeyi üzerine, diğeri ise dar (dik) yüzeyi üzerine kuma bırakıldığında, dar yüzey üzerine bırakılan tuğlanın kuma daha çok gömüldüğü görülür. Çünkü yüzey alanı küçüldükçe basınç artar.",
+      "gorsel": {
+       "dosya": "s8u3k1-oz11.svg",
+       "alt": "Aynı ağırlıktaki iki özdeş tuğlanın kum zemin üzerindeki duruşu gösterilmiştir. Geniş yüzeyi üzerinde duran tuğla kumda az batarken dar yüzeyi üzerinde duran tuğla daha fazla batmıştır."
+      }
+     },
+     {
+      "baslik": "B. Kuvvetin ve Basıncın İletilmesi",
+      "metin": "- Katılar, üzerlerine uygulanan kuvveti aynı yönde, aynı doğrultuda ve aynı büyüklükte (aynen) iletirler. Ancak basıncı aynen iletmezler; basınç temas yüzeyinin büyüklüğüne göre değişir.\n- Örneğin; bir raptiyeyi baş parmağımızla işaret parmağımız arasına alıp sıktığımızda her iki parmağa da eşit büyüklükte kuvvet etki eder. Ancak raptiyenin sivri ucunun temas ettiği parmağımızda alan çok küçük olduğu için oluşan basınç çok fazladır ve acı hissederiz. Geniş yüzeyli taraf ise acıtmaz.",
+      "gorsel": {
+       "dosya": "s8u3k1-b8d.jpg",
+       "alt": "Tahtaya batan raptiye: sivri uç büyük basınç"
+      }
+     },
+     {
+      "baslik": "C. Orantılı Değişim (Kesilme ve Eklenme Durumları)",
+      "metin": "- Düzgün geometrik şekilli bir katı cisim (örneğin bir küp veya prizma) yukarıdan aşağıya (dikey doğrultuda) düzgün bir şekilde kesilip parçalara ayrılırsa, kütlesinin (ağırlığının) azaldığı oranda yere temas eden yüzey alanı da azalır. Bu orantılı değişim nedeniyle geriye kalan parçaların zemine uyguladığı basınç başlangıçtaki durumla aynı kalır (değişmez).\n- Aynı şekilde, bir cismin yanına onunla özdeş başka bir cisim eklendiğinde ağırlık ve yüzey alanı aynı oranda artacağı için basınç değişmez. Ancak cismin üzerine eklendiğinde yüzey alanı sabit kalıp ağırlık artacağı için basınç artar.",
+      "gorsel": {
+       "dosya": "s8u3k1-oz12.svg",
+       "alt": "Katı bir cismin dikey kesilmesi ve yatay kesilmesi şematik olarak karşılaştırılmıştır. Dikey kesimde kalan parçanın basıncı değişmezken yatay kesimde üst parça kaldırılınca basınç azalır."
+      }
+     },
+     {
+      "baslik": "D. Günlük Hayatta Katı Basıncı Uygulamaları",
+      "metin": "- **Basıncı Azaltmaya Yönelik Uygulamalar (Yüzeyi Büyütme):** Karda batmamak için geniş tabanlı kar ayakkabısı giyilmesi, ağır yük taşıyan kamyon veya trenlerde çok sayıda tekerlek bulunması, iş makinelerinde veya tanklarda tekerlek yerine geniş paletlerin kullanılması, fil ve deve gibi ağır hayvanların ayak tabanlarının geniş olması yumuşak zeminlerde (çamur, kum, kar) batmayı engeller.\n- **Basıncı Artırmaya Yönelik Uygulamalar (Yüzeyi Küçültme):** Bıçağın ve baltanın keskin ucunun bilenmesi, çivi, iğne ve raptiyelerin ucunun sivri olması, buz patenlerinin altının ince bıçak şeklinde olması, kışın araç tekerleklerine zincir takılması yüzeyi küçülterek basıncı artırır ve işlemi kolaylaştırır.",
+      "gorsel": {
+       "dosya": "s8u3k1-b9c.jpg",
+       "alt": "Domatesi kolayca kesen keskin bıçak"
+      }
+     },
+     {
+      "baslik": "E. Basıncın birimi",
+      "metin": "Basınç, birim yüzeye dik etki eden kuvvettir. Basıncın birimi **Pascal (Pa)** olarak verilir; 1 Pa, 1 metrekareye 1 newton dik kuvvet uygulanmasıdır. Bu düzeyde matematiksel bağıntılara girilmez; kuvvet ve alanla değişim yönü (orantı) yorumlanır.",
+      "gorsel": {
+       "dosya": "s8u3k1-g5b.jpg",
+       "alt": "1 metrekarelik yüzeye dik etki eden 1 N kuvvet 1 pascal basınç oluşturur"
+      }
+     },
+     {
+      "baslik": "F. Farklı yüzlü cisimler ve kesme",
+      "metin": "- Dikdörtgen prizma biçimli bir cisim hangi yüzü üzerine konursa konsun ağırlığı aynıdır. **En geniş yüzü** üzerine konunca basınç en az, **en dar yüzü** üzerine konunca en çoktur.\n- Düzgün cismi **dikey** keserek bir parçasını kaldırırsak kalan parçanın hem ağırlığı hem taban alanı aynı oranda azalır; basınç değişmez.\n- Düzgün cismi **yatay** keserek üst kısmı kaldırırsak taban alanı aynı kalır, ağırlık azalır; basınç azalır.\n- Cismin üstüne özdeş bir cisim koymak basıncı artırır; yanına özdeş bir cisim koymak basıncı değiştirmez.",
+      "gorsel": {
+       "dosya": "s8u3k1-b9a.jpg",
+       "alt": "Kumda farklı yüzeylerine konmuş tuğlalar"
+      }
+     },
+     {
+      "baslik": "G. Deney tasarlama: katı basıncını keşfetmek",
+      "metin": "Bir tuğla, kum veya sünger üzerine bırakılırken batma miktarı basıncın göstergesidir. Ağırlığın etkisi için alan sabit tutulup ağırlık değiştirilir; alanın etkisi için ağırlık sabit tutulup tuğla farklı yüzleri üzerine konur. Böylece bağımsız değişken (ağırlık ya da alan), bağımlı değişken (batma miktarı) ve kontrol edilen değişkenler (zemin, tuğla türü) ayrı ayrı belirlenir.",
+      "gorsel": {
+       "dosya": "s8u3k1-b9b.jpg",
+       "alt": "Sünger üzerinde basınç deneyi"
+      }
+     },
+     {
+      "baslik": "Çivi yatağı",
+      "metin": "Ağırlık çok sayıda çiviye dağılınca yüzey alanı büyür, basınç küçülür. Tek çivide alan çok küçük olduğundan basınç çok büyüktür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u3k1-F1.jpg",
+       "alt": "Çivi yatağı"
+      }
+     },
+     {
+      "baslik": "Tırtıllı ve tekerlekli araç",
+      "metin": "Paletler ağırlığı geniş yüzeye yayar, basıncı azaltır; böylece araç yumuşak zemine batmaz.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u3k1-F2.jpg",
+       "alt": "Tırtıllı ve tekerlekli araç"
+      }
+     },
+     {
+      "baslik": "Hayvanlarda basınç",
+      "metin": "Geniş pençe basıncı azaltıp kara batmayı önler; sivri ve keskin dişler basıncı artırarak kesmeyi kolaylaştırır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u3k1-F3.jpg",
+       "alt": "Hayvanlarda basınç"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u3k2",
+    "baslik": "Sıvı Basıncı",
+    "kodlar": [
+     "F.8.3.1.2",
+     "F.8.3.1.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Sıvı Basıncı",
+      "metin": "Sıvılar, akışkan özelliklere sahip oldukları ve ağırlıkları bulunduğu için temas ettikleri kabın tüm yüzeylerine bir basınç uygularlar. Sıvı basıncının dinamiği katı basıncından farklı çalışır ve belirli değişkenlere sıkı sıkıya bağlıdır.",
+      "gorsel": {
+       "dosya": "s8u3k2-b9d.jpg",
+       "alt": "Derin suda dalgıç"
+      }
+     },
+     {
+      "baslik": "A. Sıvı Basıncını Etkileyen Değişkenler",
+      "metin": "- **Derinlik (Yükseklik) İlişkisi:** Sıvı basıncı, sıvının en üst açık yüzeyine olan dikey uzaklığı (derinliği) ile doğru orantılıdır. Sıvının derinliği arttıkça kabın tabanına veya yan yüzeylerine yaptığı basınç artar.\n- **Yoğunluk (Sıvının Cinsi) İlişkisi:** Sıvı basıncı, sıvının yoğunluğu ile doğru orantılıdır. Eşit derinlikte bulunan farklı cins sıvılardan, yoğunluğu büyük olanın (örneğin suyun, zeytinyağı veya alkole göre) uyguladığı sıvı basıncı daha büyüktür.\n- Derinlik arttıkça sıvı basıncı artacağı için, su dolu bir kabın farklı derinliklerinden açılan deliklerden fışkıran sıvının yatayda aldığı mesafe (fışkırma hızı), en alttaki delikte en fazladır.\n- Bir sıvı içine tamamen daldırılan katı bir cismin (örneğin bir küpün) alt yüzeyine etki eden sıvı basıncı ve sıvı basınç kuvveti, üst yüzeyine etki eden sıvı basıncından daima daha büyüktür; çünkü alt yüzeyin derinliği daha fazladır.",
+      "gorsel": {
+       "dosya": "s8u3k2-oz11.svg",
+       "alt": "Su dolu bir kabın farklı derinliklerindeki üç delikten fışkıran su jetlerini gösteren şema. Üstteki delikten su yakına, ortadaki delikten biraz daha uzağa, en alttaki delikten ise basıncın en büyük olması nedeniyle en uzağa fışkırır."
+      }
+     },
+     {
+      "baslik": "B. Sıvı Basıncının Bağlı Olmadığı Durumlar",
+      "metin": "- Sıvı basıncı; kabın geometrik şekline (düz, genişleyen, daralan vb.), kabın duruşuna, kabın genişliğine ve sıvının toplam miktarına (hacmine/kütlesine) kesinlikle bağlı değildir.\n- Aynı cins sıvı içerisinde, aynı derinlikteki (aynı yatay hizadaki) tüm noktalarda sıvı basınçları birbirine eşittir. Durgun bir suda yatay olarak yüzen bir dalgıca etki eden sıvı basıncı değişmez.\n- Şekil betimi: Taban alanları ve şekilleri birbirinden farklı (biri dar, biri çok geniş, biri eğik) kaplara eşit yükseklikte (h) aynı cins sıvı konulduğunda, kapların tabanlarındaki sıvı basınçları birbirine tamamen eşittir.",
+      "gorsel": {
+       "dosya": "s8u3k2-oz2.svg",
+       "alt": "Farklı genişlik ve şekillerdeki üç kapta aynı yükseklikte sıvı düzeyini gösteren karşılaştırma çizimi. Kapların şekli ve genişliği farklı olsa da sıvı yüksekliği eşittir."
+      }
+     },
+     {
+      "baslik": "C. Pascal Prensibi (Sıvıların Basıncı İletmesi)",
+      "metin": "- Sıvıların en önemli fiziksel özelliklerinden biri \"sıkıştırılamaz\" kabul edilmeleridir. Kapalı bir kapta bulunan sıvıya dışarıdan bir kuvvet uygulandığında bir basınç oluşur. Sıvılar, üzerlerine uygulanan bu basıncı kabın her noktasına ve her yöne aynı büyüklükte (aynen) iletirler. Buna Pascal Prensibi denir.\n- İçi su dolu esnek bir balona eşit büyüklükte delikler açılıp üzerine bastırıldığında, deliklerden fışkıran suların aynı uzaklığa gitmesi Pascal prensibi ile açıklanır.\n- Bir kapta birbirine karışmayan farklı yoğunluktaki sıvılar (örneğin altta su, üstte yağ) üst üste bulunuyorsa, kap tabanındaki toplam sıvı basıncı, her bir sıvının kendi yüksekliğiyle oluşturduğu basınçların toplamına eşittir. Üstteki sıvı, ağırlığından dolayı oluşturduğu basıncı alttaki sıvıya Pascal prensibi gereği aynen iletir.",
+      "gorsel": {
+       "dosya": "s8u3k2-b10d.jpg",
+       "alt": "Şırıngalarla Pascal ilkesi"
+      }
+     },
+     {
+      "baslik": "D. Pascal Prensibinin Günlük Hayattaki Uygulamaları",
+      "metin": "Bu prensip, küçük kuvvetler uygulayarak büyük yükleri kaldırmak (kuvveti katlamak) amacıyla pek çok teknolojik araçta kullanılır:\n- Su cendereleri (küçük pistondaki basıncın büyük pistona iletilmesi)\n- Otomobil hidrolik fren sistemleri\n- Hidrolik kaldıraçlar (liftler), itfaiye merdivenleri, damperli kamyonlar ve kepçeler.\n- Berber koltukları ve ilaçlama pompaları.\n- Birbiriyle bağlantılı kaplardan oluşan \"Bileşik Kaplar\" ve köylerdeki \"Su Depoları\" (Şehir şebeke sistemleri) da sıvı basıncı dengesi ve iletimi ilkesiyle çalışır.",
+      "gorsel": {
+       "dosya": "s8u3k2-b10c.jpg",
+       "alt": "Arabayı kaldıran hidrolik lift"
+      }
+     },
+     {
+      "baslik": "E. Sıvı basıncı her yöne etki eder",
+      "metin": "Sıvı, temas ettiği kabın tabanına, yan duvarlarına ve içine daldırılan cisimlere her yönde basınç uygular. Delikli bir pet şişede suyun deliklerden yanlara fışkırması bunun kanıtıdır. Aynı derinlikteki noktalarda, her yönde basınç eşittir; bu yüzden durgun suda yatay yüzen dalgıca etki eden basınç yönüne göre değişmez.",
+      "gorsel": {
+       "dosya": "s8u3k2-b10a.jpg",
+       "alt": "Sıkılan delikli top: sıvı basıncı her yöne iletilir"
+      }
+     },
+     {
+      "baslik": "F. Bileşik kaplar",
+      "metin": "Birbirine bağlı, üstü açık kaplara bileşik kap denir. İçlerine aynı cins sıvı konulursa sıvı seviyeleri kapların şekline ve genişliğine bakılmaksızın aynı yatay düzeyde durur; çünkü aynı derinlikte basınç eşittir. Farklı yoğunlukta, birbirine karışmayan sıvılar konulursa yoğunluğu büyük sıvının yüksekliği küçük, yoğunluğu küçük sıvınınki büyük olur. Su kuleleri ve şehir şebekeleri bu ilkeden yararlanır.",
+      "gorsel": {
+       "dosya": "s8u3k2-b10b.jpg",
+       "alt": "Bileşik kaplarda aynı su seviyesi"
+      }
+     },
+     {
+      "baslik": "G. Pascal prensibi ve hidrolik sistemler",
+      "metin": "Prensip ve ilke, çok sayıda gözlem ve deneyle doğrulanmış temel açıklamalardır; Pascal prensibi de böyledir. Hidrolik sistemde küçük pistona uygulanan kuvvet sıvıda bir basınç oluşturur; bu basınç büyük pistona aynen iletilir. Büyük pistonun alanı büyük olduğundan orada çok daha büyük bir kuvvet elde edilir (kuvvetten kazanç). Ancak küçük piston büyük pistondan daha uzun yol alır; iş aynı kalır, yani **işten kazanç yoktur**.",
+      "gorsel": {
+       "dosya": "s8u3k2-oz12.svg",
+       "alt": "Küçük ve büyük pistondan oluşan bir su cenderesi şeması. Küçük pistona uygulanan küçük kuvvet, sıvı basıncının her yöne aynen iletilmesiyle büyük pistonda büyük bir kaldırma kuvveti oluşturur."
+      }
+     },
+     {
+      "baslik": "H. Tahmin et ve test et",
+      "metin": "Sıvı basıncını etkileyen değişkenleri tahmin etmek için: “Derinlik artarsa basınç ne olur?”, “Sıvı cinsi değişirse ne olur?”, “Kap genişliği değişirse ne olur?” sorulur. Tahminler, delikli pet şişe, U borusu veya basınç ölçer ile test edilir; her seferinde yalnızca bir değişken değiştirilir.",
+      "gorsel": {
+       "dosya": "s8u3k2-g5c.jpg",
+       "alt": "Delikli şişe: alttaki delikten çıkan su daha uzağa fışkırır, derinlik arttıkça basınç artar"
+      }
+     },
+     {
+      "baslik": "Su kulesi ve evler",
+      "metin": "Depo yüksekte olduğunda musluklarda sıvı basıncı oluşur. Depoya göre daha alçakta kalan evlerde su daha güçlü akar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u3k2-F1.jpg",
+       "alt": "Su kulesi ve evler"
+      }
+     },
+     {
+      "baslik": "Dalgıç kıyafeti ve denizaltı",
+      "metin": "Derinlik arttıkça sıvı basıncı artar. Bu yüzden derinlere inen denizaltılar ve dalış giysileri çok dayanıklı yapılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u3k2-F2.jpg",
+       "alt": "Dalgıç kıyafeti ve denizaltı"
+      }
+     },
+     {
+      "baslik": "Hidrolik fren",
+      "metin": "Sıvılar üzerlerine uygulanan basıncı her yöne aynen iletir. Hidrolik frenlerde bu sayede küçük kuvvetle büyük etki oluşur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u3k2-F3.jpg",
+       "alt": "Hidrolik fren"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u3k3",
+    "baslik": "Gazlarda Basınç",
+    "kodlar": [
+     "F.8.3.1.2",
+     "F.8.3.1.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Gazlarda Basınç",
+      "metin": "Gazlar da tıpkı sıvılar gibi akışkandır. Gaz taneciklerinin bağımsız, sürekli ve rastgele hareketleri ile kendi ağırlıkları, temas ettikleri tüm yüzeylere kuvvet uygulamalarına neden olur. Birim yüzeye etki eden bu kuvvete gaz basıncı denir. Gaz basıncını, \"Kapalı Kaplardaki Gaz Basıncı\" ve \"Açık Hava Basıncı\" olmak üzere ikiye ayırırız.",
+      "gorsel": {
+       "dosya": "s8u3k3-b11a.jpg",
+       "alt": "Şişirilmiş balon: gaz her yöne basınç yapar"
+      }
+     },
+     {
+      "baslik": "1. Kapalı Kaplardaki Gaz Basıncı",
+      "metin": "- Kapalı bir kabın içindeki gaz molekülleri sürekli hareket halindedir ve kabın iç yüzeyinin her noktasına çarparak bir basınç oluştururlar. Gazlar bulundukları kabın tamamını doldurduğu için kabın her noktasına uyguladıkları basınç eşittir.\n- Kapalı kaplardaki gaz basıncı manometre adı verilen aletlerle ölçülür.",
+      "gorsel": {
+       "dosya": "s8u3k3-b11b.jpg",
+       "alt": "Bisiklet pompasıyla lastik şişirme"
+      }
+     },
+     {
+      "baslik": "2. Açık Hava Basıncı (Atmosfer Basıncı)",
+      "metin": "Dünya'mızın etrafını saran atmosfer tabakasını oluşturan gazların, hem ağırlıkları hem de tanecikli hareketleri nedeniyle temas ettikleri tüm cisimlere, her yönde uyguladıkları basınca açık hava basıncı denir.\n- Açık hava basıncını ölçen aletlere \"Barometre\" denir.",
+      "gorsel": {
+       "dosya": "s8u3k3-b11c.jpg",
+       "alt": "Cama yapışan vantuz: açık hava basıncı"
+      }
+     },
+     {
+      "baslik": "Toriçelli Deneyi ve Basıncın Ölçülmesi",
+      "metin": "Bilim insanı Toriçelli, açık hava basıncının büyüklüğünü sıvı basıncı yardımıyla dengeleme yöntemini kullanarak ispatlamıştır.\n- Toriçelli, deniz seviyesinde ve 0°C sıcaklıkta, yaklaşık 1 metre uzunluğundaki bir cam boruyu tamamen cıva ile doldurup ağzını kapatmış, ardından cıva dolu bir çanağa ters çevirerek daldırmıştır. Borudaki cıva seviyesi bir miktar düşüp 76 cm hizasında sabitlenmiştir. Bu durum, borunun dışından sıvıya etki eden açık hava basıncının, borunun içindeki 76 cm'lik cıvanın uyguladığı sıvı basıncı ile dengelenmesi durumudur.\n- Cam boruda ölçülen bu sıvı yüksekliği (h); borunun kalınlığına, eğimine, şekline veya uzunluğuna kesinlikle bağlı değildir.\n- Toriçelli deneyinde yoğunluğu çok yüksek olan cıva yerine yoğunluğu daha küçük bir sıvı (örneğin su) kullanılsaydı, açık hava basıncını dengelemek için çok daha yüksek bir sıvı sütununa (yaklaşık 10,3 metre) ihtiyaç duyulurdu.",
+      "gorsel": {
+       "dosya": "s8u3k3-oz11.svg",
+       "alt": "Deniz seviyesinde cıva dolu çanağa ters çevrilmiş cam boruda cıva yüksekliğinin 76 cm dengelenmesini gösteren deney şeması. Çanak yüzeyine etki eden açık hava basıncı oklarla gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Rakım ve Açık Hava Basıncı İlişkisi",
+      "metin": "- Deniz seviyesinden yükseklere (dağlara doğru) çıkıldıkça, üzerimizdeki atmosfer tabakasının kalınlığı, miktarı ve havanın yoğunluğu azalır. Bu nedenle deniz seviyesinden yukarılara çıkıldıkça açık hava basıncı azalır.",
+      "gorsel": {
+       "dosya": "s8u3k3-oz12.svg",
+       "alt": "Deniz seviyesinden dağ zirvesine çıkıldıkça atmosfer kalınlığının ve açık hava basıncının azaldığını gösteren yükseklik şeması. Dağ yamacı ve üzerindeki hava katmanı sade biçimde çizilmiştir."
+      }
+     },
+     {
+      "baslik": "Gaz basıncı sıvı basıncına nasıl benzer?",
+      "metin": "Gazlar da akışkandır; temas ettikleri tüm yüzeylere her yönde basınç uygular. Gaz tanecikleri sürekli ve rastgele hareket ederek yüzeylere çarpar. Açık hava basıncı örnekleriyle sıvılara benzer şekilde düşünülür; ancak gazlar sıvılardan farklı olarak kolayca sıkıştırılabilir. Bu düzeyde gaz basıncını etkileyen değişkenlere girilmez.",
+      "gorsel": {
+       "dosya": "s8u3k3-f7b.jpg",
+       "alt": "Kapalı kapta gaz tanecikleri her yöne çarpar"
+      }
+     },
+     {
+      "baslik": "C. Açık hava basıncı örnekleri",
+      "metin": "- **Pipetle içecek içmek:** Ağızla pipetin içindeki hava çekilince iç basınç azalır; dıştaki açık hava basıncı içeceği pipetten yukarı iter.\n- **Vantuz:** Vantuzun içindeki hava dışarı çıkınca iç basınç azalır, dış açık hava basıncı vantuzu yüzeye bastırır.\n- **Ters çevrilen su dolu bardak ve kâğıt:** Kâğıdı alttan açık hava basıncı itip tutar, su dökülmez.\n- **Magdeburg yarım küreleri:** İçindeki hava boşaltılan iki yarım küreyi dış açık hava basıncı birbirine bastırır, atlar bile ayıramaz.\n- **Teneke kutunun ezilmesi:** İçindeki gaz boşaltılan kutuda iç basınç azalır; sabit olan dış basınç kutuyu ezer.",
+      "gorsel": {
+       "dosya": "s8u3k3-oz13.svg",
+       "alt": "Bir öğrencinin pipet yardımıyla bardaktaki mavi içeceği çektiği sade düz çizim sahnesi. Sahne açık zemin tonları ve lacivert konturlarla betimlenmiştir."
+      }
+     },
+     {
+      "baslik": "D. Basıncı ölçen aletler ve birimler",
+      "metin": "- **Barometre:** Açık hava basıncını ölçer.\n- **Manometre:** Kapalı kaptaki gazın basıncını ölçer.\n- **Birim:** Basınç birimi Pascal (Pa) olarak verilir. Deniz seviyesindeki açık hava basıncı 76 cmHg'ye (yaklaşık 1 atmosfere) eşittir.\n- Yükseldikçe açık hava basıncı azaldığı için dağın tepesindeki barometre daha küçük değer gösterir.",
+      "gorsel": {
+       "dosya": "s8u3k3-b11d.jpg",
+       "alt": "Barometre ve lastik basınç ölçer"
+      }
+     },
+     {
+      "baslik": "E. Gaz ve sıvı basıncı karşılaştırması",
+      "metin": "- **Ortak:** İkisi de akışkandır, her yöne basınç uygular.\n- **Fark:** Gazlar kolay sıkıştırılır, sıvılar sıkıştırılamaz kabul edilir. Sıvı basıncı derinlik ve yoğunlukla artar; açık hava basıncı ise yükseldikçe azalır.\n- Gazlar bulundukları kabı tamamen doldurur ve basıncı kabın her noktasına eşit biçimde uygular.",
+      "gorsel": {
+       "dosya": "s8u3k3-f7c.jpg",
+       "alt": "Hava dolu ve su dolu iki şırınga"
+      }
+     },
+     {
+      "baslik": "Su tulumbası",
+      "metin": "Pistonun yukarı çekilmesiyle boruda basınç azalır; açık hava basıncı kuyudaki suyu borudan yukarı iter.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u3k3-F1.jpg",
+       "alt": "Su tulumbası"
+      }
+     },
+     {
+      "baslik": "Vakumlu poşet",
+      "metin": "Poşetteki hava çekilince içerideki basınç azalır, dıştaki açık hava basıncı poşeti sıkıştırır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u3k3-F2.jpg",
+       "alt": "Vakumlu poşet"
+      }
+     },
+     {
+      "baslik": "Dağda ve deniz kıyısında kaynama",
+      "metin": "Yükseklere çıktıkça açık hava basıncı azalır; su daha düşük sıcaklıkta kaynar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u3k3-F3.jpg",
+       "alt": "Dağda ve deniz kıyısında kaynama"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s8u4",
+  "sira": 4,
+  "baslik": "Madde ve Endüstri",
+  "emoji": "⚗️",
+  "konular": [
+   {
+    "id": "s8u4k1",
+    "baslik": "Periyodik Sistem",
+    "kodlar": [
+     "F.8.4.1.1",
+     "F.8.4.1.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Periyodik sisteme neden ihtiyaç duyuldu?",
+      "metin": "Bilim insanları yeni elementler keşfettikçe bunları tek tek ezberlemek imkânsız hâle geldi. Benzer özellikli elementleri bir düzen içinde sıralayan tabloya **periyodik sistem (periyodik tablo)** denir. Tablo sayesinde bir elementin yerine bakarak özelliklerini tahmin edebiliriz.",
+      "gorsel": {
+       "dosya": "s8u4k1-c1a.jpg",
+       "alt": "Periyodik tabloyu inceleyen öğrenciler"
+      }
+     },
+     {
+      "baslik": "Tablonun oluşturulma süreci (kısaca)",
+      "metin": "- **Döbereiner:** benzer elementleri üçlü gruplara ayırdı.\n- **Newlands:** atom ağırlığına göre dizince her sekizinci elementin birinciye benzediğini fark etti (oktavlar).\n- **Mendeleyev ve Meyer:** elementleri atom ağırlığına göre dizdiler. Mendeleyev, henüz keşfedilmemiş elementler için tabloda boşluk bıraktı ve bu elementlerin özelliklerini önceden tahmin etti.\n- **Moseley:** elementlerin atom ağırlığına değil **atom numarasına (proton sayısına)** göre sıralanması gerektiğini gösterdi. Bugünkü tablo atom numarasına göre dizilidir.\n- **Seaborg:** tablonun altına lantanit ve aktinit sıralarını yerleştirerek tabloya son hâlini verdi.\nBu bölümde tarih ayrıntıya girmeden, kimin neyi değiştirdiği düzeyinde bilinmelidir.",
+      "gorsel": {
+       "dosya": "s8u4k1-c1b.jpg",
+       "alt": "Element kartlarıyla tablo oluşturma"
+      }
+     },
+     {
+      "baslik": "Periyot ve grup",
+      "metin": "**Periyot:** tablodaki yatay sıralardır; toplam 7 tanedir. **Grup:** dikey sütunlardır; toplam 18 tanedir (8 tane A grubu, 10 tane B grubu). Aynı gruptaki elementlerin kimyasal özellikleri **benzerdir**, ama tamamen aynı değildir. Atom numarası soldan sağa ve yukarıdan aşağıya doğru artar.",
+      "gorsel": {
+       "dosya": "s8u4k1-c1c.jpg",
+       "alt": "Periyodik tabloda periyot ve grup"
+      }
+     },
+     {
+      "baslik": "Elementin yerini bulma",
+      "metin": "Nötr atomun elektronları katmanlara (2, 8, 8 ... şeklinde) yerleştirilir. **Katman sayısı** elementin kaçıncı **periyotta**, **son katmandaki (değerlik) elektron sayısı** ise kaçıncı **A grubunda** olduğunu verir. Örnek: atom numarası 11 olan sodyum 2, 8, 1 şeklinde dizilir; 3 katmanı olduğu için 3. periyot, son katmanında 1 elektron olduğu için 1A grubundadır. **İstisna:** Helyum (atom numarası 2) tek katmanlı ve son katmanında 2 elektron olmasına rağmen, soygaz olduğu için 8A grubundadır.",
+      "gorsel": {
+       "dosya": "s8u4k1-oz12.svg",
+       "alt": "11 protonlu sodyum atomunun 3 katmanlı 2-8-1 elektron dizilimiyle 3. periyot 1A grubunda, 2 protonlu helyum atomunun ise tek katmanlı 2 elektron dizilimiyle istisna olarak 8A grubunda yer aldığını gösteren katman modeli şeması."
+      }
+     },
+     {
+      "baslik": "Metal, yarı metal, ametal",
+      "metin": "**Metaller** (tablonun sol ve orta bölümü): parlaktır, ısı ve elektriği iyi iletir, tel ve levha yapılabilir; cıva dışında oda sıcaklığında katıdır. Metaller kendi aralarında bileşik değil, **alaşım** (homojen karışım) oluşturur.\n**Ametaller** (sağ bölüm): mattır, ısı ve elektriği genellikle iletmez, katı hâlde kırılgandır; oda sıcaklığında katı, sıvı (brom) ya da gaz olabilir.\n**Yarı metaller** (metal-ametal arasında basamak şeklinde, ör. bor ve silisyum): metale benzeyen yönleri de ametale benzeyen yönleri de vardır; ısı ve elektriği ametalden iyi, metalden zayıf iletirler.\n**Hidrojen**, 1A grubunun başında yer alsa da bir **ametaldir**.",
+      "gorsel": {
+       "dosya": "s8u4k1-oz13.svg",
+       "alt": "Periyodik tablo üzerinde metallerin sol ve orta bölgede, ametallerin sağ bölgede ve 1A grubunun en üstündeki hidrojende, yarı metallerin ise metal ve ametal arasında basamak şeklinde konumlandığını gösteren renkli sınıflandırma şeması."
+      }
+     },
+     {
+      "baslik": "Soygazlar (8A)",
+      "metin": "Helyum, neon, argon gibi soygazların tamamı gaz hâlindedir ve tek atomlu bulunurlar. Son katmanları dolu olduğu için kararlıdırlar; bu yüzden elektron alışverişi yapmazlar ve bileşik oluşturmazlar. Soygazlar bu özellikleriyle ametallerin özel bir grubu gibi düşünülür.",
+      "gorsel": {
+       "dosya": "s8u4k1-c1d.jpg",
+       "alt": "Soygazlar: He, Ne, Ar, Kr, Xe, Rn"
+      }
+     },
+     {
+      "baslik": "Grup ve periyot yönleri",
+      "metin": "Periyodik tabloda dikey sütunlara grup, yatay satırlara periyot denir. Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k1-F1.jpg",
+       "alt": "Grup ve periyot yönleri"
+      }
+     },
+     {
+      "baslik": "Metal, ametal ve yarı metal örnekleri",
+      "metin": "Metaller parlak ve iletkendir; ametaller mat ve genellikle yalıtkandır; yarı metaller ikisinin bazı özelliklerini taşır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k1-F2.jpg",
+       "alt": "Metal, ametal ve yarı metal örnekleri"
+      }
+     },
+     {
+      "baslik": "Metallerin işlenebilmesi",
+      "metin": "Metaller dövülerek levha, çekilerek tel hâline getirilebilir. Katı ametaller ise kırılgandır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k1-F3.jpg",
+       "alt": "Metallerin işlenebilmesi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u4k2",
+    "baslik": "Fiziksel ve Kimyasal Değişimler",
+    "kodlar": [
+     "F.8.4.2.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Değişim nedir?",
+      "metin": "Maddeler çevreleriyle etkileşince ya da enerji alıp verince değişir. Bu değişimleri ayırt etmenin tek kesin ölçütü şudur: **Maddenin iç yapısı (kimliği) değişti mi, yeni madde oluştu mu?**",
+      "gorsel": {
+       "dosya": "s8u4k2-c2a.jpg",
+       "alt": "Kararan elma dilimleri: kimyasal değişim"
+      }
+     },
+     {
+      "baslik": "Fiziksel değişim",
+      "metin": "Maddenin görünüşünde (şekil, boyut, hâl) olan, **kimliğinin değişmediği** olaylardır. Yeni madde oluşmaz; atomlar ve moleküller aynı kalır.\n- Örnekler: kağıdın yırtılması, camın kırılması, odunun doğranması, şekerin veya tuzun suda çözünmesi, naftalinin süblimleşmesi, çamaşırın kuruması.\n- **Bütün hâl değişimleri** (erime, donma, buharlaşma, yoğuşma, süblimleşme, kırağılaşma) fizikseldir; sadece tanecikler arası uzaklık değişir.",
+      "gorsel": {
+       "dosya": "s8u4k2-oz1.svg",
+       "alt": "Fiziksel değişimde taneciklerin kimliğinin değişmediğini ve hâl değişiminde tanecikler arası uzaklığın değiştiğini gösteren şema. Katı, sıvı ve gaz hâllerinde tanecik dizilimi yan yana çizilmiştir."
+      }
+     },
+     {
+      "baslik": "Kimyasal değişim",
+      "metin": "Maddenin iç yapısının değiştiği, **yeni madde(ler) oluştuğu** olaylardır. Atomlar arasındaki bağlar kopar, yeni bağlar kurulur.\n- Örnekler: yanma, demirin paslanması, gümüşün kararması, sütün kesilmesi/yoğurt mayalanması, hamurun mayayla kabarması, meyvenin çürümesi, yumurtanın ya da etin pişmesi, fotosentez, sindirim, solunum.\n- Her yanma kimyasaldır. Alevli yanma **hızlı yanma**, alevsiz paslanma **yavaş yanmadır**.",
+      "gorsel": {
+       "dosya": "s8u4k2-oz11.svg",
+       "alt": "Kimyasal değişimde tanecik bağlarının kopup yeni bağlar kurulduğunu ve hızlı ile yavaş yanmayı gösteren şema. Sol tarafta bağ değişimi, sağ tarafta alevli yanma ve paslanma simgeleri yer alır."
+      }
+     },
+     {
+      "baslik": "Kimyasal değişimin belirtileri",
+      "metin": "Renk değişimi, gaz çıkışı, ısı ve/veya ışık yayılması, koku oluşumu, çökelti (çökme) oluşumu birer **ipucudur**. Ama tek başına kanıt olmayabilir: kaynayan sudan çıkan kabarcıklar su buharıdır (fiziksel); suya boya damlatınca rengin değişmesi de yeni madde oluştuğu anlamına gelmez. Kesin karar için \"yeni madde oluştu mu?\" sorulur.",
+      "gorsel": {
+       "dosya": "s8u4k2-c2c.jpg",
+       "alt": "Köpüren ve gaz çıkaran tepkime"
+      }
+     },
+     {
+      "baslik": "Karşılaştırma",
+      "metin": "- **Kimlik:** fizikselde korunur; kimyasalda değişir, yeni madde oluşur.\n- **Tanecik yapısı:** fizikselde değişmez; kimyasalda değişir.\n- **Geri dönüş:** fizikselde çoğunlukla kolaydır (ama kırılan cam gibi zor olanlar da var); kimyasalda çoğunlukla zordur (ama şarj edilebilir pil gibi geri dönenler de var).\nGeri dönebilmek kesin ölçüt değildir; ölçüt iç yapının değişmesidir.",
+      "gorsel": {
+       "dosya": "s8u4k2-c2b.jpg",
+       "alt": "Eriyen buz (fiziksel) ve yanan kâğıt (kimyasal)"
+      }
+     },
+     {
+      "baslik": "Fiziksel değişim örnekleri",
+      "metin": "Fiziksel değişimde maddenin yalnız şekli ya da hâli değişir; kimliği ve tanecik yapısı aynı kalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k2-F1.jpg",
+       "alt": "Fiziksel değişim örnekleri"
+      }
+     },
+     {
+      "baslik": "Kimyasal değişim örnekleri",
+      "metin": "Kimyasal değişimde maddenin kimliği değişir ve yeni maddeler oluşur; renk, koku ya da gaz çıkışı bunun ipucudur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k2-F2.jpg",
+       "alt": "Kimyasal değişim örnekleri"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u4k3",
+    "baslik": "Kimyasal Tepkimeler",
+    "kodlar": [
+     "F.8.4.3.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Kimyasal tepkime nedir?",
+      "metin": "Maddelerin kimyasal değişime uğrayarak yeni maddelere dönüşmesine **kimyasal tepkime** denir. Tepkimeye katılan maddelere **girenler (reaktifler)**, sonunda oluşan maddelere **ürünler** denir. Tepkime, kelimelerle şöyle gösterilebilir: hidrojen + oksijen → su. (Bu seviyede formüllerle denklem yazılmaz.)",
+      "gorsel": {
+       "dosya": "s8u4k3-c2d.jpg",
+       "alt": "Yanan mum"
+      }
+     },
+     {
+      "baslik": "Bağlar ne olur? Bileşikler nasıl oluşur?",
+      "metin": "Tepkime sırasında girenlerdeki atomlar arasındaki **bağlar kopar**, atomlar yeniden düzenlenir ve ürünlerde **yeni bağlar oluşur**. İki ya da daha fazla farklı cins atomun kimyasal bağlarla birleşmesiyle oluşan saf maddelere **bileşik** denir. Yani bileşikler, elementlerin kimyasal tepkimesiyle oluşur (hidrojen + oksijen → su; sodyum + klor → sofra tuzu). Bileşiğin özellikleri, oluştuğu elementlerin özelliklerinden **farklıdır**; bileşik, kimyasal yolla elementlerine ayrıştırılabilir, fiziksel yöntemlerle ayrılamaz.",
+      "gorsel": {
+       "dosya": "s8u4k3-oz1.svg",
+       "alt": "Kimyasal tepkime öncesi ve sonrası atom modeli: Girenlerde ikişerli gruplanmış mavi ve kırmızı atomlar arasındaki bağlar kopar, ürünlerde bir kırmızı ve iki mavi atomdan oluşan yeni su molekülleri oluşur."
+      }
+     },
+     {
+      "baslik": "Karışım ve bileşik farkı",
+      "metin": "Karışımda maddeler kendi özelliklerini korur ve fiziksel yöntemlerle (mıknatıs, eleme, süzme, buharlaştırma) ayrılabilir. Bileşikte ise atomlar bağlanmıştır, yeni bir madde oluşmuştur. Demir ve kükürt tozu karıştırıldığında karışım olur; ısıtılınca tepkime verip demir sülfür bileşiğini oluşturur.",
+      "gorsel": {
+       "dosya": "s8u4k3-c3c.jpg",
+       "alt": "Demir tozu-kükürt karışımı ve oluşan bileşik"
+      }
+     },
+     {
+      "baslik": "Tepkimede korunanlar",
+      "metin": "**Daima korunur:** toplam kütle (kütlenin korunumu), atomların cinsi ve sayısı, toplam proton-nötron-elektron sayısı. Kapalı kapta girenlerin toplam kütlesi ürünlerin toplam kütlesine eşittir.\n**Değişebilir:** molekül sayısı, hâl, hacim, basınç, maddenin özellikleri. Örneğin 2 hidrojen + 1 oksijen molekülü (3 molekül) tepkime verince 2 su molekülü (2 molekül) oluşur; atom sayısı 6'da kalır.",
+      "gorsel": {
+       "dosya": "s8u4k3-c3a.jpg",
+       "alt": "Terazide kapalı kapta tepkime: kütle korunur"
+      }
+     },
+     {
+      "baslik": "Açık kapta kütle neden değişmiş gibi görünür?",
+      "metin": "Gaz çıkan (kâğıt yakmak gibi) bir tepkimeyi açık kapta yaparsan geriye kalan katının kütlesi azalır; çünkü gaz ürünler havaya karışmıştır. Tersine, demir paslanırken havadaki oksijeni bağladığı için kütlesi artar. İkisinde de kütle yok olmaz veya yoktan var olmaz; sistem kapalı olsaydı toplam kütle sabit kalırdı.",
+      "gorsel": {
+       "dosya": "s8u4k3-oz4.svg",
+       "alt": "Açık kapta kütle değişimi karşılaştırması: Solda kâğıt yanarken oluşan gazlar yukarı okla havaya karışır ve kalan kül hafifler; sağda demir paslanırken havadaki oksijen aşağı okla demire katılır ve kütle artar."
+      }
+     },
+     {
+      "baslik": "Yanma tepkimeleri",
+      "metin": "Bir maddenin oksijenle tepkimeye girmesine **yanma** denir. Alev ve ışıkla olan yanmaya **hızlı yanma** (odun, kömür, doğal gaz), alev ve ışık olmadan yavaş ilerleyen yanmaya **yavaş yanma** (demirin paslanması, solunum, meyvenin kararması) denir. Her ikisi de kimyasal tepkimedir.",
+      "gorsel": {
+       "dosya": "s8u4k3-c3b.jpg",
+       "alt": "Yanan odun ateşi"
+      }
+     },
+     {
+      "baslik": "Tepkimenin ipuçları",
+      "metin": "Renk değişimi, gaz çıkışı, çökelti oluşumu ve ısı alışverişi kimyasal tepkime olduğunu gösteren ipuçlarıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k3-F1.jpg",
+       "alt": "Tepkimenin ipuçları"
+      }
+     },
+     {
+      "baslik": "Yanma tepkimesi",
+      "metin": "Yanma bir maddenin oksijenle tepkimesidir. Yanma için yanıcı madde, oksijen ve tutuşma sıcaklığı gerekir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k3-F2.jpg",
+       "alt": "Yanma tepkimesi"
+      }
+     },
+     {
+      "baslik": "Yangın üçgeni",
+      "metin": "Yangın üçgeninin bir kenarı ortadan kaldırılırsa yanma durur. Yangın söndürmenin temeli budur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k3-F3.jpg",
+       "alt": "Yangın üçgeni"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u4k4",
+    "baslik": "Asitler ve Bazlar",
+    "kodlar": [
+     "F.8.4.4.1",
+     "F.8.4.4.2",
+     "F.8.4.4.3",
+     "F.8.4.4.4",
+     "F.8.4.4.5",
+     "F.8.4.4.6",
+     "F.8.4.4.7"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Asit ve baz nedir?",
+      "metin": "Sulu çözeltisinde hidrojen iyonu (H+) veren maddelere **asit**, hidroksit iyonu (OH-) veren maddelere **baz** denir. Ne asit ne de baz özelliği gösteren maddeler **nötrdür** (saf su, sofra tuzu çözeltisi gibi).",
+      "gorsel": {
+       "dosya": "s8u4k4-c5a.jpg",
+       "alt": "Asit ve baz şişeleri"
+      }
+     },
+     {
+      "baslik": "Asitlerin genel özellikleri",
+      "metin": "- Tatları ekşidir (limon, sirke, elma). Ama bir maddeyi tadarak veya dokunarak tanımaya çalışmak **tehlikelidir**.\n- Mavi turnusol kâğıdını kırmızıya çevirirler.\n- Sulu çözeltileri elektriği iletir.\n- Aktif metallerle (çinko, magnezyum gibi) tepkimeye girerek hidrojen gazı açığa çıkarır.\n- Mermer ve kireç taşını aşındırır (köpürme/gaz çıkışı gözlenir).\n- Derişik ve kuvvetli asitler deriyi tahriş eder, yakar.",
+      "gorsel": {
+       "dosya": "s8u4k4-c4a.jpg",
+       "alt": "Ekşi tadı olan limon"
+      }
+     },
+     {
+      "baslik": "Bazların genel özellikleri",
+      "metin": "- Tatları acıdır.\n- Kırmızı turnusol kâğıdını maviye çevirirler.\n- Sulu çözeltileri elektriği iletir; ele kayganlık hissi verir (sabun gibi).\n- Mermere genellikle etki etmez.\n- Kuvvetli bazlar (lavabo açıcı, çamaşır suyu derişiği gibi) deriyi ve gözü en az asitler kadar yakar.",
+      "gorsel": {
+       "dosya": "s8u4k4-c4b.jpg",
+       "alt": "Sabunlu eller: bazlar kaygan hissettirir"
+      }
+     },
+     {
+      "baslik": "Günlük hayattan örnekler",
+      "metin": "**Asitler:** limon suyu, sirke, elma, mide özsuyu, gazoz, kireç çözücü, tuz ruhu. **Bazlar:** sabun, şampuan, kabartma tozu, çamaşır suyu, amonyaklı temizleyici, lavabo açıcı, diş macunu, antasit (mide ilacı). **Nötr:** saf su, sofra tuzu çözeltisi.",
+      "gorsel": {
+       "dosya": "s8u4k4-c3d.jpg",
+       "alt": "Limon ve sirke (asit), sabun ve sıvı sabun (baz)"
+      }
+     },
+     {
+      "baslik": "Ayıraçlar (indikatörler)",
+      "metin": "Bir maddenin asit mi baz mı olduğunu renk değişimiyle gösteren maddelere ayıraç denir.\n- **Turnusol kâğıdı:** asitte kırmızı, bazda mavi.\n- **Metil oranj:** asitte kırmızı, bazda sarı.\n- **Fenolftalein:** asitte ve nötrde renksiz, bazda pembe/mor.\n- **Doğal ayıraçlar:** kırmızı lahana suyu (asitte kırmızı, nötrde mor, bazda yeşil-mavi), gül yaprağı, çilek, çay, pancar gibi bitkisel maddelerle de asit-baz ayrımı yapılabilir.",
+      "gorsel": {
+       "dosya": "s8u4k4-oz11.svg",
+       "alt": "Turnusol kâğıdının asitte kırmızı, bazda ise mavi renk aldığını gösteren sade şema. Sol tarafta kırmızı turnusol şeridi ve asit kabı, sağ tarafta mavi turnusol şeridi ve baz kabı yer alır."
+      }
+     },
+     {
+      "baslik": "pH ölçeği",
+      "metin": "Asitlik ve bazlık derecesini 0-14 arasında gösteren ölçektir. **pH < 7 asit**, **pH = 7 nötr**, **pH > 7 baz**. pH 0'a yaklaştıkça asitlik kuvveti artar, 14'e yaklaştıkça bazlık kuvveti artar. Yani pH 1 olan asit, pH 6 olandan çok daha kuvvetlidir. pH, pH kâğıdı veya pH metre ile ölçülür.",
+      "gorsel": {
+       "dosya": "s8u4k4-oz12.svg",
+       "alt": "Sıfırdan on dörde kadar uzanan pH ölçeğini gösteren yatay şema. Ölçeğin sol bölümü asitlik, ortası nötr, sağ bölümü ise bazlık alanı olarak işaretlenmiştir."
+      }
+     },
+     {
+      "baslik": "Asit-baz karışımı",
+      "metin": "Asit ve baz birbirinin etkisini azaltır (nötrleşme). Ancak sonuçtaki pH, kullanılan asit ve bazın miktarına ve kuvvetine bağlıdır: karışım asidik, nötr ya da bazik olabilir. \"Karışınca hep pH 7 olur\" demek yanlıştır.",
+      "gorsel": {
+       "dosya": "s8u4k4-c5b.jpg",
+       "alt": "Suda köpüren tablet: asit ile baz tepkimesi"
+      }
+     },
+     {
+      "baslik": "Temizlikte güvenlik",
+      "metin": "Çamaşır suyu ve amonyak bazik, kireç çözücü ve tuz ruhu asidik temizleyicilerdir. **Farklı temizlik maddeleri asla karıştırılmaz** (özellikle çamaşır suyu + asitli temizleyici zehirli klor gazı çıkarır). Eldiven ve gözlük kullanılır, ortam havalandırılır, kaplar etiketlidir ve çocuklardan uzak tutulur. Cilde veya göze kaçarsa bol suyla yıkanır ve yardım alınır.",
+      "gorsel": {
+       "dosya": "s8u4k4-c4c.jpg",
+       "alt": "Temizlik ürünlerini karıştırmak tehlikelidir"
+      }
+     },
+     {
+      "baslik": "Asit yağmurları",
+      "metin": "Kömür, petrol gibi fosil yakıtların yanmasıyla havaya karışan **kükürt dioksit (SO2) ve azot oksitler (NOx)** atmosferdeki su buharıyla birleşerek asit oluşturur ve yağış olarak yere iner. Normal yağmur bile karbon dioksit nedeniyle hafif asidiktir (pH yaklaşık 5,6); asit yağmurlarında pH bundan belirgin biçimde daha düşüktür. **Sonuçları:** orman ve bitkilere zarar, göl ve akarsularda canlı ölümleri, mermer ve metal yapıların (tarihî eserler) aşınması, toprağın bozulması. Asit yağmuru yalnızca yağmur olarak değil, kar, sis ve kuru çökelme olarak da inebilir. **Çözüm önerileri:** fosil yakıt yerine yenilenebilir enerji, bacalara filtre/arıtma, katalitik konvertör, toplu taşıma, enerji tasarrufu, ağaçlandırma.",
+      "gorsel": {
+       "dosya": "s8u4k4-c4d.jpg",
+       "alt": "Asit yağmurundan zarar gören heykel ve orman"
+      }
+     },
+     {
+      "baslik": "Asit ve baz uyarı etiketleri",
+      "metin": "Kuvvetli asit ve bazlar aşındırıcıdır. Kullanırken eldiven ve gözlük takılır, ürünler birbiriyle karıştırılmaz.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k4-F1.jpg",
+       "alt": "Asit ve baz uyarı etiketleri"
+      }
+     },
+     {
+      "baslik": "Kırmızı lahana ayıracı",
+      "metin": "Kırmızı lahana suyu doğal bir ayıraçtır: asitte pembe-kırmızıya, bazda yeşile döner.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k4-F2.jpg",
+       "alt": "Kırmızı lahana ayıracı"
+      }
+     },
+     {
+      "baslik": "Mide ilacı ve nötrleşme",
+      "metin": "Asit ile baz tepkimeye girince tuz ve su oluşur. Mide ilaçları fazla asidi bazlarla nötrleştirir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k4-F3.jpg",
+       "alt": "Mide ilacı ve nötrleşme"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u4k5",
+    "baslik": "Isı, Sıcaklık ve Öz Isı",
+    "kodlar": [
+     "F.8.4.5.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Isı ve sıcaklık farklı kavramlardır",
+      "metin": "**Isı** bir enerji türüdür; sıcaklık farkı nedeniyle sıcak maddeden soğuk maddeye aktarılır. Birimi joule (J) veya kalori (cal)'dir. **Sıcaklık** ise bir enerji değildir; maddeyi oluşturan taneciklerin ortalama hareket enerjisinin bir göstergesidir. Birimi derece Celsius (°C), ölçüm aracı termometredir. Bu yüzden \"havanın ısısı 25 derece\" değil, \"havanın sıcaklığı 25 derece\" denir.",
+      "gorsel": {
+       "dosya": "s8u4k5-c5c.jpg",
+       "alt": "Deniz ve sıcak çay: ısı ve sıcaklık farklıdır"
+      }
+     },
+     {
+      "baslik": "Isı nasıl aktarılır?",
+      "metin": "Isı her zaman **sıcak maddeden soğuk maddeye** geçer. \"Soğukluk\" diye aktarılan bir şey yoktur; buzlu içeceğe elinizi koyduğunuzda elinizden buza ısı geçtiği için soğuk hissedersiniz. Aynı sıcaklığa gelen maddeler arasında net ısı alışverişi durur (ısıl denge).",
+      "gorsel": {
+       "dosya": "s8u4k5-oz1.svg",
+       "alt": "Sıcak maddeden soğuk maddeye ısı akışını gösteren iki aşamalı şema. Sol tarafta yüksek sıcaklıktaki maddeden düşük sıcaklıktaki maddeye ok yönünde ısı geçişi, sağ tarafta ise sıcaklıklar eşitlendiğinde ısıl denge oluştuğu gösterilmektedir."
+      }
+     },
+     {
+      "baslik": "Isınma neye bağlıdır?",
+      "metin": "Bir maddenin sıcaklığını değiştirmek için gereken ısı üç şeye bağlıdır: **kütle** (kütle büyüdükçe daha çok ısı gerekir), **maddenin cinsi (öz ısı)** ve **sıcaklık değişimi** (ne kadar çok ısıtılıp soğutulacaksa o kadar çok ısı gerekir). Aynı ısıtıcıyla eşit sürede ısıtılan eşit kütleli iki farklı sıvıda, öz ısısı küçük olan daha çok ısınır.",
+      "gorsel": {
+       "dosya": "s8u4k5-oz11.svg",
+       "alt": "Özdeş ısıtıcılar üzerinde eşit sürede ısıtılan eşit kütleli iki farklı sıvıyı gösteren deney düzeneği şeması. Öz ısısı büyük olan suyun termometresindeki sıcaklık artışı az, öz ısısı küçük olan zeytinyağının termometresindeki sıcaklık artışı ise fazladır."
+      }
+     },
+     {
+      "baslik": "Öz ısı (c)",
+      "metin": "Bir maddenin 1 gramının sıcaklığını 1 °C artırmak için gereken ısıya **öz ısı** denir. Öz ısı maddenin **ayırt edici özelliğidir**: madde miktarına, şekline bağlı değildir. Suyun öz ısısı yüksektir (yaklaşık 4,2 J/g°C); bu yüzden su geç ısınır, geç soğur. Öz ısısı küçük olan kum, metaller ise çabuk ısınır, çabuk soğur.",
+      "gorsel": {
+       "dosya": "s8u4k5-c5d.jpg",
+       "alt": "Aynı ısıyla su ve zeytinyağı farklı ısınır"
+      }
+     },
+     {
+      "baslik": "Günlük hayattan örnekler",
+      "metin": "Deniz kıyısında yazın kum çok sıcak, deniz serindir; gece ise kum hemen soğur, deniz ılık kalır. Çölde gündüz çok sıcak, gece çok soğuktur. Sobalarda ve radyatörlerde ısıyı uzun süre taşıdığı için su kullanılır. Bu olaylar suyun öz ısısının yüksek olmasıyla ilgilidir.",
+      "gorsel": {
+       "dosya": "s8u4k5-c6a.jpg",
+       "alt": "Kum ve deniz suyu farklı ısınır"
+      }
+     },
+     {
+      "baslik": "Deneyde değişkenler",
+      "metin": "**Bağımsız değişken:** araştırmacının değiştirdiği şey (ör. madde cinsi veya kütle). **Bağımlı değişken:** ölçülen sonuç (sıcaklık değişimi). **Kontrol edilen (sabit tutulan) değişkenler:** sonucu etkileyebilecek ama sabit tutulan faktörler (ör. başlangıç sıcaklığı, ısıtma süresi, ısıtıcı gücü). Adil bir deneyde yalnızca bağımsız değişken değiştirilir.",
+      "gorsel": {
+       "dosya": "s8u4k5-g5d.jpg",
+       "alt": "Özdeş ocaklarda az ve çok su: kütle ısınmayı etkiler"
+      }
+     },
+     {
+      "baslik": "Kalorimetre kabı",
+      "metin": "Isı alışverişini ölçmek için dışarıyla ısı alışverişi en az olan yalıtılmış kaplar kullanılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k5-F1.jpg",
+       "alt": "Kalorimetre kabı"
+      }
+     },
+     {
+      "baslik": "Sıcaklık eşitlenmesi",
+      "metin": "Isı sıcaklığı yüksek maddeden düşük olana akar. Akış iki maddenin sıcaklığı eşitlenince durur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k5-F2.jpg",
+       "alt": "Sıcaklık eşitlenmesi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u4k6",
+    "baslik": "Hâl Değişimi ve Isı",
+    "kodlar": [
+     "F.8.4.5.2",
+     "F.8.4.5.3",
+     "F.8.4.5.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Hâl değişimleri ve ısı alışverişi",
+      "metin": "Maddeler ısı alarak ya da vererek hâl değiştirir.\n- **Isı alarak olanlar:** erime (katı → sıvı), buharlaşma (sıvı → gaz), süblimleşme (katı → gaz). Isı alınınca tanecikler arasındaki çekim zayıflar/kopar.\n- **Isı vererek olanlar:** donma (sıvı → katı), yoğuşma (gaz → sıvı), kırağılaşma (gaz → katı). Isı verilince tanecikler birbirine yaklaşır.\nHâl değişimleri fiziksel değişimlerdir; madde aynı kalır.",
+      "gorsel": {
+       "dosya": "s8u4k6-c6c.jpg",
+       "alt": "Buzlu bardakta erime"
+      }
+     },
+     {
+      "baslik": "Hâl değişimi sırasında sıcaklık",
+      "metin": "Saf bir madde hâl değiştirirken, hâl değişimi tamamlanana kadar **sıcaklığı sabit kalır** (erime/donma noktası, kaynama/yoğuşma noktası). Bu sırada alınan ısı sıcaklığı artırmaz; tanecikler arasındaki bağları koparmak için harcanır. Verilen ısı da benzer şekilde taneciklerin birbirine yaklaşmasında kullanılır. Bu sabit sıcaklıklar saf maddeler için **ayırt edici özelliktir** (buzun erime noktası 0 °C, suyun kaynama noktası 100 °C - açık hava basıncında). Karışımlarda (tuzlu su gibi) hâl değişimi sırasında sıcaklık sabit kalmaz.",
+      "gorsel": {
+       "dosya": "s8u4k6-c6d.jpg",
+       "alt": "Kaynarken 100 °C'de sabit kalan termometre"
+      }
+     },
+     {
+      "baslik": "Hâl değişimi için gereken ısı",
+      "metin": "Hâl değiştirmek için gereken ısı hem **maddenin cinsine** (her madde farklı erime/buharlaşma ısısına sahiptir) hem de **kütleye** bağlıdır. Kütle arttıkça aynı sıcaklıkta hâl değişimi için daha çok ısı gerekir; bu da aynı ısıtıcıyla daha uzun süre demektir. Ancak kütle erime veya kaynama **sıcaklığını** değiştirmez: 1 kg buz da 5 kg buz da 0 °C'de erir, 5 kg daha geç erir.",
+      "gorsel": {
+       "dosya": "s8u4k6-c7b.jpg",
+       "alt": "Isıtılan tencerede eriyen buz"
+      }
+     },
+     {
+      "baslik": "Isınma ve soğuma grafikleri",
+      "metin": "Saf bir katının ısıtılmasında sıcaklık-zaman grafiği şöyledir: katı hâlde sıcaklık yükselir, erime noktasında yatay bir bölge (katı + sıvı birlikte) oluşur, sıvı hâlde sıcaklık yeniden yükselir, kaynama noktasında ikinci bir yatay bölge (sıvı + gaz) oluşur, gaz hâlinde sıcaklık yine yükselir. **Yatay bölgeler** hâl değişimini, **eğimli bölgeler** tek hâlde ısınmayı gösterir. İlk yatay çizgi her zaman kaynama değildir; madde katı başladıysa önce erime gelir. Soğutma grafiği bunun tersidir: yoğuşma ve donma yatay bölgeler oluşturur.",
+      "gorsel": {
+       "dosya": "s8u4k6-oz3.svg",
+       "alt": "Saf bir katı maddenin sıcaklık-zaman ısınma grafiği. Eğik yükselen çizgiler katı, sıvı ve gaz hâllerini; iki yatay çizgi ise katı-sıvı ve sıvı-gaz hâl değişim bölgelerini gösterir."
+      }
+     },
+     {
+      "baslik": "Günlük hayattan örnekler",
+      "metin": "- Terleyince serinleriz: ter buharlaşırken vücuttan ısı alır.\n- Soğuk bardağın dışında su damlacıkları oluşur: havadaki su buharı soğuk yüzeyde yoğuşur ve ısı verir.\n- Buz torbası yaralı bölgeyi soğutur: buz erirken çevresinden ısı alır.\n- Donla mücadele için bahçe sulama: su donarken ısı verir, bitki dokusu çok soğumaz.\n- Çamaşırlar donmuş havada bile kurur: buharlaşma her sıcaklıkta olur, kaynamaya göre yavaştır.",
+      "gorsel": {
+       "dosya": "s8u4k6-c7a.jpg",
+       "alt": "Terleyen koşucu: buharlaşma serinletir"
+      }
+     },
+     {
+      "baslik": "Buharlaşma ve kaynama",
+      "metin": "Buharlaşma her sıcaklıkta sıvı yüzeyinden olur; sıcaklık, yüzey alanı ve rüzgâr hızı arttıkça hızlanır. Kaynama ise belirli bir sıcaklıkta (kaynama noktası) sıvının her yerinde buhar kabarcıklarının oluşmasıdır. Kaynama sırasında sıcaklık sabittir.",
+      "gorsel": {
+       "dosya": "s8u4k6-c6b.jpg",
+       "alt": "Tencerede kaynayan su"
+      }
+     },
+     {
+      "baslik": "Naftalin ve kuru buz",
+      "metin": "Naftalin ve kuru buz sıvı hâle geçmeden doğrudan gaza dönüşür; buna süblimleşme denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k6-F2.jpg",
+       "alt": "Naftalin ve kuru buz"
+      }
+     },
+     {
+      "baslik": "Erime, buharlaşma, yoğuşma, donma",
+      "metin": "Erime ve buharlaşmada madde ısı alır; yoğuşma ve donmada ısı verir. Hâl değişimi sırasında saf maddenin sıcaklığı sabit kalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k6-F1.jpg",
+       "alt": "Erime, buharlaşma, yoğuşma, donma"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u4k7",
+    "baslik": "Türkiye'de Kimya Endüstrisi",
+    "kodlar": [
+     "F.8.4.6.1",
+     "F.8.4.6.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Kimya endüstrisi nedir?",
+      "metin": "Doğal ham maddeleri (petrol, doğal gaz, mineraller, bitkiler) kimyasal işlemlerle işleyerek günlük hayatta kullandığımız ürünlere dönüştüren üretim koludur. Temizlik maddeleri, ilaç, gübre, plastik, boya, kozmetik, kauçuk, sentetik lif, patlayıcı ve yakıt bu sektörün ürünleridir. Tarım, inşaat, otomotiv, sağlık ve tekstil gibi birçok sektöre ham madde ve ara ürün sağladığı için **stratejik bir sektördür**.",
+      "gorsel": {
+       "dosya": "s8u4k7-c8a.jpg",
+       "alt": "Kimya fabrikası"
+      }
+     },
+     {
+      "baslik": "Geçmişten günümüze gelişim",
+      "metin": "- **Osmanlı dönemi:** Sabun, barut, kâğıt, boya ve cam gibi ürünlerin küçük ölçekli, atölye tipi üretimi vardı.\n- **Cumhuriyet'in ilk yılları:** Devlet eliyle sanayileşme hamleleri başladı; şeker, dokuma, kâğıt, cam gibi fabrikalar kuruldu; kimya sektörü temelleri atıldı.\n- **Sonraki yıllar:** Petrokimya, gübre, ilaç ve rafineri yatırımlarıyla sektör büyüdü; özel sektör de önemli bir rol üstlendi.\n- **Günümüz:** Modern tesislerde plastik, boya, gübre, ilaç, kozmetik gibi çok geniş ürün gamı üretiliyor.",
+      "gorsel": {
+       "dosya": "s8u4k7-c7c.jpg",
+       "alt": "Eski bir kimya laboratuvarı"
+      }
+     },
+     {
+      "baslik": "Kurum ve kuruluşlar",
+      "metin": "- **MKE (Makine ve Kimya Endüstrisi Kurumu):** Savunma sanayisine yönelik mühimmat, patlayıcı ve benzeri ürünler üretir.\n- **PETKİM:** Petrol ve türevlerinden plastik ve sentetik elyaf ham maddeleri gibi petrokimya ürünleri üretir.\n- **TÜBİTAK (ör. Marmara Araştırma Merkezi):** Kimya ve malzeme dahil birçok alanda bilimsel araştırma ve Ar-Ge yapar.\n- **ROKETSAN:** Roket ve füze sistemleri ve bu sistemlerin teknolojilerini geliştirir.\n- **Sivil toplum kuruluşları ve dernekler (ör. kimya sanayicileri dernekleri):** Sektörün gelişmesini, bilgi paylaşımını ve standartları destekler.",
+      "gorsel": {
+       "dosya": "s8u4k7-f7d.jpg",
+       "alt": "Petrokimya tesisi"
+      }
+     },
+     {
+      "baslik": "İthalat ve ihracat",
+      "metin": "Türkiye'nin kimya sektörü ham madde bakımından **büyük ölçüde dışa bağımlıdır**: ham petrol, doğal gaz ve bazı kimyasal ham maddeler ithal edilir. Buna karşılık plastik ve kauçuk mamulleri, boya, kozmetik, deterjan ve ilaç gibi işlenmiş ürünler ihraç edilir. Yani ülke hem ithalat hem ihracat yapar; ham maddeyi alıp katma değeri yüksek ürünler satma hedeflenir. Yerli ham madde üretimi, Ar-Ge ve geri dönüşüm dışa bağımlılığı azaltmanın yollarıdır.",
+      "gorsel": {
+       "dosya": "s8u4k7-c8b.jpg",
+       "alt": "Limanda yük gemisi: ithalat ve ihracat"
+      }
+     },
+     {
+      "baslik": "Meslek dalları",
+      "metin": "- **Kimya mühendisi:** Ürünü büyük ölçekte üreten tesisleri ve süreçleri tasarlar, yönetir.\n- **Kimyager:** Laboratuvarda maddeleri inceler, analiz eder ve yeni maddeler/formüller geliştirir.\n- **Kimya teknikeri/teknisyeni:** Üretim ve laboratuvar işlerinde mühendis ve kimyagere yardımcı olur.\n- **Biyokimyager:** Canlılardaki kimyasal süreçleri inceler (ilaç, tıp, gıda).\n- **Çevre mühendisi, malzeme/polimer mühendisi, eczacı** gibi meslekler de bu sektörle bağlantılıdır.",
+      "gorsel": {
+       "dosya": "s8u4k7-c7d.jpg",
+       "alt": "Fabrikada çalışan kimya mühendisi"
+      }
+     },
+     {
+      "baslik": "Gelecekte öne çıkabilecek alanlar",
+      "metin": "Çevre dostu \"yeşil kimya\", geri dönüştürülebilir biyoplastikler, batarya ve enerji depolama teknolojileri, nanomalzemeler, ilaç ve aşı geliştirme, atık su ve atık yönetimi gibi alanlarda yeni meslekler ve uzmanlıklar beklenmektedir. Sektörün çevreye zararı arıtma, filtre, geri dönüşüm ve yasal denetimlerle azaltılmalıdır.",
+      "gorsel": {
+       "dosya": "s8u4k7-c8d.jpg",
+       "alt": "Çevreci, doğada çözünebilen ambalajlar"
+      }
+     },
+     {
+      "baslik": "Laboratuvar güvenlik işaretleri",
+      "metin": "Kimyasal ürünlerin üzerindeki uyarı işaretleri maddenin tehlikesini gösterir ve güvenli kullanım için mutlaka okunmalıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u4k7-F1.jpg",
+       "alt": "Laboratuvar güvenlik işaretleri"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s8u5",
+  "sira": 5,
+  "baslik": "Basit Makineler",
+  "emoji": "⚙️",
+  "konular": [
+   {
+    "id": "s8u5k1",
+    "baslik": "Makaralar ve Palangalar",
+    "kodlar": [
+     "F.8.5.1.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Basit makineler ne işe yarar?",
+      "metin": "Basit makineler iş yapmayı **kolaylaştıran** araçlardır: kuvvetin yönünü, büyüklüğünü ya da uygulanma biçimini değiştirir. Bu ünitenin altın kuralı: **Hiçbir basit makinede işten ve enerjiden kazanç yoktur.** Kuvvetten kazanç varsa aynı oranda yoldan kayıp vardır (kuvvet x yol = iş). Aşağıdaki hesaplarda sürtünme ve makara ağırlığı ihmal edilir (ideal durum).",
+      "gorsel": {
+       "dosya": "s8u5k1-c9a.jpg",
+       "alt": "Bayrak direğindeki sabit makara"
+      }
+     },
+     {
+      "baslik": "Sabit makara",
+      "metin": "Eksen bir yere sabitlenmiştir; makara yalnızca kendi etrafında döner. Yükü kaldırmak için yükün ağırlığına eşit kuvvet uygulanır (kuvvet kazancı yok); ipi çekme uzunluğu yük yüksekliğine eşittir (yol kazancı/kaybı yok). **Tek işlevi kuvvetin yönünü değiştirmektir:** ipi aşağı çekeriz, yük yukarı çıkar. Bu, vücut ağırlığımızdan yararlanmamızı sağlar. Örnek: bayrak direği, kuyudan su çeken sabit makara, inşaatta tuğla çekme.",
+      "gorsel": {
+       "dosya": "s8u5k1-oz1.svg",
+       "alt": "Sabit makara düzeneğinde tavana bağlı makara, aşağı çekilen ip oku ve yukarı çıkan yük oku gösterilmektedir. İpin çekilme uzunluğu ve yükün yükselme yüksekliği eşit gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Hareketli makara",
+      "metin": "Yükle birlikte hareket eden makaradır. Yükün ağırlığı iki ip parçasına paylaşılır; bu yüzden gereken kuvvet yükün yarısı kadardır (**2 kat kuvvet kazancı**). Karşılığında yükü 1 m yükseltmek için ipi 2 m çekmek gerekir (**2 kat yoldan kayıp**). Kuvvetin yönünü değiştirmez (ipi yukarı çekersek yük yukarı çıkar).",
+      "gorsel": {
+       "dosya": "s8u5k1-c9b.jpg",
+       "alt": "Hareketli makarayla yük kaldıran işçi"
+      }
+     },
+     {
+      "baslik": "Palanga",
+      "metin": "Sabit ve hareketli makaraların birlikte kullanıldığı sisteme palanga denir. Kuvvet kazancı, yükü taşıyan ip parçası sayısı kadardır (ideal durum). Örneğin yükü 4 ip parçası taşıyorsa kuvvet yükün dörtte biri olur, ip yük yolunun 4 katı kadar çekilir. Sabit makara eklenirse yön değişir, kuvvet kazancı artmaz.",
+      "gorsel": {
+       "dosya": "s8u5k1-c9c.jpg",
+       "alt": "Palangayla sandık kaldırma"
+      }
+     },
+     {
+      "baslik": "İş ve enerji",
+      "metin": "Yapılan iş = kuvvet x yol. Makaralarda kuvvet azalırken yol aynı oranda artar; çarpım değişmez. Bu nedenle makara kullanmakla elle kaldırmak arasında yapılan iş **eşittir**. Gerçek makaralarda sürtünme ve makara ağırlığı nedeniyle gereken iş daha da artar; kazanç asla olmaz.",
+      "gorsel": {
+       "dosya": "s8u5k1-c9d.jpg",
+       "alt": "Vinç makaraları işi kolaylaştırır"
+      }
+     },
+     {
+      "baslik": "Vinç ve palanga",
+      "metin": "Vinçlerde palanga kullanılır. Kuvvetten kazanç sağlanır ama ip daha uzun çekilir; işten kazanç yoktur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u5k1-F1.jpg",
+       "alt": "Vinç ve palanga"
+      }
+     },
+     {
+      "baslik": "Kuvvetin yönünü değiştirme",
+      "metin": "Sabit makara kuvvetten kazanç sağlamaz; yalnız kuvvetin yönünü değiştirerek işi kolaylaştırır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u5k1-F2.jpg",
+       "alt": "Kuvvetin yönünü değiştirme"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u5k2",
+    "baslik": "Kaldıraçlar",
+    "kodlar": [
+     "F.8.5.1.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Kaldıraç nedir?",
+      "metin": "Bir **destek noktası** etrafında dönebilen sert çubuğa kaldıraç denir. Kaldıraçta üç öğe vardır: **destek** (dönme noktası), **kuvvet** (bizim uyguladığımız) ve **yük** (kaldırılan ya da hareket ettirilen). **Kuvvet kolu**, kuvvetin desteğe olan uzaklığı; **yük kolu**, yükün desteğe olan uzaklığıdır. Destek, çubuğun ortasında olmak zorunda değildir.",
+      "gorsel": {
+       "dosya": "s8u5k2-oz0.svg",
+       "alt": "Destek noktası etrafında dönebilen çubuk üzerinde destek, yük, kuvvet, yük kolu ve kuvvet kolu etiketlerini gösteren şema."
+      }
+     },
+     {
+      "baslik": "Denge koşulu",
+      "metin": "Kaldıraç dengedeyken **kuvvet x kuvvet kolu = yük x yük kolu** olur. Kuvvet kolu yük kolundan uzunsa kuvvetten kazanç, kısaysa kuvvetten kayıp vardır. Kazanç ne kadarsa yoldan kayıp da o kadardır; **işten kazanç yoktur**. Kuvvet kazancını çubuğun toplam boyu değil, kuvvet kolunun yük koluna oranı belirler.",
+      "gorsel": {
+       "dosya": "s8u5k2-oz11.svg",
+       "alt": "Destek noktası üzerinde dengede duran bir kaldıraç çubuğu, iki ucundaki kuvvet ve yük okları ile destekten olan kol uzunluklarını gösteren şema. Kuvvet kolunun ve yük kolunun çubuk üzerindeki konumları etiketlerle belirtilmiştir."
+      }
+     },
+     {
+      "baslik": "Desteğin arada olduğu kaldıraçlar",
+      "metin": "Kuvvet ve yük desteğin zıt yanlarındadır; kuvvetin yönü değişir. Kazanç, kolların oranına göre kuvvetten kazanç, kuvvetten kayıp ya da eşit olabilir. Örnekler: tahterevalli, pense, makas, kerpeten, eşit kollu terazi.",
+      "gorsel": {
+       "dosya": "s8u5k2-c10a.jpg",
+       "alt": "Tahterevalli: destek arada"
+      }
+     },
+     {
+      "baslik": "Yükün arada olduğu kaldıraçlar",
+      "metin": "Destek bir uçta, kuvvet diğer uçtadır; yük ortadadır. Kuvvet kolu her zaman yük kolundan uzundur; **daima kuvvetten kazanç, yoldan kayıp** vardır. Örnekler: el arabası, fındık kıracağı, kapı (menteşe destek), şişe açacağı.",
+      "gorsel": {
+       "dosya": "s8u5k2-c10b.jpg",
+       "alt": "El arabası: yük arada"
+      }
+     },
+     {
+      "baslik": "Kuvvetin arada olduğu kaldıraçlar",
+      "metin": "Destek bir uçta, yük diğer uçta, kuvvet ortadadır. Yük kolu her zaman kuvvet kolundan uzundur; **daima kuvvetten kayıp, yoldan kazanç** vardır. Hızlı ve hassas işler için uygundur. Örnekler: cımbız, maşa, olta, tenis raketi, kürek, insan kolu, çene.",
+      "gorsel": {
+       "dosya": "s8u5k2-c10c.jpg",
+       "alt": "Cımbız: kuvvet arada"
+      }
+     },
+     {
+      "baslik": "Günlük hayatta kaldıraçlar",
+      "metin": "Makasta destek, gazoz açacağında yük, zımba ve maşada kuvvet ortadadır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u5k2-F1.jpg",
+       "alt": "Günlük hayatta kaldıraçlar"
+      }
+     },
+     {
+      "baslik": "Vücudumuzdaki kaldıraç",
+      "metin": "Ön kolumuzda dirsek destek, kas kuvvet, eldeki ağırlık yüktür. Kuvvet ortada olduğundan kuvvetten kazanç yoktur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u5k2-F2.jpg",
+       "alt": "Vücudumuzdaki kaldıraç"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u5k3",
+    "baslik": "Eğik Düzlem, Vida ve Kama",
+    "kodlar": [
+     "F.8.5.1.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Eğik düzlem nedir?",
+      "metin": "Bir ucu diğerinden yüksekte olan eğimli yüzeye **eğik düzlem** denir. Ağır yükleri belirli bir yüksekliğe doğrudan kaldırmak yerine eğik yüzeyde iterek ya da çekerek çıkarırız. Yol (boy) yükseklikten daima uzundur; bu nedenle eğik düzlemde **daima kuvvetten kazanç, yoldan kayıp** vardır.",
+      "gorsel": {
+       "dosya": "s8u5k3-oz11.svg",
+       "alt": "Eğik düzlem şemasında yatay zemin üzerinde eğimli yüzey, yükseklik ve eğik yol gösterilmektedir. Yükün eğik düzlem boyunca yukarı itilmesiyle yolun uzadığı ve kuvvetten kazanç sağlandığı belirtilmektedir."
+      }
+     },
+     {
+      "baslik": "İş korunur",
+      "metin": "Yükü h kadar yükseltmek için dikey kaldırmakla eğik düzlemde çıkarmak arasında yapılan **iş eşittir**: yük x yükseklik = kuvvet x boy (sürtünme yokken). Kuvvet küçülürken yol uzar; işten kazanç yoktur. Kas yorgunluğunun azalması, işin azalması anlamına gelmez.",
+      "gorsel": {
+       "dosya": "s8u5k3-c12c.jpg",
+       "alt": "Rampayla kamyona sandık yükleme: iş korunur"
+      }
+     },
+     {
+      "baslik": "Eğik düzlemin boyu ve yüksekliği",
+      "metin": "- Yükseklik sabitken **boy uzarsa** eğim azalır, gereken kuvvet küçülür (kazanç artar), ama yol uzar.\n- Boy sabitken **yükseklik artarsa** eğim artar, gereken kuvvet büyür (kazanç azalır).\nİdeal durumda gereken kuvvet = yük x (yükseklik / boy).",
+      "gorsel": {
+       "dosya": "s8u5k3-oz2.svg",
+       "alt": "Üstte boyu kısa ve uzun iki eğik düzlem ile altta yüksekliği az ve çok iki eğik düzlem karşılaştırılarak eğim ve kuvvet değişimi gösterilmektedir."
+      }
+     },
+     {
+      "baslik": "Vida ve kama",
+      "metin": "Vida, bir silindirin etrafına sarılmış eğik düzlem sayılabilir. İki diş arasındaki uzaklığa **vida adımı** denir. Adım küçüldükçe diş sayısı artar, vidayı çevirmek için gereken kuvvet küçülür (kazanç artar) ama aynı derinliğe girmek için daha çok tur atmak gerekir. Kama (balta, bıçak, çivi) iki eğik düzlemin birleşimi gibidir; küçük kuvveti yanlara büyük kuvvete çevirir.",
+      "gorsel": {
+       "dosya": "s8u5k3-oz12.svg",
+       "alt": "Solda dişli bir vida üzerinde vida adımı, sağda ise iki eğik düzlemin birleşiminden oluşan kama gösterilmektedir. Vidanın sarmal eğik düzlem olduğu ve kamada kuvvetin yanlara aktarıldığı şematize edilmiştir."
+      }
+     },
+     {
+      "baslik": "Günlük hayattan örnekler",
+      "metin": "Engelli rampaları, kamyona yük yüklemek için kullanılan rampalar, dağ yollarındaki virajlar, vidalar, kapak kapama vidaları, balta ve bıçak, merdiven, toboganlar. Hepsinde kuvvet küçülür, yol uzar.",
+      "gorsel": {
+       "dosya": "s8u5k3-c11a.jpg",
+       "alt": "Tekerlekli sandalye rampası: eğik düzlem"
+      }
+     },
+     {
+      "baslik": "Dağ yolu ve rampa",
+      "metin": "Kıvrımlı dağ yolları birer eğik düzlemdir. Yol uzar ama gereken kuvvet azalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u5k3-F1.jpg",
+       "alt": "Dağ yolu ve rampa"
+      }
+     },
+     {
+      "baslik": "Günlük hayatta kama",
+      "metin": "Kama, iki eğik düzlemin birleşimidir. İnce ve keskin kamalar kuvvetten daha çok kazanç sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u5k3-F2.jpg",
+       "alt": "Günlük hayatta kama"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u5k4",
+    "baslik": "Çıkrık",
+    "kodlar": [
+     "F.8.5.1.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Çıkrık nedir?",
+      "metin": "Eksenleri aynı, yarıçapları farklı, birbirine perçinlenmiş iki (veya daha fazla) silindirden oluşan basit makineye **çıkrık** denir. Büyük silindire (ya da kola) **kuvvet**, küçük silindire **yük** uygulanır. Kuvvetin uygulandığı kolun yarıçapına **R**, yükün asıldığı silindirin yarıçapına **r** dersek R > r'dir.",
+      "gorsel": {
+       "dosya": "s8u5k4-oz11.svg",
+       "alt": "Eksenleri ortak büyük ve küçük silindirlerden oluşan çıkrık düzeneğini gösteren şema. Dış yarıçap R'ye uygulanan kuvvet ile iç yarıçap r'den sarkan yük birlikte gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Kuvvet kazancı",
+      "metin": "Çıkrıkta kuvvet büyük yarıçapa uygulandığı için **daima kuvvetten kazanç, yoldan kayıp** vardır. Denge koşulu: **Kuvvet x R = Yük x r**. Kuvvet kazancı R/r oranına bağlıdır: R büyüdükçe veya r küçüldükçe kazanç artar. Silindirin boyu (uzunluğu) kazancı etkilemez. Çıkrık kuvvetin yönünü de değiştirebilir (kolu yukarı-aşağı çevirmek ipi sarar).",
+      "gorsel": {
+       "dosya": "s8u5k4-oz12.svg",
+       "alt": "Aynı yüke karşılık yarıçapın büyümesinin kuvveti azalttığını gösteren karşılaştırma şeması. Sol tarafta küçük yarıçaplı, sağ tarafta büyük yarıçaplı çıkrık düzenekleri yer alır."
+      }
+     },
+     {
+      "baslik": "İş yine korunur",
+      "metin": "Kol bir tur çevrilince kolun ucu 2πR, ip ise 2πr yol alır. Kuvvet küçülürken yol aynı oranda büyür: kuvvet x yol sabit kalır. **İşten kazanç yoktur.** Kolu hızlı çevirmek kuvvet kazancını değiştirmez; yalnızca işin süresini kısaltır.",
+      "gorsel": {
+       "dosya": "s8u5k4-oz2.svg",
+       "alt": "Çıkrık kolu bir tam tur çevrildiğinde kolun ucunun 2πR kadar büyük bir çember çizdiğini, ipin ise silindir çevresi kadar (2πr) yol alarak yükseldiğini gösteren karşılaştırmalı şema."
+      }
+     },
+     {
+      "baslik": "Günlük hayattan örnekler",
+      "metin": "Kuyu çıkrığı, tornavida (sap büyük, uç küçük yarıçap), direksiyon simidi, musluk başlığı, kapı kolu (eksen etrafında dönen), kahve değirmeni, el matkabı, bisiklet pedal kolu. Bir alet kullanım amacına göre farklı basit makine gibi çalışabilir: tornavida vidayı çevirirken çıkrık, boya kapağını kaldırırken kaldıraçtır.",
+      "gorsel": {
+       "dosya": "s8u5k4-c11b.jpg",
+       "alt": "Kuyu çıkrığı"
+      }
+     },
+     {
+      "baslik": "Çıkrık örnekleri",
+      "metin": "Tornavida, kapı kolu, direksiyon ve kalemtıraş birer çıkrıktır. Büyük yarıçaptan uygulanan kuvvet küçük yarıçapta büyür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u5k4-F1.jpg",
+       "alt": "Çıkrık örnekleri"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u5k5",
+    "baslik": "Dişli Çarklar, Kasnaklar, Bileşik Makineler ve Tasarım",
+    "kodlar": [
+     "F.8.5.1.1",
+     "F.8.5.1.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Dişli çarklar",
+      "metin": "Üzerinde dişler bulunan, dişleri birbirine geçerek hareketi ileten tekerleklerdir. **Birbirine temas eden (farklı merkezli) iki dişli zıt yönde döner.** Tur sayıları, diş sayıları (yarıçapları) ile **ters orantılıdır**: büyük dişli az, küçük dişli çok döner. Örneğin 40 dişli bir dişli 1 tur atarsa temas ettiği 10 dişli 4 tur atar. Dişliler hareketin yönünü, hızını ve kuvvetin büyüklüğünü değiştirir.",
+      "gorsel": {
+       "dosya": "s8u5k5-c11c.jpg",
+       "alt": "Bisikletin dişlileri ve zinciri"
+      }
+     },
+     {
+      "baslik": "Eş merkezli (aynı eksenli) dişliler",
+      "metin": "Merkezleri perçinlenmiş iç içe dişliler tek parça gibi döner: **aynı yönde ve aynı tur sayısında** hareket ederler. Büyük olan 1 tur atınca küçük olan da tam 1 tur atar. Yarıçap-tur ters orantısı yalnızca temas eden dişliler için geçerlidir.",
+      "gorsel": {
+       "dosya": "s8u5k5-c12a.jpg",
+       "alt": "Cep saatindeki dişli çarklar"
+      }
+     },
+     {
+      "baslik": "Ara dişli",
+      "metin": "İki dişli arasına yerleştirilen üçüncü dişli, sadece **dönme yönünü** değiştirir: uçtaki iki dişli aynı yönde döner. Son dişlinin tur sayısı ve sistemin kuvvet kazancı, uçtaki dişlilerin diş sayılarına bağlıdır; ara dişliden etkilenmez.",
+      "gorsel": {
+       "dosya": "s8u5k5-oz12.svg",
+       "alt": "İki dişli arasına yerleştirilen ara dişlinin uçtaki iki dişlinin aynı yönde dönmesini sağladığını gösteren şema. Ara dişli diğerlerinden zıt yönde döner."
+      }
+     },
+     {
+      "baslik": "Kasnaklar ve kayışlar",
+      "metin": "Kayışla birbirine bağlı tekerleklere kasnak denir. **Düz bağlı kayışta** kasnaklar aynı yönde, **çapraz bağlı kayışta** zıt yönde döner. Tur sayıları yarıçaplarla ters orantılıdır: küçük kasnak büyük kasnaktan daha çok döner. Vida ve kasnak da birer basit makinedir.",
+      "gorsel": {
+       "dosya": "s8u5k5-oz3.svg",
+       "alt": "Üstte düz kayışla bağlı iki kasnak, altta çapraz kayışla bağlı iki kasnak şeması yer alıyor. Bağlantı biçimine göre dönme yönleri karşılaştırılıyor."
+      }
+     },
+     {
+      "baslik": "Bileşik makineler",
+      "metin": "İki veya daha fazla basit makinenin birleştirilmesiyle oluşan sistemlere bileşik makine denir. Bisiklet (çıkrık + dişli/kasnak), el arabası (kaldıraç + tekerlek), olta makarası, matkap, dükkân tentesi örneklerdir. Kuvvet kazancı çok artsa da yoldan kayıp da aynı oranda artar: **işten ve enerjiden kazanç yoktur.**",
+      "gorsel": {
+       "dosya": "s8u5k5-c11d.jpg",
+       "alt": "Konserve açacağı: bileşik makine"
+      }
+     },
+     {
+      "baslik": "Düzenek tasarlama",
+      "metin": "Günlük yaşamda bir iş kolaylığı sağlayan düzenek tasarlarken şu adımlar izlenir: (1) sorunu tanımla (ne kaldırılacak/taşınacak?), (2) uygun basit makineleri seç (yön mü, kuvvet mi, yol mu?), (3) önce çizimle tasarımı ifade et, (4) gerekirse üç boyutlu model yap, (5) dene, ölç ve geliştir. Kuvvet kazancı arttıkça yolun da uzayacağı hesaba katılmalıdır.",
+      "gorsel": {
+       "dosya": "s8u5k5-c12b.jpg",
+       "alt": "Dişli setiyle düzenek tasarlayan öğrenciler"
+      }
+     },
+     {
+      "baslik": "Bisiklet: bileşik makine",
+      "metin": "Bisiklet dişli, çıkrık (gidon, pedal) ve kaldıraç (fren kolu) gibi basit makinelerden oluşan bileşik bir makinedir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u5k5-F1.jpg",
+       "alt": "Bisiklet: bileşik makine"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s8u6",
+  "sira": 6,
+  "baslik": "Enerji Dönüşümleri ve Çevre Bilimi",
+  "emoji": "🌱",
+  "konular": [
+   {
+    "id": "s8u6k1",
+    "baslik": "Besin Zinciri ve Enerji Akışı",
+    "kodlar": [
+     "F.8.6.1.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Canlılar beslenme şekline göre üçe ayrılır",
+      "metin": "- **Üreticiler:** Güneş enerjisiyle fotosentez yapıp kendi besinini kendisi üretir (bitkiler, fitoplankton, siyanobakteriler, öglena). Besin zincirinin ilk basamağıdır.\n- **Tüketiciler:** Besinini hazır alır. Yalnızca üreticiyle beslenen **otçul** (1. dereceden tüketici), otçulla beslenen **etçil** (2. dereceden tüketici), hem bitki hem hayvanla beslenen ise **hepçil**dir.\n- **Ayrıştırıcılar:** Ölü canlı kalıntılarını ve atıkları parçalayarak beslenir (bazı bakteriler, şapkalı mantarlar). Parçalanan maddeler mineral olarak toprağa karışır.",
+      "gorsel": {
+       "dosya": "s8u6k1-d1a.jpg",
+       "alt": "Üretici bitki, tüketici aslan, ayrıştırıcı mantar"
+      }
+     },
+     {
+      "baslik": "Besin zinciri ve besin ağı",
+      "metin": "Canlıların \"kim kimle beslenir\" ilişkisine göre üreticiden başlayarak dizilmesine **besin zinciri** denir. Doğada bir canlı birden fazla canlıyla beslenebildiği için zincirler iç içe geçer; bu karmaşık yapıya **besin ağı** denir.\n\nZincirdeki **ok** işareti enerjinin yönünü gösterir: ok, yenen canlıdan yiyen canlıya doğru çizilir. Örnek: Ot → Çekirge → Kurbağa → Yılan → Şahin zincirinde otun enerjisi çekirgeye, çekirgenin enerjisi kurbağaya aktarılır.",
+      "gorsel": {
+       "dosya": "s8u6k1-d1b.jpg",
+       "alt": "Orman canlıları arasında besin ağı"
+      }
+     },
+     {
+      "baslik": "Enerji akışı ve %10 kuralı",
+      "metin": "Bir basamaktan diğerine geçerken enerjinin yalnızca yaklaşık **%10'u** bir üst basamağa aktarılır. Geri kalan %90'lık kısım canlının solunumunda, hareketinde ve vücut ısısında kullanılır, ısı olarak ortama yayılır ya da sindirilmeyen atıkla ayrıştırıcılara gider. Enerji yok olmaz; kullanılabilir biçimini yitirerek çevreye dağılır.\n\nBu yüzden besin zincirleri uzadıkça en üst basamağa çok az enerji ulaşır ve zincirler genellikle 4-5 halkayı geçmez.",
+      "gorsel": {
+       "dosya": "s8u6k1-oz2.svg",
+       "alt": "Besin zinciri basamakları arasında enerjinin yüzde 10 kuralına göre yukarı aktarımı ve yüzde 90 oranında ısı ile yaşamsal faaliyetlerle çevreye dağılmasını gösteren enerji akışı şeması."
+      }
+     },
+     {
+      "baslik": "Ekoloji piramitleri: aşağıdan yukarı ne değişir?",
+      "metin": "Besin zincirinin basamakları üst üste çizildiğinde **ekoloji piramidi** elde edilir. En alt basamakta daima üreticiler bulunur. Aşağıdan yukarıya doğru çıkıldıkça:\n- Aktarılan **enerji miktarı azalır.**\n- **Biyokütle** (canlıların toplam kütlesi) azalır.\n- **Birey sayısı** genellikle azalır.\n- **Vücut büyüklüğü** genellikle artar (ot → çekirge → kurbağa → yılan → şahin).\n- Doğada kolay parçalanmayan zehirli maddelerin (DDT gibi tarım ilaçları, ağır metaller) canlı vücudundaki miktarı **artar.** Bu olaya **biyolojik birikim** denir.",
+      "gorsel": {
+       "dosya": "s8u6k1-oz11.svg",
+       "alt": "Üç katlı ekoloji piramidi şeması: en altta üreticiler, ortada otçullar, en üstte etçiller yer alır. Sol ok yukarı çıktıkça enerji ve biyokütlenin azaldığını, sağ ok ise biyolojik birikimin arttığını gösterir."
+      }
+     },
+     {
+      "baslik": "Biyolojik birikim neden olur?",
+      "metin": "Zehirli madde (ör. DDT) suya ve toprağa karışır, üreticiler tarafından alınır. Madde canlı vücudunda parçalanmadığı veya atılamadığı için her tüketici, yediği canlıdaki zehri de vücuduna katar. Bir şahin yüzlerce kurbağa ve yılan yediğinden, zehir konsantrasyonu en yüksek değere en üstte ulaşır. Bu nedenle çevreye atılan zehirli maddeler yalnızca ilk karşılaşan canlıyı değil, besin zincirinin tepesini ve insanı da etkiler.",
+      "gorsel": {
+       "dosya": "s8u6k1-d1c.jpg",
+       "alt": "Tarım ilacı göle akar, balıklarda birikir"
+      }
+     },
+     {
+      "baslik": "Ayrıştırıcılar zincirin her basamağındadır",
+      "metin": "Ayrıştırıcılar yalnızca zincirin sonunda değil, **her basamakta** ölen canlıların ve atıkların parçalanmasını sağlar. Böylece karbon, azot ve mineraller toprağa ve atmosfere döner, üreticiler bu maddeleri yeniden kullanır. Ayrıştırıcılar olmasaydı ölü canlılar birikir, mineraller tükenir ve madde döngüsü durur. Ekoloji piramidinde çoğu zaman her basamağın yanında gösterilirler.",
+      "gorsel": {
+       "dosya": "s8u6k1-oz12.svg",
+       "alt": "Ayrıştırıcıların besin piramidinin tüm basamaklarıyla ilişkisini gösteren şema: sağdaki şapkalı mantar ve bakteriler tüm basamaklardan gelen okları toplayıp en alttaki üreticilere mineral aktarır."
+      }
+     },
+     {
+      "baslik": "Dengeyi koruyan ilişkiler",
+      "metin": "Besin ağında bir türün sayısı aniden azalırsa (aşırı avlanma, hastalık, zehirli madde) hem o türü yiyenler besin bulamaz hem de onun yediği tür kontrolsüzce artabilir. Bu yüzden her canlının besin ağında bir görevi vardır; doğal denge zincir halkaları sağlam kaldığında korunur. Parazit besin zincirleri bu konunun kapsamında değildir.",
+      "gorsel": {
+       "dosya": "s8u6k1-d1d.jpg",
+       "alt": "Dengeli orman ekosistemi"
+      }
+     },
+     {
+      "baslik": "Ayrıştırıcılar",
+      "metin": "Ayrıştırıcılar ölü canlıları parçalayarak maddeleri toprağa geri kazandırır ve madde döngüsünü sürdürür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u6k1-F1.jpg",
+       "alt": "Ayrıştırıcılar"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u6k2",
+    "baslik": "Fotosentez",
+    "kodlar": [
+     "F.8.6.2.1",
+     "F.8.6.2.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Fotosentez nedir?",
+      "metin": "Üretici canlıların ışık enerjisini kullanarak **karbon dioksit ve sudan besin (glikoz) ve oksijen** üretmesine fotosentez denir.\n- **Girenler:** karbon dioksit + su + ışık enerjisi\n- **Çıkanlar:** besin (glikoz) + oksijen\n\nFotosentezin asıl amacı canlının kendi besinini üretmektir; oksijen bu olayın bir yan ürünüdür. Işık enerjisi, üretilen besinde **kimyasal enerji** olarak depolanır. Kimyasal denkleme bu konuda girilmez.",
+      "gorsel": {
+       "dosya": "s8u6k2-d2a.jpg",
+       "alt": "Güneş ışığı alan yeşil yaprak"
+      }
+     },
+     {
+      "baslik": "Kimler fotosentez yapar? Nerede olur?",
+      "metin": "Yeşil bitkiler, algler (fitoplankton), siyanobakteriler ve öglena fotosentez yapar; hepsine **üretici** denir. Bitkilerde ve alglerde olay **kloroplast** denilen organelde gerçekleşir; ışığı soğuran **klorofil** pigmenti buradadır. Hücresinde kloroplast bulunmayan siyanobakterilerde klorofil hücre içinde dağınık hâlde bulunur.",
+      "gorsel": {
+       "dosya": "s8u6k2-d2b.jpg",
+       "alt": "Gölette algler ve büyütülmüş alg hücreleri"
+      }
+     },
+     {
+      "baslik": "Fotosentezin önemi",
+      "metin": "- Besin zincirinin ilk halkasını oluşturur; tüm canlıların besini doğrudan veya dolaylı olarak fotosentezle üretilen besine dayanır.\n- Atmosfere **oksijen** kazandırır; canlılar solunumda bu oksijeni kullanır.\n- Atmosferdeki **karbon dioksiti** azaltarak karbon döngüsünde ve sera etkisinin dengelenmesinde görev alır.\n- Güneşin ışık enerjisini canlıların kullanabileceği kimyasal enerjiye dönüştürür.",
+      "gorsel": {
+       "dosya": "s8u6k2-d2c.jpg",
+       "alt": "Akvaryumda kabarcık çıkaran su bitkisi"
+      }
+     },
+     {
+      "baslik": "Yapay ışıkta da olur",
+      "metin": "Fotosentez için gerekli olan şey Güneş'in kendisi değil **yeterli şiddette ve uygun renkte ışıktır.** Bu nedenle ampul, LED veya floresan lambanın ışığı altında da bitkiler fotosentez yapabilir. Seralarda ve ev içi bitki yetiştirmede bu yüzden yapay ışık kullanılır. Üreticilerin fotosentezi yalnızca \"gündüz ve Güneş altında\" yaptığı düşüncesi bir yanılgıdır.",
+      "gorsel": {
+       "dosya": "s8u6k2-d2d.jpg",
+       "alt": "Serada LED ışık altında yetişen marullar"
+      }
+     },
+     {
+      "baslik": "Fotosentez hızını etkileyen faktörler",
+      "metin": "- **Işık rengi:** Klorofil kırmızı ve mor/mavi ışığı en çok soğurur; yeşil ışığı büyük oranda yansıttığı için fotosentez hızı yeşil ışıkta **en düşüktür.**\n- **Işık şiddeti:** Arttıkça hız belirli bir değere kadar artar; sonra diğer faktörler sınırlayınca sabit kalır.\n- **Karbon dioksit miktarı:** Belli bir düzeye kadar hızı artırır, sonra sabitler.\n- **Su miktarı:** Su yetersizse hız düşer.\n- **Sıcaklık:** Her bitki için en uygun bir sıcaklık aralığı vardır (çoğu bitki için 25-30 °C civarı). Sıcaklık çok düşerse tepkimeler yavaşlar, çok yükselirse (yaklaşık 40-50 °C üstü) enzimler bozulur ve hız hızla düşer.",
+      "gorsel": {
+       "dosya": "s8u6k2-d3a.jpg",
+       "alt": "Az, orta ve çok ışık alan üç bitki"
+      }
+     },
+     {
+      "baslik": "Deney tasarımı ve grafik yorumu",
+      "metin": "Fotosentez hızı; kabarcık sayısı, üretilen oksijen miktarı veya bitkinin kütle artışıyla ölçülebilir (bağımlı değişken). Test edilen faktör bağımsız değişkendir; ışık, sıcaklık, bitki türü ve miktarı gibi diğerleri **kontrol edilen değişkenler** olarak sabit tutulmalıdır.\n\nGrafiklerde \"hızın artıp sonra yatay seyretmesi\" ışık şiddeti, CO2 ve su için; \"önce artıp sonra hızla düşmesi\" ise sıcaklık için tipiktir."
+     },
+     {
+      "baslik": "Yaprak yapısı ve gözenek",
+      "metin": "Bitkiler gaz alışverişini yaprak yüzeyindeki gözeneklerden yapar; karbondioksit girer, oksijen çıkar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u6k2-F1.jpg",
+       "alt": "Yaprak yapısı ve gözenek"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u6k3",
+    "baslik": "Solunum",
+    "kodlar": [
+     "F.8.6.2.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Solunum nedir? Nefes almakla aynı mıdır?",
+      "metin": "Canlılar yaşamsal faaliyetleri (büyüme, hareket, üreme, vücut ısısını koruma) için enerjiye ihtiyaç duyar. **Hücresel solunum**, besinlerin (glikozun) hücrede parçalanarak enerji elde edilmesidir; enerji **ATP** adlı molekülde ve ısı olarak açığa çıkar.\n\nNefes alıp verme ise oksijenin hücrelere ulaşmasını ve karbon dioksitin uzaklaştırılmasını sağlayan **gaz alışverişidir.** Nefes almak hücresel solunumun gerçekleşmesine yardım eder ama onun kendisi değildir.",
+      "gorsel": {
+       "dosya": "s8u6k3-d3d.jpg",
+       "alt": "Soğuk havada nefesi buhar olarak görünen koşucu"
+      }
+     },
+     {
+      "baslik": "Oksijenli solunum",
+      "metin": "Besinin **oksijen kullanılarak** parçalanmasıdır. Hücrede **mitokondri** organelinde gerçekleşir ve çok miktarda enerji açığa çıkarır.\n- **Girenler:** besin (glikoz) + oksijen\n- **Çıkanlar:** karbon dioksit + su + çok miktarda enerji (ATP ve ısı)\n\nİnsanlar, hayvanlar, bitkiler ve birçok canlı bu yolla enerji elde eder. Sözel olarak bakıldığında fotosentezin ters yönlü gibi görünür; ancak ikisi farklı organellerde, farklı koşullarda gerçekleşen ayrı olaylardır.",
+      "gorsel": {
+       "dosya": "s8u6k3-oz11.svg",
+       "alt": "Oksijenli solunum şemasında glikoz ve oksijenin mitokondriye girip karbon dioksit, su, ATP ve ısıya dönüştüğü gösterilmektedir. Solda giren maddeler, ortada kıvrımlı iç zarlı mitokondri ve sağda çıkan ürünler yer alır."
+      }
+     },
+     {
+      "baslik": "Oksijensiz solunum (fermantasyon)",
+      "metin": "Besin, oksijen kullanılmadan **sitoplazmada** kısmen parçalanır; açığa çıkan enerji oksijenli solunuma göre **çok daha azdır.** İki tür örnek vardır:\n- **Laktik asit fermantasyonu:** Ağır egzersizde oksijen yetersiz kalan çizgili kaslarda ve yoğurt/turşu bakterilerinde olur. Ürün laktik asittir; **karbon dioksit çıkmaz.** Kasta biriken laktik asit yorgunluk ve kas ağrısına yol açar.\n- **Etil alkol fermantasyonu:** Maya mantarlarında olur (ekmek hamuru, bira, şarap mayalanması). Ürünler etil alkol ve **karbon dioksittir;** hamurun kabarması bu gazdandır.",
+      "gorsel": {
+       "dosya": "s8u6k3-d3c.jpg",
+       "alt": "Mayayla kabarmış hamur: oksijensiz solunum"
+      }
+     },
+     {
+      "baslik": "Bitkiler de solunum yapar",
+      "metin": "Bitkiler gece de gündüz de **kesintisiz** solunum yapar. Gündüz ışık olduğundan fotosentez de yapılır. Fotosentez hızı solunum hızından büyük olduğu için bitki ortama net olarak oksijen verir. Gece ışık olmadığı için fotosentez durur, yalnızca solunum olur; bitki oksijen alır, karbon dioksit verir. Bu yüzden \"bitkiler gündüz fotosentez, gece solunum yapar\" ifadesi yanlıştır; solunum her zaman, fotosentez ise yalnızca ışık varken yapılır.",
+      "gorsel": {
+       "dosya": "s8u6k3-oz12.svg",
+       "alt": "Bitkilerde gündüz ve gece solunum durumunu karşılaştıran şema gösterilmektedir. Gündüz güneş altında fotosentez ve solunum birlikte gerçekleşirken gece ay altında yalnızca solunum yapıldığı belirtilmiştir."
+      }
+     },
+     {
+      "baslik": "Solunumun önemi",
+      "metin": "- Canlıya yaşamsal faaliyetler için gerekli enerjiyi sağlar.\n- Vücut sıcaklığının korunmasına katkıda bulunur (ısı açığa çıkar).\n- Hayvanlar ve bitkiler dâhil hemen her canlıda, hücrelerde sürekli gerçekleşir.\n- Oksijen kullanmayan canlılar da oksijensiz solunum ile sınırlı enerji elde eder.\n- Fotosentezle üretilen besin, solunumla enerjiye dönüştürülür; böylece ışık enerjisi canlılara ulaşmış olur.",
+      "gorsel": {
+       "dosya": "s8u6k3-d3b.jpg",
+       "alt": "Parkta koşan sporcu"
+      }
+     },
+     {
+      "baslik": "Fotosentez ve solunum karşılaştırması",
+      "metin": "- **Fotosentez:** yalnızca üreticilerde, ışık varken; CO2 ve su girer, besin ve O2 çıkar; enerji depolanır.\n- **Solunum:** tüm canlılarda, sürekli; besin ve (oksijenli ise) O2 girer; CO2 ve su (ve enerji) çıkar; enerji açığa çıkar.\n- Atmosferdeki oksijen ve karbon dioksit dengesi bu iki olayın birlikte işlemesiyle korunur.",
+      "gorsel": {
+       "dosya": "s8u6k3-f8a.jpg",
+       "alt": "Yaprak karbon dioksit ve su alır, oksijen verir"
+      }
+     },
+     {
+      "baslik": "Kaslarda oksijensiz solunum",
+      "metin": "Ağır egzersizde kaslara yeterli oksijen gitmezse oksijensiz solunum yapılır ve kaslarda yorgunluk hissedilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u6k3-F1.jpg",
+       "alt": "Kaslarda oksijensiz solunum"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u6k4",
+    "baslik": "Madde Döngüleri ve Çevre Sorunları",
+    "kodlar": [
+     "F.8.6.3.1",
+     "F.8.6.3.2",
+     "F.8.6.3.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Madde döngüsü neden vardır?",
+      "metin": "Dünya'ya dışarıdan çok az madde girer; canlıların kullandığı su, karbon, oksijen ve azot gibi maddelerin miktarı sınırlıdır. Bu maddeler **canlı ve cansız çevre** (atmosfer, hidrosfer, litosfer, canlılar) arasında sürekli dolaşarak yeniden kullanılır. Buna **madde döngüsü** denir. Madde yok olmaz, yalnızca bir yerden başka bir yere veya bir biçimden başka bir biçime geçer. Döngüler olmasaydı gerekli maddeler tükenir ve yaşam sona ererdi.",
+      "gorsel": {
+       "dosya": "s8u6k4-d4c.jpg",
+       "alt": "Toprakta çürüyen yapraklar"
+      }
+     },
+     {
+      "baslik": "Su döngüsü",
+      "metin": "Denizler, göller ve nehirlerden **buharlaşan**, bitkilerden **terleme** ile ve canlıların **solunumu** ile atmosfere karışan su buharı yükselip soğuyarak **yoğuşur,** bulutları oluşturur. Su; yağmur, kar, dolu gibi **yağış** olarak yeryüzüne döner. Yağışın bir kısmı yer altına sızarak yer altı sularını oluşturur, bir kısmı akarak nehirlerle denizlere ulaşır. Böylece döngü tekrar eder. Su döngüsünün itici gücü Güneş'tir.",
+      "gorsel": {
+       "dosya": "s8u6k4-d4a.jpg",
+       "alt": "Su döngüsü: buharlaşma ve yağış"
+      }
+     },
+     {
+      "baslik": "Karbon ve oksijen döngüsü",
+      "metin": "Atmosferdeki **karbon dioksit (CO2)** üreticiler tarafından **fotosentezle** alınır; besinin yapısına karbon olarak katılır ve besin zinciriyle tüketicilere, oradan ayrıştırıcılara geçer. Canlılar **solunumla,** ölü canlılar **ayrışmayla,** fosil yakıtlar ve ormanlar **yanarak** karbon dioksiti tekrar atmosfere verir. Oksijen ise fotosentezle atmosfere katılır, solunumla ve yanmayla tüketilir. İki gaz birbirini dengeleyecek biçimde dolaşır. Fosil yakıt kullanımı ve ormanların kesilmesi bu dengeyi bozarak atmosferdeki CO2'yi artırır.",
+      "gorsel": {
+       "dosya": "s8u6k4-d4b.jpg",
+       "alt": "Karbon ve oksijen döngüsü: orman ve fabrika"
+      }
+     },
+     {
+      "baslik": "Azot döngüsü",
+      "metin": "Atmosferin yaklaşık %78'i azot gazıdır; fakat bitkiler ve hayvanlar **serbest azotu doğrudan kullanamaz.** Azot, **yıldırım** ve baklagillerin köklerindeki **azot bağlayıcı bakteriler** aracılığıyla bitkilerin alabileceği bileşiklere dönüşür ve toprağa geçer. Bitkiler azotu kökleriyle toprak suyundan alır; otçullar bitkiyle, etçiller de otçullarla beslenerek azotu alır. Ölü canlıların ve atıkların **ayrıştırıcılar** tarafından parçalanmasıyla azotlu maddeler toprağa döner; bir kısmı bakteriler yoluyla yeniden atmosfere karışır.",
+      "gorsel": {
+       "dosya": "s8u6k4-oz12.svg",
+       "alt": "Atmosferdeki azotun yıldırım ve bakteriler aracılığıyla toprağa bağlanmasını ve ayrıştırıcılarla döngünün tamamlanmasını gösteren şema. Canlılar ve toprak katmanları sade biçimde çizilmiştir."
+      }
+     },
+     {
+      "baslik": "Madde döngülerinin yaşam için önemi",
+      "metin": "- Canlıların ihtiyaç duyduğu maddelerin (su, karbon, azot, mineral) tükenmeden sürekli kullanılmasını sağlar.\n- Besin zincirlerinin sürekliliği için gereklidir; üreticiler bu maddeleri yeniden kullanarak besin üretir.\n- Ayrıştırıcılar olmadan döngü tamamlanamaz; ölü maddeler birikir, mineraller toprağa dönmez.\n- İnsanın döngülere müdahalesi (ormansızlaşma, fosil yakıt yakma, kirletme) dengeyi bozar.",
+      "gorsel": {
+       "dosya": "s8u6k4-f8b.jpg",
+       "alt": "Çürüyen ağaç gövdesi üzerinde mantarlar"
+      }
+     },
+     {
+      "baslik": "Sera etkisi ve küresel iklim değişikliği",
+      "metin": "Atmosferdeki **sera gazları** (karbon dioksit, metan, su buharı, diazot monoksit gibi) Güneş ışınlarıyla ısınan Dünya'dan uzaya yayılan ısının bir bölümünü tutar. Bu **doğal sera etkisi** yaşam için gereklidir: olmasaydı Dünya'nın ortalama sıcaklığı yaklaşık -18 °C olurdu; şimdiki ortalama yaklaşık +15 °C'dir.\n\nSorun, insan etkinlikleriyle sera gazlarının fazlalaşmasıdır. **Nedenler:** fosil yakıtların yakılması, ormanların yok edilmesi, sanayi, hayvancılık ve çöp depolamasından metan salımı. **Olası sonuçlar:** küresel ortalama sıcaklıkta artış, buzulların erimesi, deniz seviyesinin yükselmesi, kuraklık ve seller gibi aşırı hava olayları, tarım ürünlerinde azalma, bazı canlı türlerinin yok olması.",
+      "gorsel": {
+       "dosya": "s8u6k4-oz13.svg",
+       "alt": "Güneş ışınlarının Dünya yüzeyini ısıtmasını ve sera gazlarının ısının bir kısmını tutmasını gösteren şema. Uzaya kaçan ısı ve tutulan ısı oklarla gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Ozon incelmesi sera etkisi değildir",
+      "metin": "Ozon tabakasının incelmesi (ozon deliği), Güneş'ten gelen zararlı mor ötesi (UV) ışınların yere daha çok ulaşmasına yol açar ve cilt hasarı gibi etkiler yapar. Küresel ısınma ise sera gazlarının artmasıyla ilgilidir; iki sorun farklı nedenlere sahiptir.",
+      "gorsel": {
+       "dosya": "s8u6k4-d4d.jpg",
+       "alt": "Atmosferdeki ozon tabakası ve Güneş ışınları"
+      }
+     },
+     {
+      "baslik": "Ne yapılabilir? Kyoto Protokolü ve ekolojik ayak izi",
+      "metin": "Dünya ülkeleri sera gazı salımını azaltmak için ortak çalışmalar yürütür. **Kyoto Protokolü** (1997) bunlardan biridir ve ülkelerin sera gazı salımını sınırlamasını hedefler. **Ekolojik ayak izi,** bir kişinin ya da toplumun tükettiği kaynakları sağlamak ve ürettiği atıkları emmek için gereken doğal alanı ifade eder; ayak izi küçüldükçe doğaya verilen yük azalır. Bireysel olarak toplu taşıma kullanmak, tasarruf etmek, geri dönüşüm yapmak, ağaç dikmek ve yenilenebilir enerjiyi desteklemek ayak izini azaltır.",
+      "gorsel": {
+       "dosya": "s8u6k4-d5c.jpg",
+       "alt": "Bisiklet yolunda bisikletliler"
+      }
+     },
+     {
+      "baslik": "Hava kirliliği ve asit yağmuru",
+      "metin": "Bacalardan çıkan gazlar sudaki damlalarla birleşerek asit yağmurlarına yol açar; ormanlara ve yapılara zarar verir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u6k4-F1.jpg",
+       "alt": "Hava kirliliği ve asit yağmuru"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u6k5",
+    "baslik": "Sürdürülebilir Kalkınma",
+    "kodlar": [
+     "F.8.6.4.1",
+     "F.8.6.4.2",
+     "F.8.6.4.3",
+     "F.8.6.4.4",
+     "F.8.6.4.5"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Sürdürülebilir kalkınma nedir?",
+      "metin": "Bugünün ihtiyaçlarını karşılarken **gelecek nesillerin de kendi ihtiyaçlarını karşılama imkânını** ortadan kaldırmayan kalkınma anlayışına sürdürülebilir kalkınma denir. Üç alanı dengede tutmayı amaçlar: **ekonomi, toplum ve çevre.** Üretimi tamamen durdurmak ya da doğayı sınırsızca tüketmek değil, kaynakları akıllı ve verimli kullanmak esastır.",
+      "gorsel": {
+       "dosya": "s8u6k5-d5a.jpg",
+       "alt": "Rüzgâr türbinli yeşil şehir"
+      }
+     },
+     {
+      "baslik": "Doğal kaynaklar ve tasarruf",
+      "metin": "Doğal kaynaklar **yenilenebilir** (güneş, rüzgâr, su döngüsü, ormanlar; doğru yönetilirse) ve **yenilenemez** (kömür, petrol, doğal gaz, madenler) olarak ikiye ayrılır. Yenilenemez kaynaklar çok uzun sürede oluştuğu için tükenebilir; yenilenebilir kaynaklar bile aşırı kullanılırsa (ör. aşırı avlanma, orman kesimi, yer altı suyu çekimi) tükenme noktasına gelir.\n\nTasarruf; ihtiyacı karşılarken **israfı önlemek** demektir. Örnekler: musluğu gereksiz açık bırakmamak, damlama sulama, LED lamba kullanmak, kâğıdın iki yüzünü kullanmak, gıdayı israf etmemek, toplu taşımayı tercih etmek.",
+      "gorsel": {
+       "dosya": "s8u6k5-d5b.jpg",
+       "alt": "Güneş panelli ev ve LED lamba"
+      }
+     },
+     {
+      "baslik": "Tasarruf projesi nasıl tasarlanır?",
+      "metin": "1. **Sorunu belirle:** Hangi kaynak israf ediliyor? (okulda su, ev elektriği, gıda)\n2. **Veri topla:** Tüketimi ölç, kaydet (fatura, sayaç, gözlem).\n3. **Çözüm üret:** Kayıp-kaçağı önleme, verimli cihaz, davranış değişikliği, yağmur suyu kullanımı gibi seçenekleri değerlendir.\n4. **Uygula ve izle:** Önlemden önceki ve sonraki tüketimi karşılaştır.\n5. **Değerlendir ve paylaş:** Sonuçlara göre iyileştir, başkalarına anlat.\nİyi bir projede hedef, ölçülebilir veri ve uygulanabilir adımlar bulunur.",
+      "gorsel": {
+       "dosya": "s8u6k5-d6d.jpg",
+       "alt": "Elektrik sayacını okuyup not alan kişi"
+      }
+     },
+     {
+      "baslik": "Katı atıklar neden ayrı toplanır?",
+      "metin": "Kâğıt, cam, plastik, metal, pil ve organik atıklar **kaynağında ayrı** toplanırsa daha temiz kalır ve geri dönüşüm tesisinde daha verimli işlenir. Karışık ve kirli atıklar çoğu zaman geri dönüştürülemez, düzenli depolamaya gider. Piller ve elektronik atıklar ağır metaller içerdiğinden toprağı ve suyu kirletebilir; bu yüzden **ayrı toplanıp** uygun şekilde işlenmelidir. Organik atıklar kompost ile gübreye dönüştürülebilir. Atık sıralaması: önce **azalt,** sonra **yeniden kullan,** sonra **geri dönüştür,** en son depola.",
+      "gorsel": {
+       "dosya": "s8u6k5-d6a.jpg",
+       "alt": "Atıklarını cam, kâğıt ve plastik kutularına ayıran aile"
+      }
+     },
+     {
+      "baslik": "Geri dönüşüm ve yeniden kullanım",
+      "metin": "**Geri dönüşüm:** Atığın fiziksel veya kimyasal işlemlerle (ezme, eritme, parçalama) yeni bir ham maddeye çevrilip yeni ürünlere dönüştürülmesidir (cam şişenin eritilip yeni şişe yapılması). **Yeniden kullanım:** Ürünün işlenmeden, aynen veya başka amaçla tekrar kullanılmasıdır (salça kutusunun saksı olması, kavanozun baharatlık yapılması).\n\nGeri dönüşüm enerji gerektirir; ancak ham maddeden üretime kıyasla çok daha az enerji harcar (ör. alüminyumda büyük tasarruf).",
+      "gorsel": {
+       "dosya": "s8u6k5-d6b.jpg",
+       "alt": "Plastik şişelerden yapılmış saksılar"
+      }
+     },
+     {
+      "baslik": "Geri dönüşümün katkıları",
+      "metin": "- Doğal kaynaklar (orman, maden, petrol) daha az kullanılır.\n- Enerji tasarrufu sağlanır; sera gazı salımı azalır.\n- Çöp depolama alanları ve çevre kirliliği azalır.\n- **Ekonomiye katkı:** Ham madde ithalatı azalır, yeni iş alanları ve istihdam oluşur, üretim maliyeti düşer.\nAraştırma verileri (atık miktarı, geri dönüşüm oranı, tasarruf miktarı) tablo ve grafiklerle yorumlanarak çözüm önerileri geliştirilir.",
+      "gorsel": {
+       "dosya": "s8u6k5-d6c.jpg",
+       "alt": "Geri dönüşüm tesisinde preslenmiş kâğıt balyaları"
+      }
+     },
+     {
+      "baslik": "Tasarruf edilmezse ne olur?",
+      "metin": "Su, enerji ve gıda gibi kaynaklar israf edilirse gelecekte **su kıtlığı, enerji sıkıntısı, orman ve tarım alanlarının azalması, biyolojik çeşitliliğin kaybı, artan çöp ve kirlilik ve küresel iklim değişikliğinin hızlanması** gibi sorunlarla karşılaşılır. Çözüm önerileri: yenilenebilir enerjiyi yaygınlaştırmak, verimli cihaz ve teknolojileri tercih etmek, kayıp-kaçağı önlemek, geri dönüşümü artırmak, eğitimle bilinç oluşturmak ve gerektiğinde yasal düzenlemeler yapmaktır.",
+      "gorsel": {
+       "dosya": "s8u6k5-d5d.jpg",
+       "alt": "Kurumuş baraj gölü"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s8u7",
+  "sira": 7,
+  "baslik": "Elektrik Yükleri ve Elektrik Enerjisi",
+  "emoji": "⚡",
+  "konular": [
+   {
+    "id": "s8u7k1",
+    "baslik": "Elektrik Yükleri ve Elektriklenme",
+    "kodlar": [
+     "F.8.7.1.1",
+     "F.8.7.1.2",
+     "F.8.7.1.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Atomdaki yükler ve elektriklenme",
+      "metin": "Maddeyi oluşturan atomların çekirdeğinde **pozitif (+) yüklü protonlar,** çekirdeğin etrafında **negatif (-) yüklü elektronlar** bulunur. Bir atomda (ve dolayısıyla bir cisimde) proton ve elektron sayıları eşitse cisim **nötr** olur. Nötr olmak, \"hiç yük yok\" demek değildir; zıt yükler sayıca eşittir ve dışarıya etki yapmaz.\n\n**Elektriklenme,** nötr bir cismin elektron alması veya vermesiyle yük dengesinin bozulmasıdır. Katı cisimlerde yalnızca **elektronlar** hareket edebilir; protonlar çekirdekte sabittir. Elektron alan cisim **negatif,** elektron veren cisim **pozitif** yüklenir. Toplam yük korunur: yük yoktan var olmaz, yok olmaz; yalnızca bir cisimden diğerine geçer.",
+      "gorsel": {
+       "dosya": "s8u7k1-d7a.jpg",
+       "alt": "Kazak çıkarırken saçları kabaran çocuk"
+      }
+     },
+     {
+      "baslik": "Sürtünme ile elektriklenme",
+      "metin": "Birbirine sürtülen iki yalıtkan cisimden biri elektron verirken diğeri alır. İki cisim **zıt cinsten** ve **eşit miktarda** yüklenir.\n- Ebonit (plastik) çubuk - yün kumaş: ebonit (-), yün (+).\n- Cam çubuk - ipek kumaş: cam (+), ipek (-).\nSaçı taramak, balonu kazağa sürtmek, kumaş kazağı çıkarırken çıtırdama duymak bu tür elektriklenmeye örnektir. Elektronu hangi cismin vereceği cisimlerin cinsine bağlıdır ve sorularda genellikle verilir.",
+      "gorsel": {
+       "dosya": "s8u7k1-oz11.svg",
+       "alt": "Yün kumaşa sürtülen ebonit çubuğun şeması gösterilmektedir. Yün kumaştan ebonit çubuğa elektron geçişi ve oluşan zıt cins yükler sade biçimde betimlenmiştir."
+      }
+     },
+     {
+      "baslik": "Dokunma ile elektriklenme",
+      "metin": "Yüklü bir iletken, nötr (ya da farklı yüklü) bir iletkene dokundurulursa yükler iki cisim arasında paylaşılır. Dokunma sonunda **iki cisim de aynı cins** yükle yüklenir (ya da ikisi de nötr olur). Toplam yük korunur. **Özdeş (aynı büyüklükte) iletken küreler** toplam yükü eşit paylaşır.\n\nÖrnek: K = +6 birim, L = -2 birim yüklü özdeş iletken küreler dokundurulup ayrılırsa toplam +4 birim olur; her biri +2 birim yüklü olur.",
+      "gorsel": {
+       "dosya": "s8u7k1-oz2.svg",
+       "alt": "Yalıtkan saplı iki iletken kürenin önce yan yana dokunma durumu ve ayrıldıktan sonraki yük paylaşımı şeması gösterilmektedir. Küreler dokundurulup ayrıldığında toplam yükün eşit paylaşıldığı görülür."
+      }
+     },
+     {
+      "baslik": "Etki ile elektriklenme",
+      "metin": "Yüklü bir cisim nötr bir iletkene **dokunmadan** yaklaştırıldığında, nötr iletkenin içindeki serbest elektronlar itilir ya da çekilir; cismin yüke yakın ucunda zıt cins, uzak ucunda aynı cins yük toplanır. Buna **kutuplanma** denir. Cisim bütün olarak hâlâ nötrdür.\n\nBu sırada iletken **topraklanırsa** (ör. dokunarak), uzak uçtaki fazla yük yere akar. Önce topraklama kaldırılır, sonra yüklü cisim uzaklaştırılırsa iletken, yaklaştırılan cisme **zıt cinste** kalıcı olarak yüklenmiş olur.",
+      "gorsel": {
+       "dosya": "s8u7k1-oz12.svg",
+       "alt": "Negatif yüklü çubuğun nötr iletken küreye yaklaştırılması ve topraklama ile kutuplanma şeması gösterilmektedir. Kürenin yakın ucunda pozitif yükler toplanırken uzak ucundaki elektronlar toprağa akar."
+      }
+     },
+     {
+      "baslik": "Yüklü cisimler birbirini nasıl etkiler?",
+      "metin": "- **Aynı cins** yükler birbirini **iter.**\n- **Zıt cins** yükler birbirini **çeker.**\n- Yüklü bir cisim nötr bir cismi de **etki ile elektrikleyip çeker** (balonun duvara yapışması, kâğıt parçalarının tarağa gitmesi).\n- Bu kuvvetler cisimler birbirine yaklaştıkça **büyür.**\nİtme gözlenirse iki cismin de yüklü ve aynı cins olduğu kesindir. Çekme gözlenirse cisimler zıt cinsten yüklü olabilir ya da biri nötr olabilir.",
+      "gorsel": {
+       "dosya": "s8u7k1-d7c.jpg",
+       "alt": "Asılı iki balon birbirini itiyor"
+      }
+     },
+     {
+      "baslik": "Doğa olayları ve teknolojide elektriklenme",
+      "metin": "**Doğada:** Bulutlardaki su damlacıkları ve buz kristalleri sürtünmeyle yüklenir. Zıt yüklü bulutlar arasında olan yük boşalmasına **şimşek,** bulut ile yer arasında olan boşalmaya **yıldırım** denir. Boşalma sırasında havanın ani ısınmasıyla gök gürültüsü duyulur.\n\n**Teknolojide:** Fotokopi makineleri ve lazer yazıcılar, parmak izi toz yöntemi, otomobil ve beyaz eşyanın elektrostatik boyanması, fabrika bacalarındaki elektrostatik filtreler, güneş panelinin toz temizliği.",
+      "gorsel": {
+       "dosya": "s8u7k1-d7b.jpg",
+       "alt": "Gece şimşek"
+      }
+     },
+     {
+      "baslik": "Etki ile elektriklenme",
+      "metin": "Yüklü cisim yaklaştırıldığında iletkendeki yükler yer değiştirir: yakın tarafta zıt, uzak tarafta aynı yük toplanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u7k1-F1.jpg",
+       "alt": "Etki ile elektriklenme"
+      }
+     },
+     {
+      "baslik": "Elektriklenmenin teknolojide kullanımı",
+      "metin": "Elektriklenme fotokopi makinelerinde, elektrostatik boyamada, baca filtrelerinde ve parmak izi tespitinde kullanılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u7k1-F2.jpg",
+       "alt": "Elektriklenmenin teknolojide kullanımı"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u7k2",
+    "baslik": "Elektrik Yüklü Cisimler ve Topraklama",
+    "kodlar": [
+     "F.8.7.2.1",
+     "F.8.7.2.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Cisimleri yüklerine göre sınıflandırma",
+      "metin": "- **Nötr cisim:** Pozitif ve negatif yük sayıları eşit. \"Yüksüz\" de denir ama içinde yük bulunur; sadece net yük sıfırdır.\n- **Pozitif yüklü cisim:** Proton sayısı elektron sayısından fazla (elektron kaybetmiş).\n- **Negatif yüklü cisim:** Elektron sayısı proton sayısından fazla (elektron almış).\n\nKatı cisimlerde yalnızca elektronlar hareket eder; protonlar çekirdekte sabittir. Örnek: 9 protonlu ve 6 elektronlu bir cisim +3 yüklüdür (elektron kaybetmiştir).",
+      "gorsel": {
+       "dosya": "s8u7k2-d10d.jpg",
+       "alt": "Pozitif, negatif ve nötr yüklü küreler"
+      }
+     },
+     {
+      "baslik": "Yüklü cisimler arasındaki etkileşim",
+      "metin": "- İtme: iki cisim de yüklü ve **aynı cins.** İtme gözleniyorsa bu kesindir.\n- Çekme: cisimler **zıt yüklü** olabilir veya **biri nötr** olabilir (yüklü cisim nötrü etki ile çeker).\n- Hiç etkileşim yoksa: ikisi de nötr olabilir (ya da çok uzak olabilirler).\nK-L-M sorularında bu üç kural birlikte kullanılır: örneğin K-L çekiyor, L-M itiyorsa L ve M kesin yüklü ve aynı cinstir; K ise nötr ya da L'ye zıt yüklü olabilir.",
+      "gorsel": {
+       "dosya": "s8u7k2-f8c.jpg",
+       "alt": "Kumaşla sürtülen tarağın çektiği kâğıt parçaları"
+      }
+     },
+     {
+      "baslik": "Elektroskop",
+      "metin": "Elektroskop, bir cismin **yüklü olup olmadığını** ve yük miktarını (yaprakların açıklığıyla) gösteren araçtır. İletken topuz, gövde ve iletken yapraklardan oluşur; çalışma ilkesine girilmez.\n- **Nötr elektroskopta** yapraklar kapalıdır.\n- Topuza yüklü cisim **dokundurulursa** elektroskop o cisimle aynı cins yüklenir; yapraklar aynı cinsten yüklü olduğu için birbirini iter ve **açılır.** Açılma, cismin yüklü olduğunu gösterir ama **cinsini (+ ya da -) göstermez.**\n- Yüklü cisim topuza **dokundurulmadan yaklaştırılırsa** topuzda zıt cins, yapraklarda aynı cins yük toplanır; yapraklar açılır. Cisim uzaklaşınca yapraklar tekrar kapanır.\n- Önceden bilinen cinste yüklenmiş elektroskopta yaklaştırılan cisim yaprak açıklığını artırıyorsa **aynı cins,** azaltıyorsa **zıt cins** yüklüdür.\n- Yaprak açıklığı yük miktarıyla birlikte artar.",
+      "gorsel": {
+       "dosya": "s8u7k2-oz11.svg",
+       "alt": "İletken topuz, gövde ve açık yapraklardan oluşan elektroskop şeması gösterilmektedir. Yaprakların aynı cins yükle birbirini iterek açıldığı sade bir düz çizimle belirtilmiştir."
+      }
+     },
+     {
+      "baslik": "Yüklü cisimlerin teknolojide kullanımı",
+      "metin": "- **Elektrostatik boyama:** Boya tanecikleri aynı cins yüklenir, birbirini iterek geniş alana yayılır; yüzey zıt cins yüklenerek taneciklerin yüzeye çekilmesi sağlanır. Boyada sis azalır, boya eşit dağılır.\n- **Güneş paneli temizliği:** Panelde biriken tozlarla zıt yüklenen bir levha tozları çekerek temizler.\n- **Baca filtreleri, fotokopi, parmak izi** de yük etkileşimine dayanır.",
+      "gorsel": {
+       "dosya": "s8u7k2-d10c.jpg",
+       "alt": "Elektrostatik boyama: yüklü boya taneleri arabaya yapışır"
+      }
+     },
+     {
+      "baslik": "Topraklama nedir?",
+      "metin": "Yüklü bir cismin, iletken bir tel ile **Dünya'ya (toprağa)** bağlanarak yükünü boşaltmasına **topraklama** denir. Dünya çok büyük bir iletken olduğundan fazla yükü kolayca alır veya verir.\n- **Negatif yüklü** cisim topraklanırsa fazla **elektronlar yere akar.**\n- **Pozitif yüklü** cisim topraklanırsa **yerden cisme elektron akar** ve cisim nötrleşir.\nHer iki durumda cisim nötr olur; yük \"yok olmaz\", Dünya'ya ya da Dünya'dan geçer. Protonlar hareket etmez.",
+      "gorsel": {
+       "dosya": "s8u7k2-oz4.svg",
+       "alt": "Yüklü bir cismin iletken tel ile toprağa bağlanmasını gösteren şema. Elektronların cisim ile toprak arasındaki hareketi oklarla gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Topraklamanın önemi ve uygulamaları",
+      "metin": "Topraklama can ve mal güvenliği için kritiktir.\n- **Yıldırımsavar:** Yüksek yapılarda yıldırım yükünü iletken tel ile toprağa aktarır; bina ve insanları korur.\n- **Elektrikli cihazlar:** Çamaşır makinesi, buzdolabı gibi cihazların gövdesi topraklı prizle bağlanır. Yalıtım bozulup gövdeye akım geçse bile akım yere akar; kişi çarpılmaz.\n- **Akaryakıt tankerleri, uçaklar:** Sürtünmeyle biriken yükü yere aktarır, kıvılcımı önler.\n- **Bilgisayar, laboratuvar cihazları:** Statik yükten zarar görmemesi için topraklanır.\nTopraklama cihazın elektrik tüketimini azaltmaz; koruma amaçlıdır.",
+      "gorsel": {
+       "dosya": "s8u7k2-oz12.svg",
+       "alt": "Elektrikli bir cihazın gövdesinden çıkan iletken hattın toprağa bağlandığı topraklama şeması yer almaktadır. Fazla elektrik yükünün toprak hattı üzerinden toprağa aktarılması gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Elektroskopta aynı ve zıt yük",
+      "metin": "Yüklü elektroskoba aynı yüklü cisim yaklaşırsa yapraklar daha çok açılır; zıt yüklü cisim yaklaşırsa yapraklar kapanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u7k2-F1.jpg",
+       "alt": "Elektroskopta aynı ve zıt yük"
+      }
+     },
+     {
+      "baslik": "Topraklamalı priz ve antistatik",
+      "metin": "Topraklama fazla yükü toprağa ileterek çarpılmayı ve elektronik cihazların zarar görmesini önler.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u7k2-F2.jpg",
+       "alt": "Topraklamalı priz ve antistatik"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u7k3",
+    "baslik": "Elektrik Enerjisinin Dönüşümü",
+    "kodlar": [
+     "F.8.7.3.1",
+     "F.8.7.3.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Enerji dönüşür, yok olmaz",
+      "metin": "Elektrik enerjisi evlerde ve sanayide ısı, ışık, hareket ve ses gibi başka enerji türlerine dönüştürülerek kullanılır. Enerji hiçbir zaman yoktan var olmaz, vardan yok olmaz; yalnızca bir türden başka türe dönüşür (**enerjinin korunumu**). Bir cihazda amaçlanan dönüşümün dışında genellikle ısı gibi istenmeyen dönüşümler de olur; bu bölüm çevreye yayılır.",
+      "gorsel": {
+       "dosya": "s8u7k3-f8d.jpg",
+       "alt": "Prize bağlı lamba, vantilatör ve hoparlör"
+      }
+     },
+     {
+      "baslik": "Elektrik enerjisi → ısı enerjisi",
+      "metin": "İletken bir telden akım geçerken tel ısınır. Isıtıcı tellerin (rezistans) bu özelliğinden yararlanılır: **ütü, elektrikli fırın, su ısıtıcısı, saç kurutma makinesi, elektrikli battaniye, ocak.** Bu cihazlarda asıl amaç ısı üretmektir.",
+      "gorsel": {
+       "dosya": "s8u7k3-d8a.jpg",
+       "alt": "Ütü: elektrik ısıya dönüşür"
+      }
+     },
+     {
+      "baslik": "Elektrik enerjisi → ışık enerjisi",
+      "metin": "- **Akkor lamba:** İnce bir telin (flaman) akımla çok ısınarak ışık yaymasıdır; verdiği enerjinin büyük kısmı ısıya gider, verimi düşüktür.\n- **Floresan ve LED lamba:** Aynı ışığı çok daha az elektrikle verir; verimlidir, tasarrufludur ve daha az ısınır.\nEkran, el feneri ve trafik ışıkları da bu gruba girer.",
+      "gorsel": {
+       "dosya": "s8u7k3-d8b.jpg",
+       "alt": "LED lamba: elektrik ışığa dönüşür"
+      }
+     },
+     {
+      "baslik": "Elektrik enerjisi → hareket enerjisi",
+      "metin": "**Elektrik motorları** elektrik enerjisini hareket enerjisine dönüştürür: vantilatör, çamaşır makinesi, mikser, elektrikli süpürge, asansör, elektrikli araçlar. **Robotlar** da elektrik motorlarıyla hareket eder; robotların hareketi elektrik enerjisinin hareket enerjisine dönüşümüne dayanır.\n\nTersine, **jeneratör** (dinamo) hareket enerjisini elektrik enerjisine dönüştürür (rüzgâr türbini, bisiklet dinamosu, hidroelektrik santral). Motor ve jeneratör aynı şey değildir: biri elektrik harcayıp hareket üretir, diğeri hareket harcayıp elektrik üretir.",
+      "gorsel": {
+       "dosya": "s8u7k3-d8c.jpg",
+       "alt": "Elektrik süpürgesi: elektrik harekete dönüşür"
+      }
+     },
+     {
+      "baslik": "Sigorta ve güvenlik",
+      "metin": "Aşırı akım (aşırı yük veya kısa devre) kabloları ısıtarak yangına yol açabilir. **Sigorta** devreye seri bağlıdır ve akım güvenli sınırı aşınca devreyi keser. Sigorta ekstra enerji veya güç sağlamaz; bir güvenlik elemanıdır. Sigorta, devrenin kabloları ve cihazlarının kapasitesine uygun seçilmelidir; çok büyük bir sigorta devreyi korumaz.\n\nBir prize aynı anda çok sayıda güçlü cihaz bağlamak (ütü, fırın, ısıtıcı) aşırı akım çeker ve sigortanın atmasına neden olabilir.",
+      "gorsel": {
+       "dosya": "s8u7k3-d8d.jpg",
+       "alt": "Otomatik sigorta kutusu"
+      }
+     },
+     {
+      "baslik": "Dönüşüm modeli tasarlama",
+      "metin": "Bir model tasarlamak için: 1) Hangi dönüşümü göstereceğine karar ver (ör. elektrik → hareket). 2) **Önce çizimini yap** ve gerekli malzemeleri listele (pil, motor, ampul, anahtar, iletken tel, tekerlek). 3) Güvenli (düşük gerilimli pil) devre kur. 4) Çalıştır, sonuçları gözle. 5) Enerjinin hangi biçimlere dönüştüğünü ve kaybı değerlendir, tasarımı iyileştir. Şartlar uygunsa üç boyutlu bir modele dönüştürülür.",
+      "gorsel": {
+       "dosya": "s8u7k3-d9d.jpg",
+       "alt": "Dinamolu bisikletle lamba yakan genç"
+      }
+     },
+     {
+      "baslik": "Ampulün yapısı",
+      "metin": "Akkor ampulde ince tel elektrik akımıyla ısınıp ışık verir; enerjinin büyük kısmı ısıya dönüşür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u7k3-F1.jpg",
+       "alt": "Ampulün yapısı"
+      }
+     },
+     {
+      "baslik": "Sigorta",
+      "metin": "Sigorta aşırı akımda devreyi keserek yangın ve cihaz arızasını önler.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u7k3-F2.jpg",
+       "alt": "Sigorta"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s8u7k4",
+    "baslik": "Güç Santralleri ve Elektrik Tasarrufu",
+    "kodlar": [
+     "F.8.7.3.3",
+     "F.8.7.3.4",
+     "F.8.7.3.5",
+     "F.8.7.3.6"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Elektrik santrallerde nasıl üretilir?",
+      "metin": "Güç santrallerinin çoğunda ortak ilke aynıdır: bir enerji kaynağı **türbini döndürür,** türbine bağlı **jeneratör** hareket enerjisini elektrik enerjisine dönüştürür. Santralleri ayıran şey türbini döndüren kaynaktır. Santral enerji yaratmaz; doğal kaynaktaki enerjiyi elektrik enerjisine dönüştürür.",
+      "gorsel": {
+       "dosya": "s8u7k4-oz11.svg",
+       "alt": "Enerji kaynağının türbini döndürdüğünü ve bağlı jeneratörün elektrik ürettiğini gösteren şema. Ortak üretim ilkesi sade bloklar ve oklarla özetlenmiştir."
+      }
+     },
+     {
+      "baslik": "Hidroelektrik santral",
+      "metin": "Baraj gölünde biriken suyun **potansiyel enerjisi,** borulardan düşerken **hareket enerjisine** dönüşür; su türbini döndürür, jeneratör elektrik üretir.\n- **Avantaj:** Yenilenebilir, yakıt maliyeti yok, işletmede sera gazı salmaz, su depolanabilir.\n- **Dezavantaj:** Baraj yapımı pahalıdır, vadiyi sular altında bırakıp yerleşim ve tarım alanlarını, ekosistemi etkiler; kuraklıkta üretim düşer.",
+      "gorsel": {
+       "dosya": "s8u7k4-oz12.svg",
+       "alt": "Baraj gölündeki suyun borudan düşerek türbini döndürdüğünü ve jeneratörle elektrik ürettiğini gösteren hidroelektrik santral şeması. Su seviyesi, boru, türbin ve jeneratör etiketlenmiştir."
+      }
+     },
+     {
+      "baslik": "Termik santral",
+      "metin": "Kömür, doğal gaz veya petrol yakılarak **su ısıtılır,** oluşan yüksek basınçlı buhar türbini döndürür, jeneratör elektrik üretir (kimyasal enerji → ısı → hareket → elektrik).\n- **Avantaj:** Kurulumu görece hızlıdır, sürekli ve istenen zamanda üretim yapılabilir.\n- **Dezavantaj:** Fosil yakıtlar tükenir (yenilenemez), CO2 ve hava kirletici gazlar salar; sera etkisini ve asit yağmurlarını artırır.",
+      "gorsel": {
+       "dosya": "s8u7k4-d9a.jpg",
+       "alt": "Termik santral bacaları"
+      }
+     },
+     {
+      "baslik": "Nükleer santral",
+      "metin": "Uranyum gibi radyoaktif yakıtların atom çekirdeklerinin bölünmesiyle çok büyük ısı açığa çıkar. Bu ısı suyu buharlaştırır; buhar türbini döndürür ve jeneratör elektrik üretir. Yakıt yanmaz, çekirdek tepkimesi kullanılır.\n- **Avantaj:** Az yakıtla çok enerji, işletmede sera gazı yok, sürekli üretim.\n- **Dezavantaj:** Radyoaktif atıkların güvenli depolanması gerekir, kaza riski düşük olsa da sonuçları ağırdır, kurulumu pahalı ve uzundur.",
+      "gorsel": {
+       "dosya": "s8u7k4-d9b.jpg",
+       "alt": "Soğutma kuleli nükleer santral"
+      }
+     },
+     {
+      "baslik": "Rüzgâr, jeotermal ve güneş",
+      "metin": "- **Rüzgâr santrali:** Rüzgârın hareket enerjisi kanatları ve jeneratörü döndürür. Temiz ve yenilenebilirdir; rüzgâra bağımlıdır, sürekli üretim yoktur, gürültü ve kuş göçüne etkisi olabilir.\n- **Jeotermal santral:** Yer altındaki sıcak su ve buhar türbini döndürür. Yenilenebilir ve sürekli üretim yapar; ancak yalnızca uygun jeolojik bölgelerde kurulabilir, yer altı sularına ve gazlara dikkat gerekir.\n- **Güneş (fotovoltaik) santrali:** Güneş panelleri ışık enerjisini doğrudan elektrik enerjisine dönüştürür; yenilenebilir ve sessizdir; gece ve bulutlu havada üretim azalır.",
+      "gorsel": {
+       "dosya": "s8u7k4-d9c.jpg",
+       "alt": "Rüzgâr türbinleri ve güneş panelleri"
+      }
+     },
+     {
+      "baslik": "Elektrik tasarrufunun ekonomik önemi",
+      "metin": "**Aile ekonomisi:** Faturalar küçülür, bütçe rahatlar. **Ülke ekonomisi:** Elektrik üretiminde kullanılan yakıtların önemli bir kısmı ithal edilir; tüketim azaldıkça ithalat ve dışa ödenen para azalır, kaynaklar uzun süre yeter, çevre kirliliği düşer. **Kaçak elektrik kullanımı** (sayaçsız ya da usulsüz kullanım) üretilen elektriğin kayıp gitmesine, maliyetin diğer tüketicilere yansımasına ve ülke ekonomisine zarar verir. Enerji verimliliği için resmî kurumlar ve sivil toplum kuruluşları eğitim, etiketleme ve destek çalışmaları yürütür.",
+      "gorsel": {
+       "dosya": "s8u7k4-d10b.jpg",
+       "alt": "Enerji etiketli buzdolabı"
+      }
+     },
+     {
+      "baslik": "Evde elektrik tasarrufu nasıl yapılır?",
+      "metin": "- Kullanılmayan odanın lambasını ve cihazları kapatmak; **bekleme modundaki** cihazlarda da tüketim olduğunu bilip fişi çekmek.\n- LED/tasarruflu lamba ve **A sınıfı (yüksek enerji sınıfı)** cihaz tercih etmek.\n- Ütüyü biriktirip birlikte yapmak, çamaşır ve bulaşık makinesini dolu çalıştırmak, buzdolabının kapısını gereksiz açık bırakmamak.\n- Isı yalıtımı, termostat; gün ışığından yararlanmak.\nÖlçülebilir hedeflerle (fatura/sayaç karşılaştırması) süreç izlenir.",
+      "gorsel": {
+       "dosya": "s8u7k4-d10a.jpg",
+       "alt": "Prizden şarj aletini çeken el"
+      }
+     },
+     {
+      "baslik": "Enerji verimliliği etiketi",
+      "metin": "Enerji etiketi cihazın ne kadar verimli olduğunu gösterir; A sınıfı cihazlar daha az elektrik harcar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u7k4-F1.jpg",
+       "alt": "Enerji verimliliği etiketi"
+      }
+     },
+     {
+      "baslik": "Yenilenebilir ve yenilenemez kaynaklar",
+      "metin": "Güneş, rüzgâr, su ve jeotermal yenilenebilir; kömür, petrol ve doğal gaz yenilenemez kaynaklardır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s8u7k4-F2.jpg",
+       "alt": "Yenilenebilir ve yenilenemez kaynaklar"
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

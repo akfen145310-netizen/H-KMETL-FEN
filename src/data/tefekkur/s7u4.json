@@ -1,0 +1,86 @@
+{
+  "s7u4k1": {
+    "baslik": "Kırık Görünen Kalem",
+    "hicDusundunMu": "Gözünün önündeki şey olduğu yerde durmuyor olabilir! Bardaktaki kalem kırılmış gibi duruyor; çıkarınca sapasağlam.\n\nIşık havadan suya geçerken hızı değişiyor, yönü bükülüyor. Havuz sığ görünüyor, balık olduğu yerden yukarıda sanılıyor.\n\nGözümüz bazen aldanıyor, ama kanun hiç aldanmıyor. O kanunu kim koydu?",
+    "temsil": {
+      "baslik": "Balıkçı Dede’nin Oltası",
+      "hikaye": "Yusuf dedesiyle dere kenarına gitti. Berrak suyun içinde gümüş renkli bir balık gördü. Ağını tam gördüğü yere daldırdı; boş çıktı. Bir daha denedi, yine ıskaladı.\n\n“Balık beni kandırıyor!” diye söylendi.\n\nDede, “Gördüğün yerin biraz altına bak,” dedi.\n\n“Neden? Gözüm yalan mı söylüyor?”\n\nElif bir bardak suya çubuk daldırdı; çubuk kırılmış gibi göründü. “Göz yalan söylemiyor,” dedi. “Işık sudan havaya çıkarken yön değiştiriyor. Her zaman aynı kurala göre. Kuralı bilen aldanmaz.”\n\nTam o sırada bir balıkçıl kuşu ok gibi daldı ve gagasında balıkla çıktı. Dede güldü: “O hiç okula gitmedi. Balığın gerçek yerini ona kim öğretti?” Yusuf kuşun arkasından uzun uzun baktı.",
+      "ders": "Görünüş ile gerçek farklı olabilir. Hakikati bilen Allah’tır; aklımız O’nun koyduğu kuralı öğrenerek yanılmaz."
+    },
+    "sanat": [
+      { "baslik": "Bak: Ölçülü bükülme", "metin": "Az yoğundan çok yoğuna geçen ışın normale yaklaşır, tersinde uzaklaşır. Kural hiç şaşmaz." },
+      { "baslik": "Bak: Balıkçıl’ın isabeti", "metin": "Avlanan kuş bu bükülmeyi hesaba katar gibi davranır. Her canlıya rızkını alacak hüner verilmiştir." },
+      { "baslik": "Bak: Gökkuşağı damlası", "metin": "Kırılma renkleri ayırır, gökte bir süs belirir. Bir kanundan hem görme hem güzellik çıkar." },
+      { "baslik": "Bak: Gözün camı", "metin": "Gözün saydam tabakaları da ışığı kırarak toplar. Yoksa dünyayı bulanık görürdün." },
+      { "baslik": "Bak: Aldanışın dersi", "metin": "İlk bakışta gördüğün her şey doğru olmayabilir. Düşünmeden hüküm vermemek hikmettir." }
+    ],
+    "birlik": "Bardaktaki kalem de gökkuşağı da gözün de aynı kırılma kanunuyla işler.\n\nAynı kanun, aynı Sahip.",
+    "delil": {
+      "giris": "Işık suya gelince yavaşlayacağını kendisi mi kararlaştırır?",
+      "basamaklar": [
+        "Işığın iradesi yoktur.",
+        "Fakat her ortamda belli hızla gider, belli açıyla bükülür.",
+        "Belirlilik bir ölçüdür.",
+        "Ölçü koyan ilim ve irade sahibidir.",
+        "O, Nûr’un ve gözün Yaratıcısı Allah’tır."
+      ]
+    },
+    "soru": "Bir insan hakkında ilk gördüğüne göre mi karar veriyorsun?"
+  },
+  "s7u4k2": {
+    "baslik": "Işığı Toplayan ve Dağıtan Cam",
+    "hicDusundunMu": "Gözünün içinde kendi ayarını kendi yapan bir mercek var! Kumdan yapılan cam, ortası kalın yapılınca ışığı bir noktada topluyor; kenarı kalın yapılınca dağıtıyor.\n\nBiri büyütüyor, biri küçültüp geniş gösteriyor. Gözünün içinde de ince kenarlı bir mercek hazır duruyor.\n\nSen camı şekillendirmeyi sonradan öğrendin. Gözündeki merceği kim şekillendirdi?",
+    "temsil": {
+      "baslik": "Gözlükçünün Atölyesi",
+      "hikaye": "Gözlükçü amca küçük atölyesinde bir camı günlerce ölçüp zımparaladı. “Bir parça fazla kalın olsa görüntü bulanır, baş döner,” dedi.\n\nElif camı ışığa tuttu; güneş duvarda parlak bir nokta oldu. “Peki gözümüzdeki mercek?” diye sordu.\n\nAmca elindeki camı yavaşça bıraktı. “O başka,” dedi. “Yakındaki yazıya bakınca kalınlaşır, uzaktaki dağa bakınca incelir. Bir anda, sen fark etmeden. Kırk yıllık ustayım, ben öyle bir cam yapamıyorum.”\n\nYusuf penceredeki serçeye baktı; nohut kadar başında iki küçücük göz vardı. “Onda bile var,” dedi.\n\nAmca gözlerini sildi: “Bu işin asıl ustası ben değilim evladım. Ustamızı göremeyiz; ama O’nun yerleştirdiği camla bütün dünyayı görürüz.”",
+      "ders": "Canlı merceğin kusursuz ayarı, görmeyi bilen bir Yaratıcının sanatıdır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Toplayan ışık", "metin": "İnce kenarlı mercek paralel ışınları odakta buluşturur. Dağınıkken zayıf olan, toplanınca güçlenir." },
+      { "baslik": "Bak: Yayan mercek", "metin": "Kalın kenarlı mercek geniş alanı küçülterek gösterir. İki zıt şekil, iki ayrı hizmet." },
+      { "baslik": "Bak: Optik merkez", "metin": "Tam ortadan geçen ışın yolunu bozmaz. İnce bir ölçü her mercekte saklı." },
+      { "baslik": "Bak: Kamera ve göz", "metin": "Fotoğraf makinesi göze benzetilerek yapıldı. Taklit olan bile bu kadar emek isterse aslı kimin?" },
+      { "baslik": "Bak: Güvenli deney", "metin": "Güneş ışığını odaklayıp yakmayız. Bilgi, dikkatle birlikte güzel olur." }
+    ],
+    "birlik": "Gözlükte, büyüteçte, gözde aynı kırılma kuralı.\n\nHepsinin temelindeki kanun tek; koyan tek.",
+    "delil": {
+      "giris": "Mercek yapmak için usta gerekir. Kendini ayarlayan mercek ustasız olur mu?",
+      "basamaklar": [
+        "Hücreler ışığın nasıl kırıldığını bilmez.",
+        "Fakat saydam ve doğru biçimde dizilir.",
+        "Mercek ile ağ tabaka birbirine göre ayarlıdır.",
+        "Birbirine göre ayar, bütünü bilen ister.",
+        "O, gören ve gördüren Allah’tır: Basîr."
+      ]
+    },
+    "soru": "Gözlerin sana en güzel neyi gösteriyor?"
+  },
+  "s7u4k3": {
+    "baslik": "Camdan Gelen Yardım",
+    "hicDusundunMu": "Gözlüksüz bir dünya bazı insanlar için sisli bir rüya gibidir. Büyüteç karıncanın bacaklarını, mikroskop mikropları, teleskop Ay’ın kraterlerini gösteriyor.\n\nMiyop biri gözlük takınca tahta netleşiyor, hipermetrop biri kitabı okuyabiliyor.\n\nBir şeffaf cisim sayesinde görülmeyen âlemler açılıyor. Bu kapı niçin açıldı?",
+    "temsil": {
+      "baslik": "Ninenin İlk Gözlüğü",
+      "hikaye": "Nine uzun zamandır gazetedeki yazıları zor seçiyor, pencereden bakınca ağaçları yeşil bir bulut gibi görüyordu. Sonunda doktora gittiler. Doktor gözlerini ölçtü, ona uygun camı yazdı.\n\nNine gözlüğü taktı, bir an sustu. Sonra Yusuf’un yüzüne eğildi: “Torunumun burnunda çilleri varmış!” Gözleri doldu.\n\nYusuf, “Küçücük bir cam ne büyük iş yaptı,” dedi.\n\nElif, “Camı yapan usta,” dedi, “ama ışığın camda bükülmesini usta icat etmedi. O huy cama verilmiş.”\n\nNine gözlüğünü mendiliyle silerken fısıldadı: “Altmış yıl iki pencerem vardı; kıymetini buğulanınca anladım. Siz beklemeyin.” Yusuf o akşam balkona çıktı. Uzaktaki dağın çizgisine, yıldızlara baktı ve ilk kez gözleri için teşekkür etti.",
+      "ders": "Görmek büyük bir nimettir; onu destekleyen araçlar da Allah’ın verdiği akıl ve madde sayesindedir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Küçük âlem", "metin": "Mikroskop, bir damla suda canlılar gösterir. Gözün görmediği yerde de aynı ince sanat." },
+      { "baslik": "Bak: Uzak âlem", "metin": "Teleskop ve dürbün uzağı yaklaştırır. Küçük ve büyük aynı Sanatkârın." },
+      { "baslik": "Bak: İhtiyaca göre cam", "metin": "Miyoba kalın kenarlı, hipermetropa ince kenarlı. Her derde uygun çare bulunur." },
+      { "baslik": "Bak: Doktora danışmak", "metin": "Gözlük doktorla seçilir. Emaneti bilene emanet etmek akıllıcadır." },
+      { "baslik": "Bak: Güvenlik penceresi", "metin": "Kapı dürbünü dışarıyı gösterir. Tedbir için de mercek hizmet eder." }
+    ],
+    "birlik": "Göze yardım eden mercek, gözle aynı kanunla çalışır.\n\nGözü ve camın huyunu yaratan birdir.",
+    "delil": {
+      "giris": "Aklımız araç yaparken hangi hazır imkânları kullanıyor?",
+      "basamaklar": [
+        "Camın saydamlığı insanın icadı değildir.",
+        "Işığın kırılma kanunu da insanın koyduğu değil.",
+        "İnsan bunları bulup birleştirir.",
+        "Hazırlayan, ihtiyacımızı bilen biridir.",
+        "O, Allah’tır."
+      ]
+    },
+    "soru": "Gözünü hangi güzel şeylere bakarak değerlendirmek istersin?"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "s8u1k1": {
+    "baslik": "Eğik Eksendeki Dört Bahar",
+    "hicDusundunMu": "Dünya birazcık farklı dursaydı baharı hiç tanımayacaktın! Dünya’nın ekseni dik değil, yaklaşık 23 derece 27 dakika eğik. Bu eğiklikle Güneş çevresinde dolanınca yaz, kış, bahar sırayla geliyor.\n\nIşık dik gelince dar alanı çok ısıtıyor, eğik gelince geniş alana yayılıp serin bırakıyor. 21 Haziran, 21 Aralık, ekinokslar hiç şaşmıyor.\n\nDik dursaydı mevsimler olmayacaktı. Bu eğikliği kim, ne için verdi?",
+    "temsil": {
+      "baslik": "Eğik Duran Semaver",
+      "hikaye": "Fen sınıfında Elif masaya bir fener koydu, küreyi dimdik tutup çevresinde dolaştırdı. Kürenin her noktasına ışık yıl boyunca aynı biçimde geliyordu.\n\nYusuf, “Sıkıcı bir dünya,” dedi. “Ne kar tatili var ne yaz tatili. Kiraz da hep aynı ayda mı olacak?”\n\nElif küreyi biraz eğdi ve eğikliği hiç bozmadan yine dolaştırdı. Bu kez bir yanda ışık dik vurdu, öbür yanda yatık kaldı; yaz ve kış yer değiştirmeye başladı.\n\nDolaşmanın ortasında Yusuf’un kolu yoruldu, küre yalpaladı. “Eyvah, mevsimler karıştı!”\n\nÖğretmen güldü: “Sen küçücük bir küreyi bir dakika aynı eğimde tutamadın. Koskoca Dünya hiç yorulmadan, hiç sektirmeden sofrana vaktinde karpuz da portakal da getiriyor.”\n\nYusuf küreyi dikkatle yerine bıraktı ve pencereden tomurcuklanan ağaca baktı.",
+      "ders": "Mevsimlerin ölçülü ve düzenli gelişi, Dünya’yı hikmetle döndüren Allah’ı gösterir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Uzaklık değil, eğim", "metin": "Mevsimi asıl belirleyen uzaklık değil, eksen eğikliği ve dolanmadır. Basit görünen bir açıdan büyük bir rahmet çıkarılmış." },
+      { "baslik": "Bak: Paylaşılan mevsim", "metin": "Kuzey’de yazken Güney’de kıştır. Yeryüzü sofrasında her yarım küreye sırası gelir." },
+      { "baslik": "Bak: Saatinde dönüş", "metin": "24 saatte bir dönüş gece gündüzü getirir: biri dinlenme, biri çalışma için." },
+      { "baslik": "Bak: Ekinoks dengesi", "metin": "21 Mart ve 23 Eylül’de gece gündüz eşitlenir. Terazi her yıl aynı gün dengeyi gösterir." },
+      { "baslik": "Bak: Bahar dirilişi", "metin": "Kış uyuyan toprak baharda canlanır. Her yıl bir haşir provası gibi. O, Muhyî’dir." }
+    ],
+    "birlik": "Güneş, eksen, atmosfer ve tohum aynı takvime uyuyor.\n\nTakvimi yapan birdir.",
+    "delil": {
+      "giris": "Bir okul zil programını müdür hazırlar. Mevsim programını kim hazırladı?",
+      "basamaklar": [
+        "Dünya eğikliğini kendisi seçemez.",
+        "Fakat bu eğiklik canlılara çok yarar sağlar.",
+        "Yıllarca aynı takvim sürüyor.",
+        "Faydalı ve sürekli düzen, ilim ve rahmet ister.",
+        "O, geceyi gündüzü ve mevsimleri döndüren Allah’tır."
+      ]
+    },
+    "soru": "En sevdiğin mevsim sana Rabbinin hangi ikramını hatırlatıyor?"
+  },
+  "s8u1k2": {
+    "baslik": "Göğün Nefesi",
+    "hicDusundunMu": "Başının üstünden tonlarca su sessizce taşınıyor! Havanın yaklaşık %78’i azot, %21’i oksijen. Sıcaklık farkı basınç farkı yapıyor, basınç farkı rüzgâr oluyor. Nem yoğunlaşıp yağmur, kar, dolu oluyor.\n\nYarınki hava değişebiliyor, ama bir bölgenin iklimi uzun yıllar tutarlı.\n\nBu değişkenlik içinde düzeni kim koruyor?",
+    "temsil": {
+      "baslik": "Görünmeyen Sucu",
+      "hikaye": "Bir köyde tarlalar düzenli sulanır ama sucuyu kimse görmezdi. Su denizden alınır, gökte uzun yol giderdi; ihtiyaç duyulan yere sel gibi değil, damla damla serpilirdi.\n\nYusuf, “Belli, rüzgâr taşıyor,” dedi.\n\nElif, “Rüzgâr tarlayı tanımaz,” dedi. “Bulut çiftçiyi bilmez, güneş buğdayın susadığını duymaz. Üçü de kendi işini yapıyor; ama sonuç tam bize yarıyor.”\n\nBir yıl yağmur gecikti. Toprak çatladı, dereler incildi. Köylüler meydanda toplanıp ellerini göğe açtılar; o ana kadar sucuyu unutanlar da geldi.\n\nBirkaç gün sonra ilk iri damlalar tozun üstüne düştü. Dede gözleri yaşararak, “Sucunun sahibi işitti,” dedi. Çocuklar yalınayak dışarı fırlayıp avuçlarını gökyüzüne uzattılar.",
+      "ders": "Hava hareketleri ve yağış, canlılara ulaşan bir rahmettir; Sahibi Allah’tır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Ölçülü karışım", "metin": "Oksijen oranı nefese ve ateşe uygun. Azot onu seyreltir. Karışım ölçüyle hazırlanmış." },
+      { "baslik": "Bak: Rüzgârın görevi", "metin": "Rüzgâr bulut taşır, polen dağıtır, sıcaklığı dengeler. Tek hava, çok hizmet." },
+      { "baslik": "Bak: Damla damla", "metin": "Su tonlarca kütle hâlinde değil, küçük damlalarla iner; toprağı ve yaprağı ezmez. Rahîm olanın inceliği." },
+      { "baslik": "Bak: Kar yorganı", "metin": "Kar toprağı örtüp soğuktan korur, baharda suya döner. Soğuk bile nimet taşır." },
+      { "baslik": "Bak: Ölçen aletler", "metin": "Termometre, barometre, yağış ölçer… Gök ölçülebildiğine göre ölçüyle yaratılmıştır." }
+    ],
+    "birlik": "Denizin buharı, dağın karı, ovanın yağmuru aynı döngünün parçaları.\n\nDöngüyü kuran birdir.",
+    "delil": {
+      "giris": "Binlerce fidanı sulamak için plan gerekir. Kıtaları sulayan plan kimin?",
+      "basamaklar": [
+        "Bulutun ne gözü ne niyeti vardır.",
+        "Fakat su canlıların yaşadığı yerlere taşınır.",
+        "Sıcaklık, basınç ve rüzgâr birlikte çalışır.",
+        "Birlikte çalışma, hepsine hükmedeni gösterir.",
+        "O, yağmuru indiren Allah’tır."
+      ]
+    },
+    "soru": "Bir sonraki yağmurda ne için şükredeceksin? İklimi korumak için ne yapabilirsin?"
+  }
+}

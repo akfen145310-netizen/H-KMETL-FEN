@@ -1,0 +1,2644 @@
+[
+ {
+  "id": "s6u1",
+  "sira": 1,
+  "baslik": "Güneş Sistemi ve Tutulmalar",
+  "emoji": "🪐",
+  "konular": [
+   {
+    "id": "s6u1k1",
+    "baslik": "Güneş Sistemi",
+    "kodlar": [
+     "FB.6.1.1",
+     "FB.6.1.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Güneş sistemi nedir?",
+      "metin": "Güneş sistemi; merkezinde yıldız olan **Güneş**, onun çekim etkisiyle çevresinde dolanan **gezegenler**, gezegenlerin uyduları, cüce gezegenler, asteroitler ve kuyruklu yıldızlardan oluşur.\r\nGüneş sistemindeki kütlenin büyük bölümü Güneş'tedir. Bu yüzden diğer cisimler Güneş'in çevresinde yörünge denilen yollarda dolanır.",
+      "gorsel": {
+       "dosya": "s6u1k1-a1a.jpg",
+       "alt": "Güneş ve çevresinde dolanan gezegenler"
+      }
+     },
+     {
+      "baslik": "Gezegenlerin sırası",
+      "metin": "Güneş'ten uzaklaşma sırasıyla gezegenler şunlardır:\r\n- Merkür\r\n- Venüs\r\n- Dünya\r\n- Mars\r\n- Jüpiter\r\n- Satürn\r\n- Uranüs\r\n- Neptün\r\nGezegenler Güneş'in çevresinde dolanırken kendi eksenleri etrafında da döner. Kendi ışığını yaymazlar; Güneş'ten gelen ışığı yansıttıkları için parlak görünürler.\nMars ile Jüpiter arasında, içinde farklı büyüklükte kaya ve metal parçaları bulunan **asteroit kuşağı** vardır. Çoğu asteroitlerden kopmuş küçük kaya parçalarına **gök taşı** denir. Dünya atmosferine giren gök taşlarına **meteor**, yeryüzüne ulaşanlara **meteorit**, meteoritlerin yeryüzünde açtığı çukurlara **meteor çukuru** denir.",
+      "gorsel": {
+       "dosya": "s6u1k1-oz1.svg",
+       "alt": "Güneş ve çevresindeki yörüngelerde sıralanan sekiz gezegenin şeması. Soldan sağa Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs ve Neptün yer alır."
+      }
+     },
+     {
+      "baslik": "Karasal gezegenler",
+      "metin": "Merkür, Venüs, Dünya ve Mars'a **karasal (kayaç) gezegenler** denir. Bu gezegenlerin ortak özellikleri:\r\n- Yüzeyleri katı ve kayaçlardan oluşur.\r\n- Gaz devlerine göre küçüktürler ve Güneş'e daha yakındırlar.\r\n- Uydu sayıları az ya da hiç yoktur (Merkür ve Venüs'ün uydusu yoktur).\r\n- Halkaları yoktur.\r\nVenüs'ü saran kalın atmosfer ısıyı tuttuğu için bu gezegen Güneş sisteminin en sıcak gezegenidir; Merkür daha yakın olmasına rağmen daha soğuktur.",
+      "gorsel": {
+       "dosya": "s6u1k1-a1b.jpg",
+       "alt": "Karasal gezegenler: Merkür, Venüs, Dünya, Mars"
+      }
+     },
+     {
+      "baslik": "Gaz devleri",
+      "metin": "Jüpiter, Satürn, Uranüs ve Neptün'e **gaz devi gezegenler** denir. Özellikleri:\r\n- Çok büyüktürler; Jüpiter en büyük gezegendir.\r\n- Katı bir yüzeyleri yoktur; büyük bölümü hidrojen ve helyum gazından oluşur.\r\n- Çok sayıda uyduları vardır.\r\n- Güneş'ten uzak oldukları için soğuktur.\r\n- Halkaları vardır; en belirgin halkalar Satürn'dedir.",
+      "gorsel": {
+       "dosya": "s6u1k1-a1c.jpg",
+       "alt": "Gaz devleri: Jüpiter, Satürn, Uranüs, Neptün"
+      }
+     },
+     {
+      "baslik": "Gezegenleri nasıl sınıflandırırız?",
+      "metin": "Sınıflandırma, nesneleri ortak niteliklerine göre gruplamaktır. Gezegenler için kullanılabilecek ölçütler: **yüzey yapısı (katı/gaz), büyüklük, uydu sayısı, halka bulunması, atmosfer, yüzey sıcaklığı, Güneş'e uzaklık**.\r\nÖlçüt değişince gruplar da değişebilir. Örneğin 'uydusu var mı?' ölçütüyle Merkür ve Venüs bir grupta, diğer gezegenler başka grupta yer alır. İyi bir sınıflandırmada her gezegen yalnızca bir gruba girer ve ölçüt açıkça söylenir.",
+      "gorsel": {
+       "dosya": "s6u1k1-a1d.jpg",
+       "alt": "Karasal gezegenleri gaz devlerinden ayıran asteroit kuşağı"
+      }
+     },
+     {
+      "baslik": "Model nedir, nasıl geliştirilir?",
+      "metin": "Model; gözlenemeyen ya da çok büyük/küçük olan bir sistemi anlamak için yapılan küçültülmüş ya da basitleştirilmiş temsildir. Güneş sistemi modelinde gezegenlerin **büyüklükleri** ve **Güneş'e uzaklıkları** ölçekli gösterilmeye çalışılır.\r\nBu yüzden sınıfta hem büyüklük hem uzaklığı aynı ölçekle göstermek zordur, modelin sınırlılıkları belirtilmelidir.",
+      "gorsel": {
+       "dosya": "s6u1k1-oz5.svg",
+       "alt": "Ölçekli büyüklük karşılaştırmasında sol tarafta kenarı görünen dev Güneş (~1 m çap), ortada küçük Dünya (1 cm) ve sağda Jüpiter (~11 cm) gösterilmiştir; altta aynı ölçekle Güneş–Dünya uzaklığının yaklaşık 120 m olduğu belirtilmiştir."
+      }
+     },
+     {
+      "baslik": "Bilimsel modeller yeni kanıtlarla değişir",
+      "metin": "Eskiden Dünya'nın evrenin merkezinde olduğu düşünülüyordu. Yeni gözlem ve kanıtlar ortaya çıktıkça bu model değişti ve Güneş merkezli model kabul edildi.\r\n2006'da Plüton, belirlenen ölçütlere göre gezegen yerine **cüce gezegen** olarak sınıflandırıldı. Bu, bilimsel bilginin yeni veri ve ölçütlerle güncellenebildiğini gösterir. Bir modeli kanıtlarla yenilemek, modelin başarısızlığı değil bilimin işleyişidir."
+     },
+     {
+      "baslik": "Gezegenlerin Güneş'e uzaklık sırası",
+      "metin": "Güneş'e en yakın gezegen Merkür, en uzak gezegen Neptün'dür. İlk dördü karasal, son dördü gaz devi gezegendir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k1-F1.jpg",
+       "alt": "Gezegenlerin Güneş'e uzaklık sırası"
+      }
+     },
+     {
+      "baslik": "Halkalı gezegen",
+      "metin": "Gaz devi gezegenlerin halkaları vardır; en belirgin halkalar Satürn'dedir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k1-F2.jpg",
+       "alt": "Halkalı gezegen"
+      }
+     },
+     {
+      "baslik": "Asteroit kuşağı",
+      "metin": "Asteroit kuşağı Mars ile Jüpiter arasında bulunur ve karasal gezegenleri gaz devlerinden ayırır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k1-F3.jpg",
+       "alt": "Asteroit kuşağı"
+      }
+     },
+     {
+      "baslik": "Güneş Sistemi ve Asteroit Kuşağı",
+      "metin": "Güneş sistemindeki ilk dört gezegen karasal, son dört gezegen gazsal yapıdadır. Asteroit kuşağı Mars ile Jüpiter yörüngeleri arasında yer alır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k1-K1.jpg",
+       "alt": "Güneş Sistemi ve Asteroit Kuşağı"
+      }
+     },
+     {
+      "baslik": "Gök Taşı, Meteor ve Meteorit",
+      "metin": "Asteroit parçalarına gök taşı, atmosfere girip ışık izi oluşturanlara meteor denir. Yeryüzüne ulaşabilen parçalara ise meteorit adı verilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k1-K2.jpg",
+       "alt": "Gök Taşı, Meteor ve Meteorit"
+      }
+     },
+     {
+      "baslik": "Gezegenlerin büyüklük sıralaması",
+      "metin": "Gezegenler büyükten küçüğe Jüpiter, Satürn, Uranüs, Neptün, Dünya, Venüs, Mars, Merkür sırasındadır. Gaz devleri karasal gezegenlerden çok daha büyüktür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k1-F213.jpg",
+       "alt": "Gezegenlerin büyüklük sıralaması"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u1k2",
+    "baslik": "Güneş ve Ay Tutulmaları",
+    "kodlar": [
+     "FB.6.1.3",
+     "FB.6.1.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Dünya, Ay ve Güneş birlikte hareket eder",
+      "metin": "Dünya Güneş'in, Ay ise Dünya'nın çevresinde dolanır. Ay'ın Dünya çevresindeki bir turu yaklaşık 27-29 gün sürer. Ay kendi ışığını yaymaz; Güneş ışığını yansıtır. Ay'ın görünen aydınlık kısmı bu dolanma sırasında değişir ve **Ay'ın evreleri** oluşur (yeni ay, ilk dördün, dolunay, son dördün gibi)."
+     },
+     {
+      "baslik": "Gölge nedir?",
+      "metin": "Işık maddelerden geçemezse arkasında karanlık bir bölge oluşur; buna **gölge** denir. Tutulmalar da birer gölge olayıdır: Güneş ışığının önüne Ay ya da Dünya girdiğinde gölge oluşur.",
+      "gorsel": {
+       "dosya": "s6u1k2-a2a.jpg",
+       "alt": "Fener ışığının önündeki topun arkasında oluşan gölge"
+      }
+     },
+     {
+      "baslik": "Güneş tutulması",
+      "metin": "**Ay, Güneş ile Dünya arasına girip üçü aynı doğrultuya geldiğinde** Ay'ın gölgesi Dünya'nın bir bölgesine düşer ve Güneş tutulması olur. Bu olay **yeni ay** evresinde gerçekleşir ve **gündüz** görülür.\nGüneş tutulması yalnız gölgenin düştüğü dar bir bölgeden gözlemlenir; Dünya'nın her yerinden aynı anda görülmez.",
+      "gorsel": {
+       "dosya": "s6u1k2-g3a.jpg",
+       "alt": "Güneş tutulması: Ay, Güneş ile Dünya arasına girer ve gölgesi Dünya'da küçük bir alana düşer (ölçeksiz)"
+      }
+     },
+     {
+      "baslik": "Ay tutulması",
+      "metin": "**Dünya, Güneş ile Ay arasına girip üçü aynı doğrultuya geldiğinde** Dünya'nın gölgesi Ay'ın üzerine düşer ve Ay tutulması olur. Bu olay **dolunay** evresinde olur ve Ay'ın gökyüzünde bulunduğu **gece yarıküresinin tamamından** görülür.\nGölgede kalan Ay bir süre parlak görünmez. Ay tutulması, Güneş tutulmasından daha uzun sürer ve daha geniş bir alandan gözlemlenir.",
+      "gorsel": {
+       "dosya": "s6u1k2-a2b.jpg",
+       "alt": "Ay tutulmasında kızıl görünen Ay"
+      }
+     },
+     {
+      "baslik": "Her ay neden tutulma olmaz?",
+      "metin": "Ay her ay yeni ay ve dolunay evresinden geçer ama her seferinde tutulma olmaz. Çünkü Ay'ın Dünya çevresindeki yörüngesi, Dünya'nın Güneş çevresindeki yörüngesiyle aynı düzlemde değildir. Çoğu zaman Ay, Güneş-Dünya doğrusunun biraz üstünden ya da altından geçer ve gölgeler ıskalar. Üçü ancak belirli zamanlarda tam hizaya gelir."
+     },
+     {
+      "baslik": "Güvenli gözlem",
+      "metin": "**Güneş tutulması sırasında Güneş'e çıplak gözle, güneş gözlüğüyle, teleskop ya da dürbünle bakılmaz;** göz zarı kalıcı olarak zarar görebilir. Gözlem için tutulma gözlüğü (uygun filtreli), iğne deliği düzeneği veya Güneş'in görüntüsünü perdeye düşüren dolaylı yöntemler kullanılır.\r\nAy tutulması ise Ay yalnızca yansıtılmış ışık gönderdiği için çıplak gözle güvenle izlenebilir.",
+      "gorsel": {
+       "dosya": "s6u1k2-a2c.jpg",
+       "alt": "Tutulma gözlüğüyle güvenli gözlem"
+      }
+     },
+     {
+      "baslik": "Tutulmayı modelleyelim",
+      "metin": "Bir el feneri (Güneş), bir top (Ay) ve bir küre ya da büyük top (Dünya) ile model yapılabilir. Top, fener ile küre arasındayken kürenin üzerinde gölge görülür (Güneş tutulması modeli). Küre, fener ile top arasındayken topun gölgeye girmesi (Ay tutulması modeli) izlenir.\r\nModelde boyutlar ve uzaklıklar gerçekle aynı oranda değildir; bu, modelin sınırlılığıdır. Model yeni gözlemlerle (örneğin tutulma süresi, gölgenin büyüklüğü) geliştirilebilir.",
+      "gorsel": {
+       "dosya": "s6u1k2-a2d.jpg",
+       "alt": "Lamba, top ve küreyle tutulma modeli kuran öğrenciler"
+      }
+     },
+     {
+      "baslik": "Güneş tutulması dizilişi",
+      "metin": "Güneş tutulmasında Ay, Güneş ile Dünya arasına girer ve gölgesi Dünya'ya düşer. Yalnız yeni ay evresinde olabilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k2-F1.jpg",
+       "alt": "Güneş tutulması dizilişi"
+      }
+     },
+     {
+      "baslik": "Ay tutulması dizilişi",
+      "metin": "Ay tutulmasında Dünya, Güneş ile Ay arasına girer ve Ay, Dünya'nın gölgesinde kalır. Yalnız dolunay evresinde olabilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k2-F2.jpg",
+       "alt": "Ay tutulması dizilişi"
+      }
+     },
+     {
+      "baslik": "Tam ve parçalı Güneş tutulması",
+      "metin": "Ay'ın tam gölgesinde kalan yerlerde tam, yarı gölgesinde kalan yerlerde parçalı Güneş tutulması gözlenir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k2-F3.jpg",
+       "alt": "Tam ve parçalı Güneş tutulması"
+      }
+     },
+     {
+      "baslik": "Güneş Tutulması Konumu",
+      "metin": "Güneş tutulmasında Ay, Güneş ile Dünya arasına girer ve yeni ay evresindedir. Ayın gölgesi Dünya üzerinde dar bir alana düşer ve olay gündüz yaşanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k2-K1.jpg",
+       "alt": "Güneş Tutulması Konumu"
+      }
+     },
+     {
+      "baslik": "Ay Tutulması ve Top Modeli",
+      "metin": "Ay tutulmasında Dünya, Güneş ile Ay arasına girer ve Ay dolunay evresindedir. Ay tamamen Dünyanın gölgesinde kaldığı için gece olan geniş bir alandan izlenebilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k2-K2.jpg",
+       "alt": "Ay Tutulması ve Top Modeli"
+      }
+     },
+     {
+      "baslik": "Ay yörüngesinin eğikliği",
+      "metin": "Ay'ın yörüngesi eğik olduğu için her yeni ayda ve dolunayda tutulma olmaz; Güneş-Dünya-Ay yalnız Ay yörünge düzlemini keserken aynı doğrultuya gelirse tutulma gerçekleşir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u1k2-F29.jpg",
+       "alt": "Ay yörüngesinin eğikliği"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s6u2",
+  "sira": 2,
+  "baslik": "Kuvvetin Etkisinde Hareket",
+  "emoji": "🚀",
+  "konular": [
+   {
+    "id": "s6u2k1",
+    "baslik": "Bileşke Kuvvet",
+    "kodlar": [
+     "FB.6.2.1",
+     "FB.6.2.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Kuvvet nedir?",
+      "metin": "Kuvvet; bir cismi hareket ettirebilen, durdurabilen, hızını ya da yönünü değiştirebilen veya şeklini bozabilen etkidir. Kuvvetin birimi **Newton (N)**'dur ve **dinamometre** ile ölçülür.\nKuvvetin dört özelliği vardır: **uygulama noktası, doğrultu, yön ve büyüklük**. Bu yüzden kuvvet bir okla çizilir; okun başladığı yer uygulama noktasını, uzunluğu büyüklüğü, doğrultusu ve ucu yönü gösterir.",
+      "gorsel": {
+       "dosya": "s6u2k1-a3a.jpg",
+       "alt": "Topa vuran ayak: kuvvet hareketi değiştirir"
+      }
+     },
+     {
+      "baslik": "Bileşke kuvvet",
+      "metin": "Bir cisme aynı anda birden fazla kuvvet etki edebilir. Bu kuvvetlerin cisim üzerinde oluşturduğu toplam etkiye eşdeğer tek kuvvete **bileşke (net) kuvvet** denir.\r\nBileşke kuvvet, cismin hareketinin nasıl değişeceğini belirler.",
+      "gorsel": {
+       "dosya": "s6u2k1-g3b.jpg",
+       "alt": "Aynı yönde iten iki kuvvetin bileşkesi tek ve daha büyük bir kuvvettir"
+      }
+     },
+     {
+      "baslik": "Aynı doğrultudaki kuvvetlerin bileşkesi",
+      "metin": "- **Aynı yönlü kuvvetler:** Büyüklükler toplanır, yön aynı kalır. Örnek: sağa 30 N ve sağa 20 N = **50 N sağa**.\r\n- **Zıt yönlü kuvvetler:** Büyük kuvvetten küçük kuvvet çıkarılır, yön büyük kuvvetin yönündedir. Örnek: sağa 30 N ve sola 20 N = **10 N sağa**.\r\n- Eşit büyüklükte zıt yönlü kuvvetlerin bileşkesi **sıfırdır**.\r\nÜç ya da daha fazla kuvvet varsa aynı yöndekiler toplanır, sonra zıt yöndeki toplam çıkarılır.",
+      "gorsel": {
+       "dosya": "s6u2k1-ayniyon.jpg",
+       "alt": "İki çocuk sandığı aynı yönde itiyor; iki kuvvet okunun toplamı kadar uzun bileşke kuvvet oku."
+      }
+     },
+     {
+      "baslik": "Dengelenmiş kuvvetler",
+      "metin": "Bir cisme etki eden kuvvetlerin bileşkesi sıfırsa kuvvetler **dengelenmiştir**. Bu durumda cismin hareket durumu değişmez:\r\n- Cisim duruyorsa durmaya devam eder (masadaki kitap).\r\n- Cisim hareket ediyorsa sabit hızla hareketine devam eder (düz yolda sabit hızla giden araç).\r\nDengelenmiş kuvvetler cismi durdurmaz; yalnızca hareket durumunu korur.\nBir cisme etki eden bileşke kuvveti sıfır yapan kuvvete **dengeleyici kuvvet** denir. Dengeleyici kuvvet, bileşke kuvvetle aynı büyüklükte ve aynı doğrultuda ama zıt yöndedir.",
+      "gorsel": {
+       "dosya": "s6u2k1-denge.jpg",
+       "alt": "Halat çekmede iki takım eşit kuvvet uyguluyor; oklar eşit, bileşke sıfır."
+      }
+     },
+     {
+      "baslik": "Dengelenmemiş kuvvetler",
+      "metin": "Bileşke kuvvet sıfırdan farklıysa kuvvetler **dengelenmemiştir**. Bu durumda cismin hareket durumu değişir:\r\n- Bileşke kuvvet hareket yönündeyse cisim **hızlanır**.\r\n- Bileşke kuvvet harekete zıt yöndeyse cisim **yavaşlar** ve durabilir.\r\n- Bileşke kuvvet yönü değiştirirse cisim **yön değiştirir**.\r\nDengelenmemiş kuvvet ne kadar büyükse hareket durumundaki değişim o kadar belirgindir.",
+      "gorsel": {
+       "dosya": "s6u2k1-zit.jpg",
+       "alt": "Halat çekmede sağdaki takımın kuvveti daha büyük; bileşke büyük kuvvetin yönünde."
+      }
+     },
+     {
+      "baslik": "Deney yaparken: değişkenleri belirleme",
+      "metin": "Kuvvet-hareket deneyinde **bağımsız değişken** (değiştirdiğimiz) kuvvet büyüklüğüdür; **bağımlı değişken** (ölçtüğümüz) cismin hızı ya da aldığı yoldur. Diğer her şey (cismin kütlesi, yüzey türü, mesafe) **sabit tutulur**. Ölçümler tabloya yazılır ve veri yorumlanır: kuvvet dengeli mi, hız arttı mı, azaldı mı, değişmedi mi?",
+      "gorsel": {
+       "dosya": "s6u2k1-g2d.jpg",
+       "alt": "Aynı iki arabadan daha güçlü itilen daha çok hızlanır"
+      }
+     },
+     {
+      "baslik": "Zıt yönlü kuvvetler",
+      "metin": "Zıt yönlü kuvvetlerin bileşkesi büyük kuvvet yönündedir; cisim büyük kuvvetin yönünde hareket eder.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k1-F1.jpg",
+       "alt": "Zıt yönlü kuvvetler"
+      }
+     },
+     {
+      "baslik": "Dengelenmiş kuvvetler",
+      "metin": "Eşit büyüklükte ve zıt yönlü kuvvetler dengelenmiş kuvvetlerdir; bileşke sıfırdır ve duran cisim hareket etmez.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k1-F2.jpg",
+       "alt": "Dengelenmiş kuvvetler"
+      }
+     },
+     {
+      "baslik": "Masadaki kitap",
+      "metin": "Masada duran kitaba etki eden kuvvetler dengelenmiştir; bu yüzden kitap hareketsiz kalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k1-F3.jpg",
+       "alt": "Masadaki kitap"
+      }
+     },
+     {
+      "baslik": "Paraşütle sabit iniş",
+      "metin": "Kuvvetler dengelendiğinde hareket eden cisim sabit süratle hareketine devam eder.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k1-F4.jpg",
+       "alt": "Paraşütle sabit iniş"
+      }
+     },
+     {
+      "baslik": "Aynı ve Zıt Yönlü Kuvvetler",
+      "metin": "Aynı doğrultuda zıt yönlü kuvvetlerde bileşke kuvvet, büyük kuvvetten küçük kuvvetin çıkarılmasıyla bulunur. Cisim net kuvvetin yönünde hareket eder.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k1-K1.jpg",
+       "alt": "Aynı ve Zıt Yönlü Kuvvetler"
+      }
+     },
+     {
+      "baslik": "Dengelenmiş Kuvvetler ve Halat Çekme",
+      "metin": "Bir cisme etki eden zıt yönlü kuvvetlerin büyüklükleri eşitse bileşke kuvvet sıfır olur. Dengelenmiş kuvvetler etkisindeki durgun cisim hareketsiz kalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k1-K2.jpg",
+       "alt": "Dengelenmiş Kuvvetler ve Halat Çekme"
+      }
+     },
+     {
+      "baslik": "Dinamometre ile kuvvet ölçme",
+      "metin": "Kuvvet dinamometre ile ölçülür. Cisim yayı ne kadar çok uzatırsa uygulanan kuvvet o kadar büyüktür; birimi Newton'dur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k1-F210.jpg",
+       "alt": "Dinamometre ile kuvvet ölçme"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u2k2",
+    "baslik": "Sabit Süratli ve Sabit Hızlı Hareket",
+    "kodlar": [
+     "FB.6.2.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Hareket, yol ve zaman",
+      "metin": "Bir cismin zamanla konumunu değiştirmesine **hareket** denir. Cismin hareketi boyunca aldığı toplam uzunluğa **yol**, geçen süreye **zaman** denir. Yol metre (m) ya da kilometre (km), zaman saniye (s) ya da saat (h) ile ölçülür.\nBaşlangıç noktası ile bitiş noktası arasındaki yönlü, düz çizgi uzaklığa **yer değiştirme** denir. Örneğin evden okula giderken 500 m yol alan biri, okul evin 300 m doğusundaysa doğuya doğru 300 m yer değiştirmiş olur.",
+      "gorsel": {
+       "dosya": "s6u2k2-a3b.jpg",
+       "alt": "Koşucunun aldığı yolu ve süreyi ölçen öğrenciler"
+      }
+     },
+     {
+      "baslik": "Sürat nedir?",
+      "metin": "Birim zamanda alınan yola **sürat** denir.\r\n**sürat = yol / zaman**\r\nBirimi m/s veya km/h'dir. Örneğin 20 s'de 100 m yol alan bir bisikletin sürati 5 m/s'dir. Süratin yönü yoktur; yalnızca ne kadar hızlı gidildiğini söyler.",
+      "gorsel": {
+       "dosya": "s6u2k2-a3c.jpg",
+       "alt": "Arabanın sürat göstergesi"
+      }
+     },
+     {
+      "baslik": "Sabit süratli hareket",
+      "metin": "Cisim eşit zaman aralıklarında eşit yol alıyorsa sürati sabittir; buna **sabit süratli hareket** denir. Yol-zaman grafiği başlangıçtan geçen eğimli bir doğrudur.\r\nÖrnek: Her 2 saniyede 6 m yol alan bir cismin sürati 3 m/s'dir ve değişmez.",
+      "gorsel": {
+       "dosya": "s6u2k2-surat.jpg",
+       "alt": "Bisikletli her saniyede eşit yol alıyor: sabit süratli hareket."
+      }
+     },
+     {
+      "baslik": "Hız nedir?",
+      "metin": "Hız, süratin yönle birlikte verilmesidir. 'Doğuya doğru 20 m/s' bir hız bilgisidir, '20 m/s' ise yalnızca bir sürat bilgisidir.\r\nSüratin sayı ve birimi vardır; hız ise sayı, birim ve **yön** içerir.\nHız, birim zamanda yapılan **yer değiştirmedir**; yönü ve büyüklüğü olan bir niceliktir. Sürat ise yalnız büyüklüğü olan bir niceliktir.",
+      "gorsel": {
+       "dosya": "s6u2k2-a3d.jpg",
+       "alt": "Gemi, yön oku ve pusula: hız yön içerir"
+      }
+     },
+     {
+      "baslik": "Sabit hızlı hareket",
+      "metin": "Cismin hem sürati hem yönü değişmiyorsa hızı sabittir; bu **sabit hızlı hareket**tir. Sabit hızlı hareket **doğrusal bir yolda** olur.\r\nSüratin sabit olması hızın sabit olması için yetmez. Çember şeklindeki pistte sabit süratle koşan bir kişinin sürati sabittir ama yönü sürekli değiştiği için hızı değişir.",
+      "gorsel": {
+       "dosya": "s6u2k2-hiz.jpg",
+       "alt": "Sağa giden araba ve hareket yönünü gösteren hız oku."
+      }
+     },
+     {
+      "baslik": "Sürat ve hızın karşılaştırması",
+      "metin": "**Benzerlikler:** Her ikisi de hareketin ne kadar hızlı gerçekleştiğini gösterir, birimleri aynıdır (m/s, km/h), hesaplamada \"alınan yol / geçen süre\" mantığı kullanılır (sürat için toplam yol, hız için yer değiştirme esas alınır).\r\n**Farklılıklar:** Sürat yönsüzdür, hız yönlüdür. Süratin sabit olması hızın sabit olduğunu garanti etmez; hız sabitse sürat de sabittir.",
+      "gorsel": {
+       "dosya": "s6u2k2-pist.jpg",
+       "alt": "Dairesel pistte koşan atletin yönü sürekli değişiyor; hız da değişiyor."
+      }
+     },
+     {
+      "baslik": "Grafikleri yorumlama",
+      "metin": "Yol-zaman grafiğinde:\r\n- Başlangıçtan geçen **eğimli doğru** cismin sabit süratle hareket ettiğini gösterir; doğru ne kadar dikse sürat o kadar büyüktür.\r\n- Zaman eksenine **paralel (yatay)** çizgi, yolun değişmediğini, yani cismin durduğunu gösterir.\r\nTablodan sürat bulmak için her zaman aralığında yol / zaman oranı hesaplanır; oran sabitse hareket sabit süratlidir.",
+      "gorsel": {
+       "dosya": "s6u2k2-grafik.jpg",
+       "alt": "Sabit süratte yol-zaman grafiği başlangıçtan çıkan düz bir çizgidir."
+      }
+     },
+     {
+      "baslik": "Sürat ve hız farkı",
+      "metin": "Sürat yalnız büyüklük belirtir; hız ise büyüklük ile birlikte yön de belirtir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k2-F1.jpg",
+       "alt": "Sürat ve hız farkı"
+      }
+     },
+     {
+      "baslik": "Aynı yol, farklı süre",
+      "metin": "Aynı yolu daha kısa sürede alanın sürati daha büyüktür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k2-F2.jpg",
+       "alt": "Aynı yol, farklı süre"
+      }
+     },
+     {
+      "baslik": "Alınan Yol ve Yer Değiştirme",
+      "metin": "Alınan yol hareketlinin izlediği tüm yörüngenin uzunluğudur ve yönsüzdür. Yer değiştirme ise başlangıç ile bitiş arasındaki en kısa yönlü mesafedir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k2-K1.jpg",
+       "alt": "Alınan Yol ve Yer Değiştirme"
+      }
+     },
+     {
+      "baslik": "Sabit Süratli ve Virajlı Hareket",
+      "metin": "Doğrusal yolda eşit zaman aralıklarında eşit yol alan araç sabit süratli ve sabit hızlıdır. Virajlı yolda sürat sabit kalsa bile yön değiştiği için hız değişir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u2k2-K2.jpg",
+       "alt": "Sabit Süratli ve Virajlı Hareket"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s6u3",
+  "sira": 3,
+  "baslik": "Canlılarda Sistemler",
+  "emoji": "🧬",
+  "konular": [
+   {
+    "id": "s6u3k1",
+    "baslik": "Eşeyli ve Eşeysiz Üreme",
+    "kodlar": [
+     "FB.6.3.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Canlılar neden ürer?",
+      "metin": "Her canlı bir gün ölür. Türün yok olmaması için canlılar kendilerine benzeyen yeni bireyler oluşturur. Buna **üreme** denir. Üreme, bir bireyin değil **türün** devamını sağlar. Canlılar iki temel yolla ürer: eşeysiz ve eşeyli.",
+      "gorsel": {
+       "dosya": "s6u3k1-f2b.jpg",
+       "alt": "Yavrularıyla yatan anne kedi"
+      }
+     },
+     {
+      "baslik": "Eşeysiz üreme",
+      "metin": "Eşeysiz üremede **tek bir canlı** yeni bireyler oluşturur; üreme hücreleri birleşmez, döllenme olmaz. Oluşan yeni bireyler hem birbirleriyle hem de ana canlıyla **aynı kalıtsal yapıdadır**.\n- **Bölünme:** Tek hücreli canlı ikiye bölünür (amip, bakteri).\n- **Tomurcuklanma:** Vücutta çıkan tomurcuk büyür ve ayrılır (hidra, maya mantarı).\n- **Rejenerasyon (yenilenme):** Kopan parçadan yeni birey oluşur (denizyıldızı, planarya).\n- **Vejetatif üreme:** Bitkinin kök, gövde veya yaprağından yeni bitki çıkar (patates yumrusu, çilek koşucusu).",
+      "gorsel": {
+       "dosya": "s6u3k1-bolunme.jpg",
+       "alt": "Amip ikiye bölünerek iki yeni birey oluşturuyor."
+      }
+     },
+     {
+      "baslik": "Eşeyli üreme",
+      "metin": "Eşeyli üremede **üreme hücreleri** rol oynar. Dişide yumurta, erkekte sperm hücresi oluşur. Bu hücreler birleşir; buna **döllenme** denir. Döllenmeyle oluşan ilk hücreye **zigot** denir ve zigottan yeni birey gelişir. Yavru, iki ebeveynin özelliklerini taşır; ebeveynlere benzer ama onların kopyası değildir.",
+      "gorsel": {
+       "dosya": "s6u3k1-dollenme.jpg",
+       "alt": "Sperm hücreleri yumurta hücresine ulaşıyor; biri yumurtayı döllüyor."
+      }
+     },
+     {
+      "baslik": "İkisini karşılaştıralım",
+      "metin": "- **Ebeveyn sayısı:** Eşeysizde genellikle bir, eşeylide genellikle iki ebeveyn rol oynar.\r\r\n- **Üreme hücresi ve döllenme:** Eşeysizde yoktur, eşeylide vardır.\r\r\n- **Yavruların kalıtsal yapısı:** Eşeysizde ana canlıyla aynı, eşeylide ana canlıdan ve birbirinden farklı.\r\r\n- **Hız ve enerji:** Eşeysiz üreme genellikle daha hızlı ve kolaydır.\r\r\n- **Her ikisinde de:** Yeni birey oluşur, tür devam eder."
+     },
+     {
+      "baslik": "Tomurcuklanma",
+      "metin": "Tomurcuklanmada ana canlı üzerinde oluşan tomurcuk gelişip ayrılır. Eşeysiz üremede yavrular ana canlıya benzer.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k1-F1.jpg",
+       "alt": "Tomurcuklanma"
+      }
+     },
+     {
+      "baslik": "Rejenerasyon",
+      "metin": "Bazı canlılar kaybettiği vücut parçasını yeniden oluşturabilir; buna rejenerasyon denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k1-F2.jpg",
+       "alt": "Rejenerasyon"
+      }
+     },
+     {
+      "baslik": "Döllenme",
+      "metin": "Eşeyli üremede erkek ve dişi üreme hücrelerinin birleşmesine döllenme, oluşan ilk hücreye zigot denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k1-F3.jpg",
+       "alt": "Döllenme"
+      }
+     },
+     {
+      "baslik": "Bitkilerde vejetatif üreme",
+      "metin": "Bitkilerin kök, gövde ya da yaprağından yeni bitki oluşmasına vejetatif üreme denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k1-F4.jpg",
+       "alt": "Bitkilerde vejetatif üreme"
+      }
+     },
+     {
+      "baslik": "Rejenerasyon ile Eşeysiz Üreme",
+      "metin": "Denizyıldızı gibi bazı canlılarda kopan vücut parçalarının kendini tamamlamasıyla yeni bireyler oluşur. Bu eşeysiz üremede oluşan canlılar ana canlıyla aynı kalıtsal yapıdadır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k1-K1.jpg",
+       "alt": "Rejenerasyon ile Eşeysiz Üreme"
+      }
+     },
+     {
+      "baslik": "Tomurcuklanma ve Vejetatif Üreme",
+      "metin": "Tomurcuklanma ve vejetatif üreme üreme hücreleri olmadan gerçekleşen eşeysiz üreme çeşitleridir. Oluşan yavrular ana canlının kalıtsal özelliklerini aynen taşır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k1-K2.jpg",
+       "alt": "Tomurcuklanma ve Vejetatif Üreme"
+      }
+     },
+     {
+      "baslik": "Amipte ikiye bölünme",
+      "metin": "Amip gibi tek hücreli canlılar ikiye bölünerek eşeysiz ürer. Yeni hücreler ana hücreyle aynı kalıtsal özelliklere sahiptir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k1-F215.jpg",
+       "alt": "Amipte ikiye bölünme"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u3k2",
+    "baslik": "Bitkilerde Üreme, Büyüme ve Gelişme",
+    "kodlar": [
+     "FB.6.3.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Çiçek: bitkinin üreme organı",
+      "metin": "Çiçekli bitkilerde üreme **çiçekte** gerçekleşir. Çiçeğin başlıca kısımları:\n- **Çanak yaprak:** Çiçek açmadan önce onu sarıp korur.\n- **Taç yaprak:** Renkli ve kokulu olduğu için böcekleri çeker.\n- **Erkek üreme organı (başçık ve sapçık):** Başçıkta erkek üreme hücrelerini içeren polenler (çiçek tozu) üretilir.\n- **Dişi üreme organı (yumurtalık, dişicik borusu, dişicik tepesi):** Dişicik tepesi polenleri tutar; yumurtalıkta dişi üreme hücreleri üretilir.",
+      "gorsel": {
+       "dosya": "s6u3k2-cicek.jpg",
+       "alt": "Çiçeğin kesiti: taç yaprak, çanak yaprak, erkek organ, dişi organ ve yumurtalık."
+      }
+     },
+     {
+      "baslik": "Tozlaşma ve döllenme",
+      "metin": "Polenlerin başçıktan aynı ya da başka bir çiçeğin dişicik tepesine ulaşmasına **tozlaşma** denir. Polenleri rüzgâr, böcekler (arı, kelebek), kuşlar ve su taşıyabilir. Tozlaşmadan sonra erkek ve dişi üreme hücrelerinin çekirdekleri birleşir; buna **döllenme** denir. Tozlaşma ile döllenme aynı şey değildir: tozlaşma polenin taşınması, döllenme ise üreme hücrelerinin birleşmesidir.\nÇiçekli bitkinin hayat döngüsü: tozlaşma → döllenme → tohum ve meyve oluşumu → çimlenme → genç bitki → olgun bitki.",
+      "gorsel": {
+       "dosya": "s6u3k2-ari.jpg",
+       "alt": "Çiçekten polen toplayan arı tozlaşmayı sağlıyor."
+      }
+     },
+     {
+      "baslik": "Tohum ve meyve oluşumu",
+      "metin": "Döllenmeden sonra **tohum** oluşur, yumurtalık ise genellikle **meyveye** dönüşür. Tohumun içinde gelecekteki bitkinin ilk hâli olan **embriyo** ve onun ilk besini bulunur. Meyve tohumu korur ve çoğu zaman yayılmasına yardım eder: hayvanlar meyveyi yer, tohum başka yere taşınır; bazı tohumlar rüzgârla uçar.",
+      "gorsel": {
+       "dosya": "s6u3k2-meyve.jpg",
+       "alt": "Elma çiçeğinin yumurtalığı zamanla şişerek elmaya dönüşüyor."
+      }
+     },
+     {
+      "baslik": "Büyüme ve gelişme",
+      "metin": "**Büyüme** ölçülebilir artıştır: boyun uzaması, gövdenin kalınlaşması, yaprak sayısının artması. **Gelişme** ise yapı ve işlevdeki değişimdir: tohumun çimlenmesi, tomurcuğun çiçeğe dönüşmesi, meyvenin olgunlaşması. Büyüme sayılarla ifade edilirken gelişme çoğunlukla gözlenen aşamalardır.",
+      "gorsel": {
+       "dosya": "s6u3k2-a4a.jpg",
+       "alt": "Bebeklikten yaşlılığa insanın büyümesi ve gelişmesi"
+      }
+     },
+     {
+      "baslik": "Büyüme ve gelişmeyi etkileyen faktörler",
+      "metin": "- **Işık:** Bitki, besinini ışıkla üretir. Işık yetersizse yapraklar sararır, bitki zayıf kalır.\r\r\n- **Su:** Hem besin üretimi hem taşıma için gereklidir.\r\r\n- **Sıcaklık:** Her bitkinin uygun bir sıcaklık aralığı vardır. Aşırı soğuk ve aşırı sıcak zarar verir.\r\r\n- **Toprak (mineral):** Bitki topraktan su ve mineral alır. Mineral eksikse gelişme yavaşlar.\r\r\n- **Hava:** Bitkinin yaşaması için hava gerekir.\nTohumun **çimlenmesi** için su (nem), hava ve uygun sıcaklık gerekir; çimlenme sırasında ışık ve toprak gerekmez.",
+      "gorsel": {
+       "dosya": "s6u3k2-a4b.jpg",
+       "alt": "Beslenme, uyku ve spor büyümeyi etkiler"
+      }
+     },
+     {
+      "baslik": "Bitkilerin eşeysiz üremesi",
+      "metin": "Bazı bitkiler tohum olmadan da çoğalır. Patates **yumru**, çilek **koşucu sap**, soğan **soğan kökü**, gül ve asma **çelik** (kesilen dal parçası) yoluyla yeni birey oluşturur. Bu bitkiler ana bitkiyle aynı özelliklere sahip olur.",
+      "gorsel": {
+       "dosya": "s6u3k2-cilek.jpg",
+       "alt": "Çilek bitkisi toprak üstünde uzanan gövdeleriyle yeni bitkiler oluşturuyor."
+      }
+     },
+     {
+      "baslik": "Tozlaşmadan meyveye",
+      "metin": "Tozlaşma ve döllenmeden sonra yumurtalık meyveye, tohum taslakları tohuma dönüşür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k2-F1.jpg",
+       "alt": "Tozlaşmadan meyveye"
+      }
+     },
+     {
+      "baslik": "Rüzgârla tozlaşma",
+      "metin": "Polenler böceklerle, rüzgârla ya da suyla taşınabilir. Rüzgârla tozlaşan bitkilerin polenleri hafif ve boldur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k2-F2.jpg",
+       "alt": "Rüzgârla tozlaşma"
+      }
+     },
+     {
+      "baslik": "Çiçeğin Temel Kısımları",
+      "metin": "Çiçekli bitkilerde erkek organ polenleri üretir, dişi organ ise yumurtalıkta tohum ve meyvenin oluşmasını sağlar. Taç yaprak renkli yapısıyla tozlaşmaya yardımcı olur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k2-K1.jpg",
+       "alt": "Çiçeğin Temel Kısımları"
+      }
+     },
+     {
+      "baslik": "Arı ile Tozlaşma Şeması",
+      "metin": "Polenlerin erkek organdan dişi organa taşınmasına tozlaşma denir. Tozlaşmanın ardından yumurtalıkta gerçekleşen döllenme ile tohum ve meyve oluşur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k2-K2.jpg",
+       "alt": "Arı ile Tozlaşma Şeması"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u3k3",
+    "baslik": "Tohumun Çimlenmesi ve Hipotez Kurma",
+    "kodlar": [
+     "FB.6.3.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Tohum canlıdır",
+      "metin": "Tohum, bitkinin yeni bir birey olarak hayata başlama paketidir. Dışta koruyucu bir **kabuk**, içte gelecekteki bitkinin ilk hâli olan **embriyo** ve embriyonun ilk besini bulunur. Kuru tohum 'ölü' değil, **dinlenme hâlindeki canlıdır**; uygun koşullar oluşunca uyanır.",
+      "gorsel": {
+       "dosya": "s6u3k3-g3c.jpg",
+       "alt": "İkiye açılmış fasulye tohumu: tohum kabuğu, embriyo ve besin deposu"
+      }
+     },
+     {
+      "baslik": "Çimlenme nedir?",
+      "metin": "Tohumun uygun koşullarda su alıp şişmesi, kabuğunun çatlaması ve embriyonun gelişip genç bitkiye dönüşmeye başlamasıdır. Bu sürede genç bitki, tohumdaki besini kullanır. İlk yapraklar çıktıktan sonra genç bitkinin büyümesi için ışık ve topraktaki mineraller gerekli hâle gelir.",
+      "gorsel": {
+       "dosya": "s6u3k3-cimlenme.jpg",
+       "alt": "Fasulye tohumunun toprakta çimlenme aşamaları: kökçük, sürgün ve ilk yapraklar."
+      }
+     },
+     {
+      "baslik": "Çimlenmeyi etkileyen faktörler",
+      "metin": "- **Su:** Tohumun şişmesi ve içindeki tepkimelerin başlaması için gerekir.\r\r\n- **Uygun sıcaklık:** Çok soğukta çimlenme yavaşlar ya da durur; aşırı sıcakta tohum zarar görür.\r\r\n- **Hava (oksijen):** Çimlenme için havaya ihtiyaç vardır. Suyla tamamen kaplı tohumlarda oksijen yetersiz kalabilir.\r\r\n- Çoğu tohum için **toprak ve ışık çimlenmenin şartı değildir**; ıslak pamukta ve karanlıkta da çimlenebilirler.",
+      "gorsel": {
+       "dosya": "s6u3k3-a4c.jpg",
+       "alt": "Işık, su ve sıcaklığa göre çimlenme"
+      }
+     },
+     {
+      "baslik": "Hipotez nedir?",
+      "metin": "Hipotez, test edilebilen bir tahmindir. İyi bir hipotez neden-sonuç ilişkisi kurar: 'Su miktarı arttıkça çimlenen tohum sayısı artar.' gibi. Hipotez doğrudan ‘doğru’ kabul edilmez; deneyle sınanır, veri onu desteklerse güçlenir, desteklemezse değiştirilir."
+     },
+     {
+      "baslik": "Değişkenler ve adil deney",
+      "metin": "Bir deneyde üç tür değişken vardır:\r\r\n- **Bağımsız değişken:** Araştırmacının bilerek değiştirdiği faktör (örneğin su miktarı).\r\r\n- **Bağımlı değişken:** Ölçülen, sonucu gösteren değer (örneğin çimlenen tohum sayısı).\r\r\n- **Kontrol edilen değişkenler:** Sonucu etkilememesi için aynı tutulan koşullar (aynı tohum türü, aynı sıcaklık, aynı kap vb.).\r\r\nBir seferde yalnızca **bir** değişken değiştirilirse sonuç güvenilir olur.",
+      "gorsel": {
+       "dosya": "s6u3k3-g3d.jpg",
+       "alt": "Sulanan saksıda tohumlar çimlenmiş, kuru saksıda çimlenme yok"
+      }
+     },
+     {
+      "baslik": "Deney sonucunu yorumlama",
+      "metin": "Sonuçlar tabloya yazılır, gerekirse grafiğe dönüştürülür. Yorum yaparken kanıt gösterilir: 'Kuru pamukta hiç tohum çimlenmedi, ıslak pamukta 9 tohum çimlendi; bu yüzden su çimlenme için gereklidir.' Aynı deney birkaç kez tekrarlanarak sonucun doğruluğu artırılır."
+     },
+     {
+      "baslik": "Tohumun kısımları",
+      "metin": "Tohumda bitki taslağı (embriyo), çimlenme için gereken besin deposu ve koruyucu kabuk bulunur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k3-F1.jpg",
+       "alt": "Tohumun kısımları"
+      }
+     },
+     {
+      "baslik": "Çimlenme aşamaları",
+      "metin": "Uygun su, sıcaklık ve oksijen olduğunda tohum çimlenir; önce kökçük, sonra sürgün çıkar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k3-F2.jpg",
+       "alt": "Çimlenme aşamaları"
+      }
+     },
+     {
+      "baslik": "Kontrollü çimlenme deneyi",
+      "metin": "Kontrollü deneyde yalnız bir değişken değiştirilir. Bu deney çimlenme için su ve uygun sıcaklık gerektiğini gösterir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k3-F3.jpg",
+       "alt": "Kontrollü çimlenme deneyi"
+      }
+     },
+     {
+      "baslik": "Çimlenme Değişkeni Deney Düzeneği",
+      "metin": "Çimlenme deneylerinde yalnızca test edilmek istenen değişken farklı tutulur, diğer koşullar aynı bırakılır. Bu düzenek suyun çimlenme için gerekli olup olmadığını test eder.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k3-K1.jpg",
+       "alt": "Çimlenme Değişkeni Deney Düzeneği"
+      }
+     },
+     {
+      "baslik": "Tohumun Çimlenme Aşamaları",
+      "metin": "Uygun sıcaklık, su ve oksijen sağlandığında tohumdaki embriyo gelişerek çimlenir. İlk yapraklar oluşuncaya kadar tohumdaki besin dokusu kullanılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k3-K2.jpg",
+       "alt": "Tohumun Çimlenme Aşamaları"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u3k4",
+    "baslik": "Hayvanlarda Üreme, Büyüme ve Gelişme",
+    "kodlar": [
+     "FB.6.3.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Hayvanlarda üreme biçimleri",
+      "metin": "Hayvanların büyük çoğunluğu eşeyli ürer: dişi ve erkek bireylerin üreme hücreleri birleşir (döllenme). Döllenmeden sonra yavru iki yoldan biriyle dünyaya gelir:\r\r\n- **Yumurtayla üreme:** Kuşlar, sürüngenler, balıklar, kurbağalar ve böcekler yumurta bırakır; embriyo yumurtanın içinde, dışarıda gelişir.\r\r\n- **Doğurarak üreme:** Memeliler (insan, kedi, inek, yunus) embriyoyu ana karnında geliştirir ve yavruyu doğurur; yavru bir süre sütle beslenir.\nKuşlar ve memeliler yavrularını bir süre besler ve korur (**yavru bakımı**); balık, kurbağa, yılan ve kaplumbağa gibi canlılarda genellikle yavru bakımı görülmez.",
+      "gorsel": {
+       "dosya": "s6u3k4-a4d.jpg",
+       "alt": "Yuvadaki yumurtalar ve yumurtadan çıkan yavru kuş"
+      }
+     },
+     {
+      "baslik": "Başkalaşım (metamorfoz)",
+      "metin": "Bazı hayvanlar yumurtadan çıktıktan sonra ergine hiç benzemeyen bir görünümde olur ve yapılarını önemli ölçüde değiştirerek ergin olur; buna **başkalaşım** denir.\n- **Kelebekte:** Yumurta → tırtıl (larva) → pupa (koza) → ergin kelebek.\n- **Kurbağada:** Yumurta → iribaş (solungaçla solur, kuyruklu) → bacaklı iribaş → ergin kurbağa.",
+      "gorsel": {
+       "dosya": "s6u3k4-kurbaga.jpg",
+       "alt": "Kurbağanın başkalaşımı: yumurta, iribaş, bacaklı iribaş ve kurbağa."
+      }
+     },
+     {
+      "baslik": "Doğrudan gelişim",
+      "metin": "Kuşlarda ve memelilerde yavru, ergine benzer doğar veya yumurtadan çıkar ve zamanla büyür. Civciv tüylerle, buzağı dört bacağıyla ergine benzer; yalnızca boy, ağırlık ve üreme yeteneği değişir.",
+      "gorsel": {
+       "dosya": "s6u3k4-kedi.jpg",
+       "alt": "Yavru kedi yetişkin kediye benzer: doğrudan gelişim."
+      }
+     },
+     {
+      "baslik": "Büyüme ve gelişmeyi etkileyen faktörler",
+      "metin": "- **Besin:** Yeterli ve dengeli beslenme büyümeyi destekler; eksiklik gelişmeyi yavaşlatır.\r\r\n- **Sıcaklık:** Yumurtanın içinde embriyonun gelişimi uygun sıcaklık ister (kuluçka).\r\r\n- **Barınma ve ortam:** Temiz su, güvenli yuva, uygun ortam gelişimi destekler.\r\r\n- **Ebeveyn bakımı:** Özellikle kuş ve memelilerde yavrunun hayatta kalmasını artırır.\r\r\n- **Hormonlar:** Büyümeyi düzenleyen iç faktörlerdendir.",
+      "gorsel": {
+       "dosya": "s6u3k4-f2c.jpg",
+       "alt": "Kuluçka makinesinde yumurtadan çıkan civciv"
+      }
+     },
+     {
+      "baslik": "Çekirgenin eksik başkalaşımı",
+      "metin": "Çekirgede pupa evresi yoktur; yavru, ergine benzer ama kanatsızdır. Buna eksik başkalaşım denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k4-F2.jpg",
+       "alt": "Çekirgenin eksik başkalaşımı"
+      }
+     },
+     {
+      "baslik": "Yumurtayla ve doğurarak üreme",
+      "metin": "Kuşlar ve sürüngenler yumurtayla, memeliler genellikle doğurarak çoğalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k4-F3.jpg",
+       "alt": "Yumurtayla ve doğurarak üreme"
+      }
+     },
+     {
+      "baslik": "Kelebek Başkalaşım Döngüsü",
+      "metin": "Kelebek gibi böceklerde yumurtadan çıkan yavru ana canlıya benzemez ve başkalaşım geçirir. Pupa evresinde yapısal değişim tamamlanarak ergin kelebek oluşur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k4-K1.jpg",
+       "alt": "Kelebek Başkalaşım Döngüsü"
+      }
+     },
+     {
+      "baslik": "Kurbağanın başkalaşımı",
+      "metin": "Kurbağa başkalaşım geçirir: yumurtadan çıkan iribaş önce suda solungaçla solur, sonra bacakları çıkar ve akciğerli ergin kurbağaya dönüşür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k4-F216.jpg",
+       "alt": "Kurbağanın başkalaşımı"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u3k5",
+    "baslik": "İnsanda Üreme Sistemi",
+    "kodlar": [
+     "FB.6.3.5"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Üreme sisteminin görevi",
+      "metin": "İnsanda üreme sistemi, yeni bir bireyin oluşabilmesi için gerekli üreme hücrelerini üretir, taşır ve gelişim için uygun ortamı sağlar. Erkek ve dişi üreme sistemleri farklı yapılardan oluşur, ama birlikte çalışarak türün devamını sağlar. Üreme sistemi sağlık, saygı ve sorumluluk çerçevesinde bilimsel olarak öğrenilmesi gereken bir konudur."
+     },
+     {
+      "baslik": "Erkek üreme sistemi",
+      "metin": "- **Testis (2 adet):** Sperm hücrelerinin üretildiği yerdir.\n- **Sperm kanalı:** Sperm hücrelerinin penise doğru iletilmesini sağlar.\n- **Salgı bezleri:** Spermlerin hareketini kolaylaştıran özel bir sıvı salgılar.\n- **Penis:** Sperm hücrelerinin ve idrarın vücut dışına atılmasını sağlar."
+     },
+     {
+      "baslik": "Dişi üreme sistemi",
+      "metin": "- **Yumurtalık (2 adet):** Yumurta hücresi üretir. Yaklaşık ayda bir, bir yumurta hücresi olgunlaşıp yumurta kanalına geçer.\r\r\n- **Yumurta kanalı:** Yumurta hücresini rahme taşır; **döllenme genellikle burada gerçekleşir.**\r\r\n- **Rahim:** Kas dokulu, esneyebilen bir organdır. Döllenmiş yumurtanın yerleşip bebeğin geliştiği yerdir.\r\r\n- **Vajina:** Rahmi vücut dışına bağlayan kanaldır; doğum sırasında bebeğin geçtiği yoldur.",
+      "gorsel": {
+       "dosya": "s6u3k5-oz2.svg",
+       "alt": "Dişi üreme sistemi şeması: iki yumurtalık, yumurtalıklardan rahme uzanan ve döllenmenin gerçekleştiği yumurta kanalları, bebeğin geliştiği rahim ve dışa açılan vajina etiketlenmiştir."
+      }
+     },
+     {
+      "baslik": "Döllenmeden bebeğe",
+      "metin": "Sperm hücresi yumurta kanalında yumurta hücresiyle birleşince **zigot** oluşur. Zigot bölünerek gelişir, rahme ulaşıp rahim duvarına yerleşir ve **embriyoya** dönüşür. Embriyo büyüyüp gelişerek **fetüse** dönüşür; gelişim tamamlanınca **bebek** dünyaya gelir."
+     },
+     {
+      "baslik": "Anne karnında gelişim",
+      "metin": "Zigot bölünerek embriyoyu oluşturur. Bebek anne karnında göbek kordonu ile beslenir ve yaklaşık dokuz ayda gelişir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k5-F1.jpg",
+       "alt": "Anne karnında gelişim"
+      }
+     },
+     {
+      "baslik": "Üreme hücreleri",
+      "metin": "Sperm hücresi hareketli ve küçük, yumurta hücresi hareketsiz ve büyüktür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k5-F2.jpg",
+       "alt": "Üreme hücreleri"
+      }
+     },
+     {
+      "baslik": "Üreme sistemi sağlığı",
+      "metin": "Üreme sistemi sağlığı için kişisel temizliğe dikkat edilmeli, düzenli sağlık kontrolü yaptırılmalıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k5-F3.jpg",
+       "alt": "Üreme sistemi sağlığı"
+      }
+     },
+     {
+      "baslik": "Dişi Üreme Sistemi Kesiti",
+      "metin": "Yumurta hücreleri yumurtalıkta üretilir ve döllenme yumurta kanalında gerçekleşir. Oluşan embriyo doğum öncesine kadar döl yatağında büyüyüp gelişir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k5-K1.jpg",
+       "alt": "Dişi Üreme Sistemi Kesiti"
+      }
+     },
+     {
+      "baslik": "Döllenmeden Bebeğe Gelişim",
+      "metin": "Yumurta ve sperm çekirdeklerinin birleşmesiyle zigot oluşur. Zigotun gelişmesiyle sırasıyla embriyo, fetüs ve bebek meydana gelir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k5-K2.jpg",
+       "alt": "Döllenmeden Bebeğe Gelişim"
+      }
+     },
+     {
+      "baslik": "Erkek üreme sistemi",
+      "metin": "Erkekte sperm hücreleri testislerde üretilir ve sperm kanalıyla taşınır. Salgı bezleri spermin hareketini sağlayan sıvıyı salgılar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k5-F217.jpg",
+       "alt": "Erkek üreme sistemi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u3k6",
+    "baslik": "Sinir Sistemi",
+    "kodlar": [
+     "FB.6.3.6"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Sinir sistemi ne yapar?",
+      "metin": "Vücudumuzda ne olup bittiğini algılayan, yorumlayan ve gerekli tepkiyi verdiren sistem **sinir sistemidir.** Ortamdan gelen uyarıları (ışık, ses, sıcaklık, dokunma) duyu organları algılar; sinirler bu bilgiyi merkeze taşır; merkez karar verir; emir sinirlerle kaslara gider. Sinir sistemi, vücudun hızlı ve koordineli çalışmasını sağlar.",
+      "gorsel": {
+       "dosya": "s6u3k6-f2d.jpg",
+       "alt": "Beyin, omurilik ve sinirler"
+      }
+     },
+     {
+      "baslik": "Merkezi ve çevresel sinir sistemi",
+      "metin": "- **Merkezi sinir sistemi:** **Beyin** ve **omurilik.** Bilgiyi işler, karar verir.\r\r\n- **Çevresel sinir sistemi:** Beyin ve omurilikten çıkıp vücudun her yerine uzanan **sinirler.** Duyu organlarından merkeze, merkezden kaslara ve organlara bilgi taşır.\r\r\nSinirler, **sinir hücrelerinin (nöron)** uzantılarından oluşur.",
+      "gorsel": {
+       "dosya": "s6u3k6-sistem.jpg",
+       "alt": "İnsan vücudunda beyin, omurilik ve vücuda dağılan sinirler."
+      }
+     },
+     {
+      "baslik": "Beynin bölümleri",
+      "metin": "- **Beyin:** Düşünme, öğrenme, hafıza, duyuların algılanması ve istemli hareketlerin kontrol edilmesinden sorumludur.\n- **Beyincik:** Vücudun dengesini sağlar ve kasların uyum içinde çalışmasını düzenler.\n- **Omurilik soğanı:** Solunum, dolaşım, sindirim gibi sistemlerin çalışmasını, kalp atışını ve öksürme, hapşırma, yutma gibi olayları kontrol eder.",
+      "gorsel": {
+       "dosya": "s6u3k6-beyin.jpg",
+       "alt": "Beynin bölümleri: büyük beyin, beyincik ve omurilik soğanı."
+      }
+     },
+     {
+      "baslik": "Omurilik ve refleks",
+      "metin": "Omurilik, omurganın içinde bulunur; beyin ile vücut arasında bilgi iletimini sağlar. **Refleks**, ani ve tehlikeli bir uyarıya karşı düşünmeden verilen hızlı tepkidir (sıcak bir yüzeye dokunup elini çekmek gibi). Refleks kararını beyin değil çoğunlukla **omurilik** verir; böylece tepki çok hızlı olur. Beyin ise olaydan sonra bilgilendirilir ve ‘sıcaktı’ diye algılarız.\nRefleksler ikiye ayrılır: **doğuştan gelen** refleksler (diz kapağı refleksi, bebeklerde emme refleksi) ve **sonradan kazanılan** refleksler (bisiklet sürmek, limon görünce ağzın sulanması).",
+      "gorsel": {
+       "dosya": "s6u3k6-refleks.jpg",
+       "alt": "Sıcak tencereden elini hızla çeken çocukta refleks yolu."
+      }
+     },
+     {
+      "baslik": "Bilgi yolculuğu",
+      "metin": "Bir topun sana doğru geldiğini düşün: **Göz** (algılar) → **sinirler** → **beyin** (yorumlar, karar verir) → **sinirler** → **kol kası** (tepki verir). Bu yol çok kısa sürede tamamlanır. Hasar görürse zincirin bir halkası bozulur ve tepki yavaşlayabilir veya hiç gerçekleşmeyebilir.",
+      "gorsel": {
+       "dosya": "s6u3k6-yol.jpg",
+       "alt": "Topu gören çocukta bilgi gözden beyne, beyinden kollara gidiyor."
+      }
+     },
+     {
+      "baslik": "Sinir hücresi",
+      "metin": "Sinir sistemi nöronlardan oluşur. Uyarılar sinir hücreleri boyunca elektriksel iletiyle taşınır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k6-F1.jpg",
+       "alt": "Sinir hücresi"
+      }
+     },
+     {
+      "baslik": "Diz refleksi",
+      "metin": "Refleksler omurilik tarafından kontrol edilir ve çok hızlı gerçekleşir; beynin karar vermesi beklenmez.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k6-F2.jpg",
+       "alt": "Diz refleksi"
+      }
+     },
+     {
+      "baslik": "Beyincik ve denge",
+      "metin": "Beyincik vücudun dengesini sağlar ve hareketlerin uyumlu olmasını düzenler.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k6-F3.jpg",
+       "alt": "Beyincik ve denge"
+      }
+     },
+     {
+      "baslik": "Merkezî Sinir Sistemi Bölümleri",
+      "metin": "Beyin öğrenme ve istemli hareketleri, beyincik dengeyi, omurilik soğanı ise solunum ve dolaşım gibi istemsiz iç olayları yönetir. Omurilik refleksleri ve sinir iletimini sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k6-K1.jpg",
+       "alt": "Merkezî Sinir Sistemi Bölümleri"
+      }
+     },
+     {
+      "baslik": "Refleks Yayı Şeması",
+      "metin": "Refleksler dış uyaranlara karşı omurilik tarafından yönetilen ani ve istemsiz tepkilerdir. Bilgi çevresel sinirlerle omuriliğe iletilir ve kaslar hızla tepki verir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k6-K2.jpg",
+       "alt": "Refleks Yayı Şeması"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u3k7",
+    "baslik": "İç Salgı Bezleri ve Hormonlar",
+    "kodlar": [
+     "FB.6.3.7"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Bezler ve salgılar",
+      "metin": "Vücudumuzda belirli maddeleri üreten ve salgılayan yapılara **bez** denir. **İç salgı bezleri**, salgılarını doğrudan **kana** verir. Bu salgılara **hormon** denir.",
+      "gorsel": {
+       "dosya": "s6u3k7-g4a.jpg",
+       "alt": "Bezden salgılanan hormon kana geçer ve kanla hedef organa taşınır"
+      }
+     },
+     {
+      "baslik": "Hormon nedir?",
+      "metin": "Hormonlar, çok az miktarda salgılanan ama vücutta güçlü etkisi olan kimyasal habercilerdir. Kan yoluyla vücuda yayılır ve yalnızca kendi hedef organ ya da dokularını etkiler. Büyüme, enerji kullanımı, kan şekeri, stres tepkisi ve ergenlik gibi pek çok işlevi düzenler. Sinir sistemi hızlı ve kısa süreli tepkiler verirken hormonların etkisi daha yavaş başlar ve daha uzun sürer.",
+      "gorsel": {
+       "dosya": "s6u3k7-f3a.jpg",
+       "alt": "İç salgı bezleri: hipofiz, tiroit, pankreas, böbrek üstü bezi"
+      }
+     },
+     {
+      "baslik": "Başlıca iç salgı bezleri",
+      "metin": "- **Hipofiz:** Beynin altında bulunur. Büyüme hormonunu salgılar ve diğer iç salgı bezlerinin çalışmasını yönlendirir.\n- **Tiroit:** Boyunda bulunur. Büyüme, gelişme ve vücudun enerji kullanımını düzenleyen **tiroksin** hormonunu salgılar.\n- **Pankreas:** Karında bulunur. **İnsülin** hormonuyla yükselen kan şekerini düşürür, **glukagon** hormonuyla düşen kan şekerini yükseltir; böylece kan şekerini dengede tutar.\n- **Böbrek üstü bezleri:** Böbreklerin üstündedir. **Adrenalin** salgılar; heyecan ve korku anlarında kalp atışını ve solunumu hızlandırır.\n- **Eşeysel bezler:** Erkekte testis, kadında yumurtalık. Eşeysel hormonları salgılar; ergenlikteki değişimleri başlatır.",
+      "gorsel": {
+       "dosya": "s6u3k7-bezler.jpg",
+       "alt": "İnsan vücudunda hipofiz, tiroit, böbrek üstü bezi ve pankreasın yerleri."
+      }
+     },
+     {
+      "baslik": "Denge neden önemli?",
+      "metin": "Hormonların miktarı dengede olmalıdır. Büyüme hormonu çocuklukta çok fazlaysa aşırı uzama, çok azsa bodur kalma görülebilir. Pankreas yeterli insülin üretemezse kan şekeri dengede tutulamaz. Hormon dengesindeki sorunlar bir doktor tarafından teşhis edilir ve tedavi edilir.",
+      "gorsel": {
+       "dosya": "s6u3k7-a5d.jpg",
+       "alt": "Su içen sporcu: vücut dengesi"
+      }
+     },
+     {
+      "baslik": "Sinir ve hormon sistemi birlikte çalışır",
+      "metin": "Korkunç bir durumla karşılaşınca önce sinir sistemi tehlikeyi algılar ve hemen tepki verir. Aynı anda böbrek üstü bezlerine de sinyal gider; adrenalin kana karışır ve vücudu hazırlar. Böylece iki sistem uyum içinde çalışarak vücudu dengede tutar.",
+      "gorsel": {
+       "dosya": "s6u3k7-f3b.jpg",
+       "alt": "Önüne köpek çıkınca irkilen bisikletli çocuk"
+      }
+     },
+     {
+      "baslik": "Pankreas ve kan şekeri",
+      "metin": "Pankreastan salgılanan hormonlar kandaki şeker miktarını dengede tutar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k7-F1.jpg",
+       "alt": "Pankreas ve kan şekeri"
+      }
+     },
+     {
+      "baslik": "Tiroit bezi",
+      "metin": "Tiroit bezi büyüme ve gelişmeyi düzenleyen hormonlar salgılar. Bu bezin sağlığı için iyotlu tuz tüketilmelidir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k7-F2.jpg",
+       "alt": "Tiroit bezi"
+      }
+     },
+     {
+      "baslik": "Böbrek üstü bezi",
+      "metin": "Böbrek üstü bezlerinden salgılanan adrenalin korku ve heyecan anında kalp atışını ve solunumu hızlandırır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k7-F3.jpg",
+       "alt": "Böbrek üstü bezi"
+      }
+     },
+     {
+      "baslik": "İnsan Vücudunda İç Salgı Bezleri",
+      "metin": "İç salgı bezleri hormon adı verilen kimyasal habercileri doğrudan kana salgılar. Her hormon kan yoluyla hedef organlara ulaşarak vücut işlevlerini düzenler.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k7-K1.jpg",
+       "alt": "İnsan Vücudunda İç Salgı Bezleri"
+      }
+     },
+     {
+      "baslik": "Korku ve Kan Şekeri Tepkisi",
+      "metin": "Korku ve heyecan anında böbrek üstü bezlerinden adrenalin salgılanır. Kandaki şeker oranı yükseldiğinde pankreastan insülin, düştüğünde ise glukagon salgılanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k7-K2.jpg",
+       "alt": "Korku ve Kan Şekeri Tepkisi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u3k8",
+    "baslik": "Çocukluktan Ergenliğe Geçiş",
+    "kodlar": [
+     "FB.6.3.8"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Ergenlik nedir?",
+      "metin": "Ergenlik, çocukluktan yetişkinliğe geçişi sağlayan, bedensel ve ruhsal değişimlerin hızlandığı dönemdir. Değişimleri **hormonlar** başlatır ve yönetir. Ergenlik herkeste aynı yaşta başlamaz: kızlarda genellikle erkeklerden biraz daha erken başlar, ama başlama zamanı bireyden bireye değişir. Bu farklılık normaldir."
+     },
+     {
+      "baslik": "Bedensel değişimler",
+      "metin": "- **Her iki cinsiyette de:** Boy uzamasında ve kilo almada hızlanma, koltuk altı kıllanma, ter ve yağ bezlerinin daha aktif çalışması (ter kokusu, sivilce), kas ve kemik gelişimi, üreme yeteneğinin kazanılmaya başlaması.\r\r\n- **Kızlarda:** Göğüslerde gelişme, kalçada genişleme, âdet döngüsünün başlaması.\r\r\n- **Erkeklerde:** Ses tonunun kalınlaşması, bıyık ve sakalın çıkması, omuzların genişlemesi, sperm üretiminin başlaması.",
+      "gorsel": {
+       "dosya": "s6u3k8-oz1.svg",
+       "alt": "Venn şemasında kızlarda görülen göğüs gelişimi, kalça genişlemesi ve adet döngüsü solda; erkeklerde görülen ses kalınlaşması, sakal-bıyık çıkması ve omuz genişlemesi sağda; boy uzaması, kıllanma ile ter ve yağ artışı ise ortadaki kesişimde gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Ruhsal ve sosyal değişimler",
+      "metin": "Hormonlar duyguları da etkiler. Ergenlerde şu değişimler görülebilir: duygusal dalgalanmalar (kolay sevinme, alınma, öfke), kendini ve görünüşünü daha çok düşünme, bağımsız karar verme isteği, arkadaş ilişkilerinin önem kazanması, merak ve yeni şeyler deneme isteği. Bunlar bir hastalık veya kötü karakter belirtisi değil, gelişimin doğal bir parçasıdır.\nBu süreçte aile ve öğretmenlerle iletişimde olmak, spor ve sanat etkinliklerine katılmak gelişimi olumlu etkiler.",
+      "gorsel": {
+       "dosya": "s6u3k8-a5b.jpg",
+       "alt": "Sohbet eden arkadaşlar: ruhsal ve sosyal gelişim"
+      }
+     },
+     {
+      "baslik": "Ortak değişimler ve genelleme",
+      "metin": "Farklı bireylerin ergenlik deneyimlerini karşılaştırınca **ortak örüntüler** bulunur: herkes hızlı büyür, ter ve yağ bezleri aktifleşir, duygusal değişimler yaşanır. Cinsiyete özgü değişimler (adet, sakal gibi) ortak olmayanlardır. Genelleme, bu ortak örüntülere bakıp 'ergenlikte herkeste genellikle şu olur' diyebilmektir; ancak bu hızın ve zamanın herkes için aynı olacağı anlamına gelmez."
+     },
+     {
+      "baslik": "Ergenlikte sağlıklı yaşam",
+      "metin": "- **Temizlik:** Düzenli duş, temiz çamaşır, diş bakımı; yüzü nazikçe yıkama (sivilceyi sıkmama).\r\r\n- **Beslenme:** Dengeli ve çeşitli beslenme, bol su.\r\r\n- **Uyku ve hareket:** Yeterli uyku, düzenli spor.\r\r\n- **Duygusal destek:** Merak edilenleri güvenilir bir yetişkine veya uzmana sormak.\r\r\n- **Zararlı alışkanlıklardan uzak durmak:** Tütün, alkol gibi zararlı maddelerden kesinlikle uzak durulmalıdır.",
+      "gorsel": {
+       "dosya": "s6u3k8-a5c.jpg",
+       "alt": "Elinde elmayla koşan genç"
+      }
+     },
+     {
+      "baslik": "Ergenlikte boy uzaması",
+      "metin": "Ergenlikte hormonların etkisiyle boy hızla uzar, vücut yapısı değişir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k8-F1.jpg",
+       "alt": "Ergenlikte boy uzaması"
+      }
+     },
+     {
+      "baslik": "Ergenlikte duygular",
+      "metin": "Ergenlikte duygu değişimleri sık yaşanabilir; bu dönemde aile ve öğretmenlerle konuşmak önemlidir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k8-F2.jpg",
+       "alt": "Ergenlikte duygular"
+      }
+     },
+     {
+      "baslik": "İnsan Hayatının Gelişim Dönemleri",
+      "metin": "Ergenlik, çocukluktan yetişkinliğe geçişi sağlayan ve hızlı büyüme ile değişimlerin yaşandığı gelişim dönemidir. Başlama yaşı bireyden bireye farklılık gösterebilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k8-K1.jpg",
+       "alt": "İnsan Hayatının Gelişim Dönemleri"
+      }
+     },
+     {
+      "baslik": "Ergenlikte Ortak ve Özgü Değişimler",
+      "metin": "Ergenlikte boy uzaması, sivilce oluşumu ve kıllanma kız ve erkeklerde ortaktır. Ses kalınlaşması erkeklere, âdet döngüsü ve kalça genişlemesi kızlara özgüdür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k8-K2.jpg",
+       "alt": "Ergenlikte Ortak ve Özgü Değişimler"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u3k9",
+    "baslik": "Denetleyici ve Düzenleyici Sistemlerin Sağlığı",
+    "kodlar": [
+     "FB.6.3.9"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Neden korumalıyız?",
+      "metin": "Sinir sistemi ve iç salgı bezleri vücudun komuta merkezidir. Bu sistemler bozulursa düşünme, hareket, büyüme, enerji kullanımı ve ruh hâli etkilenir. Sağlıklı yaşam alışkanlıkları bu sistemlerin düzenli çalışmasını destekler.",
+      "gorsel": {
+       "dosya": "s6u3k9-a5a.jpg",
+       "alt": "Kask takarak bisiklet süren çocuk"
+      }
+     },
+     {
+      "baslik": "Sinir sistemi sağlığı için yapılması gerekenler",
+      "metin": "- **Yeterli ve düzenli uyku:** Beyin uykuda dinlenir, öğrendiklerini düzenler.\r\r\n- **Dengeli beslenme ve yeterli su.**\r\r\n- **Düzenli hareket:** Spor, beyne giden kan akışını destekler.\r\r\n- **Baş ve omurga korunması:** Bisiklet ve scooter kullanırken kask, araçta emniyet kemeri.\r\r\n- **Zararlı maddelerden uzak durma:** Sigara, alkol ve uyuşturucu maddeler sinir sistemine ciddi zarar verir.\r\r\n- **Ölçülü ekran kullanımı.**\n- **Beyni aktif tutmak:** Bulmaca çözmek, kitap okumak, satranç oynamak gibi etkinlikler.\r\r\n- **Stresi yönetme:** Konuşma, hobi gibi yollarla.",
+      "gorsel": {
+       "dosya": "s6u3k9-paten.jpg",
+       "alt": "Kask, dizlik ve dirseklik takarak paten kayan çocuk."
+      }
+     },
+     {
+      "baslik": "İç salgı sistemi sağlığı için yapılması gerekenler",
+      "metin": "- **Dengeli ve çeşitli beslenme:** Aşırı şekerli ve işlenmiş gıdalar azaltılmalıdır.\r\r\n- **Düzenli hareket ve kilo kontrolü:** Kan şekeri dengesini destekler.\r\r\n- **Yeterli uyku:** Büyüme hormonu uykuda daha çok salgılanır.\r\r\n- **Düzenli sağlık kontrolü:** Hormon bozuklukları erken fark edilir.\r\r\n- **Bilinçsiz ilaç kullanmamak:** İlaç, hormon ya da takviye yalnız doktor kontrolünde kullanılmalıdır.",
+      "gorsel": {
+       "dosya": "s6u3k9-uyku.jpg",
+       "alt": "Yatağında uyuyan çocuk; yeterli uyku sağlığı korur."
+      }
+     },
+     {
+      "baslik": "Güvenilir bilgi nasıl toplanır?",
+      "metin": "Bilgi toplamanın üç adımı vardır:\r\r\n1. **Araç belirleme:** Ders kitabı, ansiklopedi, resmî sağlık kurumlarının sayfaları (Sağlık Bakanlığı gibi), üniversite hastaneleri, doktor ve rehber öğretmen gibi uzmanlar.\r\r\n2. **Bilgi bulma ve doğrulama:** Kaynağı kim yazmış, ne zaman yazılmış, bilimsel bir dayanağı var mı? Aynı bilgi başka güvenilir kaynaklarda da geçiyor mu? 'Mucize' vaat eden ve kaynak göstermeyen iddialara şüpheyle yaklaşın.\r\r\n3. **Kaydetme:** Bilgiyi kaynağıyla birlikte (adı, tarihi) not alın; tablo veya poster hâline getirin.",
+      "gorsel": {
+       "dosya": "s6u3k9-kaynak.jpg",
+       "alt": "Kütüphanede kitapları karşılaştırarak not alan öğrenci."
+      }
+     },
+     {
+      "baslik": "Bilinçli birey olmak",
+      "metin": "Sağlıkla ilgili bir bilgiyi paylaşmadan önce doğruluğunu kontrol etmek bir sorumluluktur. Yanlış sağlık bilgisi başkalarına zarar verebilir. Sağlık sorununu düşündüğünüzde internette tanı aramak yerine bir yetişkinden yardım alıp doktora başvurmak en doğrusudur."
+     },
+     {
+      "baslik": "Ekran süresi ve uyku",
+      "metin": "Düzenli ve yeterli uyku sinir sistemi sağlığı için gereklidir. Yatmadan önce ekran kullanımı uykuyu bozar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k9-F1.jpg",
+       "alt": "Ekran süresi ve uyku"
+      }
+     },
+     {
+      "baslik": "Sinir Sistemini Koruma ve Sağlıklı Alışkanlıklar",
+      "metin": "Kask takmak baş ve omuriliği darbelerden korur. Düzenli uyku, dengeli beslenme ve spor sinir ve iç salgı sistemlerinin sağlıklı çalışmasını destekler.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k9-K1.jpg",
+       "alt": "Sinir Sistemini Koruma ve Sağlıklı Alışkanlıklar"
+      }
+     },
+     {
+      "baslik": "Zararlı Alışkanlıklardan Korunma",
+      "metin": "Sigara, alkol ve doktor kontrolü dışında kullanılan ilaçlar sinir hücrelerine ve iç salgı bezlerine zarar verir. Sağlık sorunlarında güvenilir kaynaklara ve doktora başvurulmalıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u3k9-K2.jpg",
+       "alt": "Zararlı Alışkanlıklardan Korunma"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s6u4",
+  "sira": 4,
+  "baslik": "Işığın Yansıması ve Renkler",
+  "emoji": "🔦",
+  "konular": [
+   {
+    "id": "s6u4k1",
+    "baslik": "Işığın Yansıması",
+    "kodlar": [
+     "FB.6.4.1",
+     "FB.6.4.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Cisimleri nasıl görürüz?",
+      "metin": "Işık kaynağı olan cisimler (Güneş, lamba, mum alevi) kendi ışığını yayar. Çoğu cisim ise ışık kaynağı değildir; onları, ışık kaynağından gelen ışığın cisme çarpıp **yansıyarak** gözümüze gelmesi sayesinde görürüz. Işık düz bir çizgi boyunca, yani **doğrusal yayılır** ve bunu bir **ışın** çizgisiyle gösteririz.",
+      "gorsel": {
+       "dosya": "s6u4k1-gorme.jpg",
+       "alt": "Lambanın ışığı elmadan yansıyarak göze ulaşıyor."
+      }
+     },
+     {
+      "baslik": "Yansıma nedir?",
+      "metin": "Işığın bir yüzeye çarpıp geldiği ortama geri dönmesine **yansıma** denir. Yüzeye gelen ışına **gelen ışın**, geri dönen ışına **yansıyan ışın** denir. Yüzeye çarptığı noktadan yüzeye dik çizilen hayali doğruya **normal** denir. Gelen ışın ile normal arasındaki açıya **gelme açısı**, yansıyan ışın ile normal arasındaki açıya **yansıma açısı** denir.",
+      "gorsel": {
+       "dosya": "s6u4k1-oz1.svg",
+       "alt": "Yansıma şemasında yatay ayna yüzeyine dik çizilen normal doğrusunun solundan gelen ışın ile sağından yansıyan ışının normalle yaptığı gelme açısı ve yansıma açısı etiketlenmiştir."
+      }
+     },
+     {
+      "baslik": "Yansıma kuralları",
+      "metin": "1. Gelen ışın, yansıyan ışın ve normal **aynı düzlemdedir.**\r\r\r\n2. **Gelme açısı yansıma açısına eşittir.**\r\r\r\n3. Açılar **yüzeyle değil, normalle** ölçülür.\r\r\r\n4. Işın yüzeye dik gelirse gelme açısı 0° olur; ışın geldiği yoldan geri döner.",
+      "gorsel": {
+       "dosya": "s6u4k1-kural.jpg",
+       "alt": "Düz yüzeye gelen ışın, yansıyan ışın ve normal; gelme açısı yansıma açısına eşit."
+      }
+     },
+     {
+      "baslik": "Düzgün ve dağınık yansıma",
+      "metin": "- **Düzgün yansıma:** Yüzey pürüzsüz ve parlaksa (ayna, sakin su yüzeyi, cilalı metal) paralel gelen ışınlar yine **paralel** yansır. Bu yüzeylerde net görüntü oluşur.\r\r\r\n- **Dağınık yansıma:** Yüzey pürüzlüyse (kâğıt, kumaş, duvar, dalgalı su) paralel ışınlar **farklı yönlere** yansır. Net görüntü oluşmaz ama cisim her yönden görülebilir.\r\r\r\nHer iki durumda da her ışın için gelme açısı yansıma açısına eşittir; yüzeyin küçük pürüzleri normalleri farklı yönlere çevirdiği için ışınlar dağılır.",
+      "gorsel": {
+       "dosya": "s6u4k1-duzgun.jpg",
+       "alt": "Düzgün yüzeyde paralel yansıma, pürüzlü yüzeyde dağınık yansıma."
+      }
+     },
+     {
+      "baslik": "Günlük hayatta yansıma",
+      "metin": "Odadaki eşyaları her yönden görebilmemizin nedeni dağınık yansımadır. Gölde dağ manzarasının net görünmesi düzgün yansımayla ilgilidir; rüzgâr çıkınca su yüzeyi dalgalanır ve görüntü bozulur. Yol işaretleri, bisiklet reflektörleri ve araç farlarındaki yansıtıcı yüzeyler yansımadan yararlanır.",
+      "gorsel": {
+       "dosya": "s6u4k1-gol.jpg",
+       "alt": "Durgun göl yüzeyinde dağların net yansıması."
+      }
+     },
+     {
+      "baslik": "Veriyle kanıt kullanmak",
+      "metin": "Bilimsel iddia kanıtla desteklenir. Yansıma deneyinde farklı gelme açıları için yansıma açıları ölçülür, tabloya yazılır. Veriler tutarlıysa 'gelme açısı yansıma açısına eşittir' sonucu kanıtlanmış olur. Ölçümü birden fazla kez yapmak ve ortalama almak güvenilirliği artırır.",
+      "gorsel": {
+       "dosya": "s6u4k1-g4b.jpg",
+       "alt": "Yansıma: gelen ışın, yansıyan ışın ve normal; gelme açısı yansıma açısına eşittir"
+      }
+     },
+     {
+      "baslik": "Gelen ışın, yansıyan ışın ve normal",
+      "metin": "Gelen ışın, normal ve yansıyan ışın aynı düzlemdedir; gelme açısı yansıma açısına eşittir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k1-F1.jpg",
+       "alt": "Gelen ışın, yansıyan ışın ve normal"
+      }
+     },
+     {
+      "baslik": "Periskop",
+      "metin": "Periskopta ışık iki düz aynadan yansıyarak göze ulaşır; denizaltılarda yüzeyi görmek için kullanılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k1-F2.jpg",
+       "alt": "Periskop"
+      }
+     },
+     {
+      "baslik": "Düzgün ve Dağınık Yansıma",
+      "metin": "Pürüzsüz yüzeylerde düzgün yansıma olur ve net görüntü oluşur. Pürüzlü yüzeylerde ise ışınlar farklı yönlere dağılarak yansır ve net görüntü oluşmaz.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k1-K1.jpg",
+       "alt": "Düzgün ve Dağınık Yansıma"
+      }
+     },
+     {
+      "baslik": "Yansıma Kanunları ve Yüzey Normali",
+      "metin": "Yansıma kanunlarına göre gelme açısı her zaman yansıma açısına eşittir. Gelen ışın, yansıyan ışın ve yüzeyin normali aynı düzlemdedir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k1-K2.jpg",
+       "alt": "Yansıma Kanunları ve Yüzey Normali"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u4k2",
+    "baslik": "Aynalar: Düz, Çukur ve Tümsek",
+    "kodlar": [
+     "FB.6.4.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Ayna nedir?",
+      "metin": "Işığı düzgün yansıtan, parlak ve pürüzsüz yüzeylere **ayna** denir. Aynalar yüzeyinin şekline göre üçe ayrılır: **düz**, **çukur** ve **tümsek** ayna. Aynadaki görüntü, yansıyan ışınların gözümüze gelmesiyle oluşur.",
+      "gorsel": {
+       "dosya": "s6u4k2-a6d.jpg",
+       "alt": "Aynada görüntüsüne bakan çocuk"
+      }
+     },
+     {
+      "baslik": "Düz ayna",
+      "metin": "- Görüntü cisimle **aynı büyüklüktedir** ve **düzdür** (baş aşağı değildir).\r\r\r\n- Görüntü aynanın gerisindeymiş gibi görünür; görüntünün aynaya uzaklığı, cismin aynaya uzaklığına eşittir.\r\r\r\n- Görüntüde sağ ve sol yer değiştirmiş gibi görünür (sağ elini kaldırınca görüntüde karşıdaki el kalkar).\r\r\r\n- Aynaya yaklaşınca ya da uzaklaşınca görüntünün boyu değişmez.\r\r\r\nKullanım: boy aynası, banyo aynası, periskop.",
+      "gorsel": {
+       "dosya": "s6u4k2-duz.jpg",
+       "alt": "Düz aynaya bakan çocuğun görüntüsü aynı boyda."
+      }
+     },
+     {
+      "baslik": "Çukur ayna",
+      "metin": "Yansıtıcı yüzeyi içe doğru bükülmüş (kaşığın iç yüzü gibi) aynadır. Gelen paralel ışınları bir noktada **toplar**. Cisim aynaya çok yaklaştığında görüntü **büyük ve düzdür**; cisim uzaklaştırıldığında görüntü **küçük ve ters** olur.\r\r\r\nKullanım: diş hekimi aynası, tıraş ve makyaj aynası, araç farları ve el feneri yansıtıcısı, güneş ocağı.",
+      "gorsel": {
+       "dosya": "s6u4k2-cukur.jpg",
+       "alt": "Çukur makyaj aynasında göz büyük görünüyor."
+      }
+     },
+     {
+      "baslik": "Tümsek ayna",
+      "metin": "Yansıtıcı yüzeyi dışa doğru kabarmış (kaşığın arka yüzü gibi) aynadır. Gelen paralel ışınları **dağıtır.** Görüntü her zaman **düz ve cisimden küçüktür**, ama **geniş bir alanı** görmemizi sağlar.\r\r\r\nKullanım: araç yan ve dikiz aynaları, market ve otopark güvenlik aynaları, keskin viraj aynaları.",
+      "gorsel": {
+       "dosya": "s6u4k2-tumsek.jpg",
+       "alt": "Kavşaktaki tümsek trafik aynası geniş görüş alanı sağlıyor."
+      }
+     },
+     {
+      "baslik": "Ayna seçimi: İhtiyaca göre",
+      "metin": "Hangi ayna kullanılacağı amaca bağlıdır: Gerçek boyda görmek için düz ayna, büyütüp ayrıntı görmek için çukur ayna, geniş alanı izlemek için tümsek ayna. Bu nedenle aynaların özelliklerini deneyip veri toplamak ve yorumlamak önemlidir.",
+      "gorsel": {
+       "dosya": "s6u4k2-fener.jpg",
+       "alt": "El fenerinin içindeki çukur ayna ışığı öne doğru yansıtıyor."
+      }
+     },
+     {
+      "baslik": "Çukur aynada ışınlar",
+      "metin": "Çukur ayna paralel ışınları yansıtarak bir noktada toplar. Güneş ocakları ve el fenerleri bu özellikten yararlanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k2-F1.jpg",
+       "alt": "Çukur aynada ışınlar"
+      }
+     },
+     {
+      "baslik": "Tümsek aynada ışınlar",
+      "metin": "Tümsek ayna ışığı dağıtır, geniş bir alanı gösterir. Araç yan aynaları ve kavşak aynaları tümsektir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k2-F2.jpg",
+       "alt": "Tümsek aynada ışınlar"
+      }
+     },
+     {
+      "baslik": "Ambulans yazısı",
+      "metin": "Düz aynada görüntü sağ-sol ters görünür. Ambulans yazısı ters yazılır ki öndeki sürücü aynada doğru okuyabilsin.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k2-F3.jpg",
+       "alt": "Ambulans yazısı"
+      }
+     },
+     {
+      "baslik": "Çukur ve Tümsek Aynada Işınlar",
+      "metin": "Çukur aynalar paralel gelen ışık ışınlarını bir noktada toplar. Tümsek aynalar ise paralel gelen ışınları dağıtarak yansıtır ve geniş görüş alanı sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k2-K1.jpg",
+       "alt": "Çukur ve Tümsek Aynada Işınlar"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u4k3",
+    "baslik": "Işığın Soğurulması ve Beyaz Işık",
+    "kodlar": [
+     "FB.6.4.4",
+     "FB.6.4.5"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Işık maddeye çarpınca ne olur?",
+      "metin": "Işık bir maddeyle karşılaştığında üç şeyden biri (ya da birkaçı birden) gerçekleşir: **yansır**, **soğurulur** (yutulur) ya da **geçer** (iletilir). Hangisinin ne kadar olacağı maddenin türüne, rengine ve yüzeyine bağlıdır.",
+      "gorsel": {
+       "dosya": "s6u4k3-f3c.jpg",
+       "alt": "Işığın yansıması, soğurulması ve geçmesi"
+      }
+     },
+     {
+      "baslik": "Işığın soğurulması",
+      "metin": "Madde üzerine düşen ışığın bir kısmını **soğurur**, yani ışık enerjisini alır. Soğurulan ışık enerjisi çoğunlukla **ısı enerjisine** dönüşür; enerji yok olmaz, şekil değiştirir. Bu yüzden koyu renkli ve mat yüzeyler ışığı daha çok soğurur, güneşte daha çok ısınır. Açık renkli ve parlak yüzeyler ışığı daha çok yansıtır, daha az ısınır. Yaz mevsiminde açık renk giysilerin tercih edilmesinin nedeni budur.\nGüneş enerjisinden yararlanmak için **güneş kolektörleri** kullanılır; seralarda da güneş enerjisiyle bitkilerin büyümesi için gerekli sıcaklık sağlanır.",
+      "gorsel": {
+       "dosya": "s6u4k3-oz2.svg",
+       "alt": "Solda koyu renkli yüzeye gelen üç ışık ışınından yalnızca biri yansırken yüzeyde fazla ısı artışı olduğu, sağda ise açık renkli parlak yüzeye gelen üç ışının da eşit açıyla yansıyıp az ısındığı gösterilmiştir."
+      }
+     },
+     {
+      "baslik": "Beyaz ışık nelerden oluşur?",
+      "metin": "Güneş ışığı gibi beyaz ışık tek renk değildir; **birçok ışık renginin birleşimidir.** Beyaz ışık bir **prizmadan** geçirildiğinde kırmızı, turuncu, sarı, yeşil, mavi, lacivert ve mor renklerine ayrılır. Gökkuşağı da Güneş ışığının yağmur damlaları içinde renklerine ayrılmasıyla oluşur. Prizma ışığa renk eklemez; var olan renkleri ayırır.",
+      "gorsel": {
+       "dosya": "s6u4k3-prizma.jpg",
+       "alt": "Prizmaya giren beyaz ışık renklere ayrılıyor."
+      }
+     },
+     {
+      "baslik": "Renklerin birleşmesiyle beyaz ışık",
+      "metin": "Renkleri ayırabildiğimiz gibi birleştirerek beyaz ışığı da elde edebiliriz. **Kırmızı, yeşil ve mavi** ışıklar aynı yerde üst üste getirilirse beyaz ışık görünür. **Newton renk diski** hızla döndürülürse üzerindeki renkler gözde birleşir ve disk beyaza yakın gri bir renkte görünür. Bu deneyler beyaz ışığın renklerin bileşimi olduğunu destekleyen kanıtlardır.\nBeyaz ışığı oluşturan renklerden **kırmızı, yeşil ve mavi ana renklerdir**; sarı, magenta ve cyan (sayen) ise **ara renklerdir**.",
+      "gorsel": {
+       "dosya": "s6u4k3-a6c.jpg",
+       "alt": "Kırmızı, yeşil ve mavi ışıklar birleşince beyaz oluşur"
+      }
+     },
+     {
+      "baslik": "Gökkuşağı",
+      "metin": "Güneş ışığı yağmur damlalarında renklerine ayrılır ve gökkuşağı oluşur. Beyaz ışık renklerin karışımıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k3-F1.jpg",
+       "alt": "Gökkuşağı"
+      }
+     },
+     {
+      "baslik": "Newton renk çarkı",
+      "metin": "Renk çarkı hızla döndürülünce renkler göze karışarak beyaz gibi görünür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k3-F2.jpg",
+       "alt": "Newton renk çarkı"
+      }
+     },
+     {
+      "baslik": "Koyu ve Açık Renkte Işığın Soğurulması",
+      "metin": "Koyu renkli cisimler ışığı açık renkli cisimlere göre daha fazla soğurur ve sıcaklıkları daha çok artar. Açık renkli cisimler ise ışığın büyük kısmını yansıtır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k3-K1.jpg",
+       "alt": "Koyu ve Açık Renkte Işığın Soğurulması"
+      }
+     },
+     {
+      "baslik": "Beyaz Işığın Prizmada Renklere Ayrılması",
+      "metin": "Beyaz ışık tüm renklerin birleşiminden oluşur. Prizmadan geçirildiğinde kırmızıdan mora kadar farklı renklere ayrılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k3-K2.jpg",
+       "alt": "Beyaz Işığın Prizmada Renklere Ayrılması"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u4k4",
+    "baslik": "Cisimlerin Siyah, Beyaz ve Renkli Görünmesi",
+    "kodlar": [
+     "FB.6.4.6"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Renk bir ışık olayıdır",
+      "metin": "Bir cismi görebilmemiz için ışığın cisme çarpıp gözümüze ulaşması gerekir. Cismin rengi, beyaz ışıktaki renklerden **hangilerini yansıttığına, hangilerini soğurduğuna** bağlıdır. Gözümüze ulaşan ışık hangi renkteyse cismi o renkte görürüz.",
+      "gorsel": {
+       "dosya": "s6u4k4-a6a.jpg",
+       "alt": "Işık altında kırmızı, yeşil ve mavi toplar"
+      }
+     },
+     {
+      "baslik": "Beyaz ve siyah cisimler",
+      "metin": "- **Beyaz cisim,** üzerine gelen ışığın bütün renklerini yansıtır. Gözümüze beyaz ışık gelir; bu yüzden beyaz görünür.\r\r\r\n- **Siyah cisim,** üzerine gelen ışığın bütün renklerini soğurur, çok azını yansıtır. Gözümüze neredeyse ışık gelmediği için siyah görünür.\r\r\r\nIşık hiç yoksa hiçbir cismi göremeyiz.",
+      "gorsel": {
+       "dosya": "s6u4k4-a6b.jpg",
+       "alt": "Siyah ve beyaz tişört üzerinde termometreler"
+      }
+     },
+     {
+      "baslik": "Renkli cisimler",
+      "metin": "Renkli bir cisim, kendi rengindeki ışığı yansıtır, diğer renkleri soğurur. Örneğin beyaz ışık altında **kırmızı bir elma** kırmızı ışığı yansıtır, diğer renkleri soğurur; biz de elmayı kırmızı görürüz. **Yeşil bir yaprak** yeşil ışığı yansıtır. Cisim ışık yaymaz; yalnızca gelen ışıktan seçtiğini yansıtır.",
+      "gorsel": {
+       "dosya": "s6u4k4-elma.jpg",
+       "alt": "Beyaz ışık altında kırmızı elma yalnızca kırmızı ışığı yansıtıyor."
+      }
+     },
+     {
+      "baslik": "Renkli ışık altında görünüm",
+      "metin": "Cisimler yalnızca üzerine gelen ışık renklerini yansıtabilir. Bu yüzden renkli ışık altında görünüm değişir:\r\r\r\n- **Beyaz cisim** renkli ışığın rengini alır (kırmızı ışıkta kırmızı görünür).\r\r\r\n- **Renkli cisim** kendi renginde ışık gelirse o renkte, aksi halde **siyah** görünür (kırmızı elma yeşil ışıkta siyah görünür).\r\r\r\n- **Siyah cisim** her ışıkta siyah görünür.",
+      "gorsel": {
+       "dosya": "s6u4k4-oz3.svg",
+       "alt": "Üst satırda beyaz ışık altında beyaz cisim beyaz, kırmızı elma kırmızı ve yeşil yaprak yeşil renkli görünürken; alt satırda kırmızı ışık altında beyaz cisim ile kırmızı elmanın kırmızı, yeşil yaprağın ise siyah göründüğü çizilmiştir."
+      }
+     },
+     {
+      "baslik": "Renkli filtre",
+      "metin": "Renkli filtreler yalnız kendi rengindeki ışığı geçirir, diğer renkleri soğurur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k4-F1.jpg",
+       "alt": "Renkli filtre"
+      }
+     },
+     {
+      "baslik": "Yazın açık renk giysi",
+      "metin": "Siyah cisimler ışığın tamamını soğurur ve daha çok ısınır; beyaz cisimler yansıtır. Bu yüzden yazın açık renk giyilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k4-F2.jpg",
+       "alt": "Yazın açık renk giysi"
+      }
+     },
+     {
+      "baslik": "Renkli Işık Altında Cisimlerin Görünmesi",
+      "metin": "Cisimler üzerine düşen ışıklardan yansıttıkları ışığın renginde görünür. Kendi renginden farklı bir ana renkte ışık gönderilirse ışık soğurulur ve cisim siyah görünür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k4-K1.jpg",
+       "alt": "Renkli Işık Altında Cisimlerin Görünmesi"
+      }
+     },
+     {
+      "baslik": "Beyaz ve Siyah Cisimlerin Işıkla Etkileşimi",
+      "metin": "Beyaz cisimler üzerine gelen her renk ışığı yansıttığı için gönderilen ışığın renginde görünür. Siyah cisimler ise gelen tüm renkleri soğurduğu için siyah görünür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k4-K2.jpg",
+       "alt": "Beyaz ve Siyah Cisimlerin Işıkla Etkileşimi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u4k5",
+    "baslik": "Güneş Enerjisi ve Uygulamaları",
+    "kodlar": [
+     "FB.6.4.7"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Güneş: en büyük enerji kaynağımız",
+      "metin": "Güneş, Dünya'ya ışık ve ısı enerjisi gönderir. Bu enerji sayesinde su döngüsü işler, rüzgâr oluşur. Güneş enerjisi, yakın gelecekte tükenmeyeceği için **yenilenebilir enerji** kaynağıdır. Güneş enerjisi **temiz** ve **çevre dostudur**; kullanımı sırasında hava kirliliğine yol açmaz.",
+      "gorsel": {
+       "dosya": "s6u4k5-a7a.jpg",
+       "alt": "Güneş enerjisi santrali"
+      }
+     },
+     {
+      "baslik": "Güneş enerjisinden nasıl yararlanılır?",
+      "metin": "- **Güneş paneli:** Güneş ışığını doğrudan elektrik enerjisine dönüştürür. Evlerde, elektrik santrallerinde, sokak lambalarında, park ve bahçe aydınlatmalarında, şarj istasyonlarında ve uzay araçlarında kullanılır. Hesap makinesi, kol saati, radyo ve fener gibi cihazlar da güneş enerjisiyle çalışabilir.\r\r\r\n- **Güneş kolektörü:** Çatılarda suyu ısıtır; sıcak su ve ısıtma için kullanılır.\r\r\r\n- **Güneş fırını:** Çukur ve parlak yüzeyler Güneş ışığını bir noktada toplar; yemek pişirme için kullanılır.\r\r\r\n- **Tarımda:** Seralarda bitkilerin büyümesi için gerekli sıcaklık ve nem güneş enerjisiyle sağlanır; güneş enerjili sulama araçları tarlaları sular.",
+      "gorsel": {
+       "dosya": "s6u4k5-panel.jpg",
+       "alt": "Çatıda güneş panelleri ve güneş enerjili su ısıtıcısı."
+      }
+     },
+     {
+      "baslik": "Avantajlar ve sınırlılıklar",
+      "metin": "**Avantajlar:** Yenilenebilirdir, yakıt maliyeti yoktur, kullanım sırasında hava kirliliği oluşturmaz, elektrik şebekesinin ulaşmadığı yerlerde kullanılabilir.\r\r\r\n**Sınırlılıklar:** Gece ve bulutlu havada üretim düşer ya da durur; fazla enerji depolanmak isteniyorsa akü gerekir; panellerin ilk kurulum maliyeti ve kapladığı alan fazladır.",
+      "gorsel": {
+       "dosya": "s6u4k5-a7b.jpg",
+       "alt": "Bulutlu havada güneş paneli"
+      }
+     },
+     {
+      "baslik": "Eleştirel düşünme: Soru sor, kanıt iste",
+      "metin": "Bir teknolojiyi değerlendirirken şunlar sorulur: Bu uygulama hangi sorunu çözüyor? Her yerde aynı verimle çalışır mı? Maliyet, çevre etkisi ve alternatifler neler? Verilen bilgi hangi kaynaktan? Türkiye gibi güneşlenme süresi uzun bölgelerde verim yüksek, ancak bu karar ihtiyaç, maliyet ve çevre etkileri birlikte düşünülerek verilmelidir."
+     },
+     {
+      "baslik": "Geleceğe yönelik fikirler",
+      "metin": "Güneş enerjisiyle çalışan araçlar, güneş pilli sırt çantaları, güneş enerjili şarj istasyonları, güneş panelli seralar ve su arıtma sistemleri gibi yenilikçi uygulamalar geliştirilmektedir. Yeni fikirleri değerlendirirken hem yarar hem sınırlılıkları açıkça belirtmek bilimsel tutumun parçasıdır.",
+      "gorsel": {
+       "dosya": "s6u4k5-a7c.jpg",
+       "alt": "Güneş panelli model araba yapan öğrenciler"
+      }
+     },
+     {
+      "baslik": "Güneş enerjili su ısıtıcı",
+      "metin": "Güneş enerjili su ısıtıcılarda koyu renkli borular ışığı soğurarak suyu ısıtır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k5-F1.jpg",
+       "alt": "Güneş enerjili su ısıtıcı"
+      }
+     },
+     {
+      "baslik": "Güneş ocağı",
+      "metin": "Güneş ocağı, çukur aynanın ışığı odakta toplaması ilkesiyle çalışır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k5-F2.jpg",
+       "alt": "Güneş ocağı"
+      }
+     },
+     {
+      "baslik": "Güneş Paneli ve Güneş Kollektörü",
+      "metin": "Güneş panelleri ışık enerjisini doğrudan elektrik enerjisine dönüştürür. Güneş kollektörleri ise güneş ışığını soğurarak ısı enerjisi elde edilmesini ve suyun ısınmasını sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k5-K1.jpg",
+       "alt": "Güneş Paneli ve Güneş Kollektörü"
+      }
+     },
+     {
+      "baslik": "Güneş Ocağı ve Radyometre",
+      "metin": "Güneş ocağı paralel güneş ışınlarını çukur aynayla bir noktada toplayarak pişirme sağlar. Radyometrede ise ışık enerjisi kanatçıkların hareket enerjisine dönüşür.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u4k5-K2.jpg",
+       "alt": "Güneş Ocağı ve Radyometre"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s6u5",
+  "sira": 5,
+  "baslik": "Maddenin Ayırt Edici Özellikleri",
+  "emoji": "🧊",
+  "konular": [
+   {
+    "id": "s6u5k1",
+    "baslik": "Genleşme ve Büzülme",
+    "kodlar": [
+     "FB.6.5.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Isınınca madde ne olur?",
+      "metin": "Bir madde ısı aldığında onu oluşturan **taneciklerin hareketi hızlanır** ve tanecikler birbirinden biraz uzaklaşır. Taneciklerin arası açıldığı için maddenin **hacmi artar**. Buna **genleşme** denir. Madde ısı verip soğuyunca tanecikler birbirine yaklaşır, hacim azalır. Buna da **büzülme** denir.",
+      "gorsel": {
+       "dosya": "s6u5k1-kopru.jpg",
+       "alt": "Köprü yolundaki metal genleşme aralığı."
+      }
+     },
+     {
+      "baslik": "Neyi değişmez?",
+      "metin": "Genleşirken **taneciklerin kendisi büyümez**, tanecik sayısı ve maddenin kütlesi de değişmez. Değişen şey taneciklerin arasındaki uzaklıktır. Bir balonu düşün: içindeki hava ısınınca balon şişer ama içeriye yeni hava girmemiştir.",
+      "gorsel": {
+       "dosya": "s6u5k1-f4a.jpg",
+       "alt": "Soğuk suda büzülen, sıcak suda şişen balon: tanecikler arası açılır"
+      }
+     },
+     {
+      "baslik": "Katılarda genleşme",
+      "metin": "Katılar da ısınınca genleşir, ancak bu çoğu zaman gözle görülmeyecek kadar azdır. Günlük yaşamdan örnekler:\r\n- Tren raylarının bağlantı noktalarında **genleşme payı** bırakılır; böylece raylar sıcakta uzayınca şekli bozulmaz.\r\n- Bina ve köprülerin metal iskeletlerinde **esneme payı** bırakılır.\r\n- Elektrik telleri yazın sarkık, kışın daha gergin durur.\r\n- Sıkışmış kavanoz kapağı sıcak suda bekletilince genleşir ve kolay açılır.\n- Metal çerçeveli gözlükler sıcakta camdan fazla genleşir; cam düşebilir.",
+      "gorsel": {
+       "dosya": "s6u5k1-teller.jpg",
+       "alt": "Yazın elektrik telleri sarkık, kışın daha gergin."
+      }
+     },
+     {
+      "baslik": "Sıvılarda genleşme",
+      "metin": "Sıvılar da ısınınca genleşir, soğuyunca büzülür. Termometrelerin içindeki renkli alkol ısınınca yükselir, soğuyunca alçalır. Bu yüzden sıcaklığı ölçmek için kullanılır.",
+      "gorsel": {
+       "dosya": "s6u5k1-sivi.jpg",
+       "alt": "Soğuk suda termometrenin sıvı sütunu kısa, sıcak suda uzun."
+      }
+     },
+     {
+      "baslik": "Gazlarda genleşme",
+      "metin": "Gazlar da ısınınca genleşir, soğuyunca büzülür. Güneşte bırakılan şişirilmiş balon, ısınan hava genleşince patlayabilir. Kışın araç lastiğindeki ve toplardaki havanın hacmi azalır, yazın artar.",
+      "gorsel": {
+       "dosya": "s6u5k1-gaz.jpg",
+       "alt": "Buzlu suda şişenin ağzındaki balon sönük, sıcak suda şişmiş."
+      }
+     },
+     {
+      "baslik": "Her madde aynı miktarda genleşmez",
+      "metin": "Aynı sıcaklık artışında farklı maddeler farklı miktarda genleşir. Eşit uzunluk ve kalınlıktaki farklı saf katı çubuklar eşit süre ısıtılırsa farklı miktarda uzar. Bu yüzden genleşme ve büzülme, maddelerin **ayırt edici özelliklerindendir**. İki farklı metalden yapılan **metal çifti** ısıtılınca metaller farklı miktarda uzar. Genleşme ve büzülmeden yararlanan **termostatlar** ütü, fırın, buzdolabı ve elektrikli ısıtıcılarda sıcaklığı ayarlar.",
+      "gorsel": {
+       "dosya": "s6u5k1-oz5.svg",
+       "alt": "Birbirine yapıştırılmış iki farklı metalden oluşan bimetal şeridin ısıtıldığında büküldüğünü gösteren şema."
+      }
+     },
+     {
+      "baslik": "Bilimsel tahmin nasıl yapılır?",
+      "metin": "Tahmin, rastgele söylenen bir söz değildir. Önce **gözleme** dayanan bir bilgiye bakılır (örneğin ezik topun sıcak suda düzelmesi). Sonra bu bilgi **gözlemlenmemiş yeni bir duruma** uygulanır (ezik plastik şişe sıcak suya konunca ne olur?). Son olarak tahmin deneyle ya da yeni verilerle **sınanır**; doğru çıkmazsa tahmin yeniden gözden geçirilir."
+     },
+     {
+      "baslik": "Halka ve küre deneyi",
+      "metin": "Isınan katılar genleşir. Isıtılan metal küre büyüdüğü için halkadan geçemez.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k1-F1.jpg",
+       "alt": "Halka ve küre deneyi"
+      }
+     },
+     {
+      "baslik": "Raylar arasındaki boşluk",
+      "metin": "Raylar arasına boşluk bırakılır çünkü sıcak havada raylar genleşir; boşluk olmazsa raylar eğilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k1-F2.jpg",
+       "alt": "Raylar arasındaki boşluk"
+      }
+     },
+     {
+      "baslik": "Sıkışmış kavanoz kapağı",
+      "metin": "Sıcak suda metal kapak camdan daha çok genleşir ve gevşer; böylece kolayca açılır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k1-F3.jpg",
+       "alt": "Sıkışmış kavanoz kapağı"
+      }
+     },
+     {
+      "baslik": "Gravzant Halkası Deneyi",
+      "metin": "Katı maddeler ısı aldıklarında tanecikler arası boşluk artar ve hacimleri büyüyerek genleşirler. Soğutulduklarında ise büzülerek eski boyutlarına dönerler.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k1-K1.jpg",
+       "alt": "Gravzant Halkası Deneyi"
+      }
+     },
+     {
+      "baslik": "Sıcak ve Soğukta Balon ile Elektrik Teli",
+      "metin": "Gazlar ve katılar ısı aldıklarında genleşir, ısı verdiklerinde ise büzülür. Elektrik telleri ve tren rayları bu durum göz önüne alınarak döşenir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k1-K2.jpg",
+       "alt": "Sıcak ve Soğukta Balon ile Elektrik Teli"
+      }
+     },
+     {
+      "baslik": "Şişe ve balon ile gaz genleşmesi",
+      "metin": "Gazlar ısınınca genleşir. Şişedeki hava genleşip balonu şişirir; soğutulunca büzülür ve balon söner. (Isıtma biçimi fenbilimde belirsiz; sıcak su banyosu önerilmiştir.)",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k1-F27.jpg",
+       "alt": "Şişe ve balon ile gaz genleşmesi"
+      }
+     },
+     {
+      "baslik": "Metal çifti (bimetal) eğilmesi",
+      "metin": "Metaller farklı miktarda genleşir. Isıtılınca daha çok genleşen alüminyum dış tarafta kalacak biçimde şerit bükülür; termostatlar bu özellikten yararlanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k1-F28.jpg",
+       "alt": "Metal çifti (bimetal) eğilmesi"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u5k2",
+    "baslik": "Maddenin Hâl Değişim Noktaları",
+    "kodlar": [
+     "FB.6.5.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Hâl değişimi",
+      "metin": "Madde ısı alarak ya da ısı vererek hâl değiştirebilir:\r\n- **Erime:** katı → sıvı\r\n- **Donma:** sıvı → katı\r\r\n- **Kaynama:** sıvı → gaz",
+      "gorsel": {
+       "dosya": "s6u5k2-f4b.jpg",
+       "alt": "Buz, su ve buhar arasında hâl değişimleri"
+      }
+     },
+     {
+      "baslik": "Erime ve donma noktası",
+      "metin": "Katı bir saf maddenin erimeye başladığı sabit sıcaklığa **erime noktası**, sıvının donmaya başladığı sabit sıcaklığa **donma noktası** denir. Bir saf madde için erime noktası ile donma noktası **aynı değerdir**. Suyun erime ve donma noktası 0 °C'dir.",
+      "gorsel": {
+       "dosya": "s6u5k2-a7d.jpg",
+       "alt": "Tavada eriyen tereyağı ve buzlukta donan su"
+      }
+     },
+     {
+      "baslik": "Kaynama noktası",
+      "metin": "Bir sıvının kaynamaya başladığı sıcaklığa **kaynama noktası** denir. Su, deniz seviyesinde 100 °C'de kaynar. Kaynama sırasında ısı vermeye devam etsek de saf sıvının sıcaklığı **sabit kalır**; alınan ısı sıcaklığı artırmak yerine hâl değişimine harcanır.",
+      "gorsel": {
+       "dosya": "s6u5k2-kaynama.jpg",
+       "alt": "Kaynayan suda termometre 100 °C'u gösteriyor."
+      }
+     },
+     {
+      "baslik": "Ayırt edici özellik",
+      "metin": "Farklı saf maddelerin erime, donma ve kaynama noktaları birbirinden farklıdır. Bu yüzden bu noktalar maddeyi tanımaya yardım eder. Örnekler: suyun erime noktası 0 °C, kaynama noktası 100 °C; cıvanın erime noktası −39 °C, kaynama noktası 357 °C; demirin erime noktası 1538 °C; etil alkolün kaynama noktası 78 °C. Madde miktarı arttığında bu noktalar **değişmez**; yalnızca ısınma süresi uzar.",
+      "gorsel": {
+       "dosya": "s6u5k2-f4c.jpg",
+       "alt": "Kaynayan su ve 100 °C gösteren termometre"
+      }
+     },
+     {
+      "baslik": "Sıcaklık-zaman grafiği",
+      "metin": "Bir saf maddeyi düzenli ısıttığımızda sıcaklık-zaman grafiğinde eğimli kısımlar sıcaklığın arttığı, **yatay (düz) kısımlar** ise hâl değişiminin olduğu bölümlerdir. Yatay kısmın düzeyi erime ya da kaynama noktasını verir.",
+      "gorsel": {
+       "dosya": "s6u5k2-oz4.svg",
+       "alt": "Düzenli ısıtılan saf bir katının sıcaklık-zaman grafiği. Eğimli kısımlarda sıcaklık artarken, erime noktası ve kaynama noktası düzeylerindeki yatay kısımlarda sıcaklık sabit kalmaktadır."
+      }
+     },
+     {
+      "baslik": "Deney yaparken",
+      "metin": "Hâl değişim noktasını bulmak için ölçüm planlanır: aynı aralıklarla sıcaklık okunur, değerler tabloya yazılır, grafiği çizilir. Termometre kabın tabanına değmemeli, ölçümler tekrarlanmalıdır. Veri analizinde en çok değişmeyen (sabit kalan) sıcaklık hâl değişim noktası olarak yorumlanır.",
+      "gorsel": {
+       "dosya": "s6u5k2-oz6.svg",
+       "alt": "Hâl değişim noktası ölçüm düzeneği. Isıtıcı üzerindeki beherde bulunan sıvının ortasına, kabın tabanına değmeyecek şekilde yerleştirilmiş bir termometre gösterilmektedir."
+      }
+     },
+     {
+      "baslik": "Erime noktası ayırt edicidir",
+      "metin": "Her saf maddenin erime noktası farklıdır; bu yüzden erime noktası maddeler için ayırt edici özelliktir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k2-F1.jpg",
+       "alt": "Erime noktası ayırt edicidir"
+      }
+     },
+     {
+      "baslik": "Isıtma ve Hâl Değişim Deneyi",
+      "metin": "Saf maddeler erime, donma ve kaynama gibi hâl değişimleri sırasında ısı alsa veya verse bile sıcaklıkları sabit kalır. Termometre ölçümde kabın tabanına değdirilmemelidir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k2-K1.jpg",
+       "alt": "Isıtma ve Hâl Değişim Deneyi"
+      }
+     },
+     {
+      "baslik": "Saf ve Saf Olmayan Madde Tanecik Modeli",
+      "metin": "Aynı cins taneciklerden oluşan saf maddelerin belirli erime ve kaynama noktaları vardır. Karışımlarda ise hâl değişimi süresince sıcaklık sabit kalmaz.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k2-K2.jpg",
+       "alt": "Saf ve Saf Olmayan Madde Tanecik Modeli"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u5k3",
+    "baslik": "Yoğunluk",
+    "kodlar": [
+     "FB.6.5.3",
+     "FB.6.5.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Yoğunluk nedir?",
+      "metin": "Aynı hacimde olsalar bile iki maddenin kütlesi farklı olabilir. Bir bardak su ile bir bardak bal aynı hacimdedir ama bal daha ağırdır. İşte bir maddenin **birim hacimdeki madde miktarına yoğunluk** denir. Sadece kütle ya da hacim ölçülerek maddeler birbirinden ayırt edilemez.",
+      "gorsel": {
+       "dosya": "s6u5k3-a8a.jpg",
+       "alt": "Suda yüzen tahta ve batan taş"
+      }
+     },
+     {
+      "baslik": "Yoğunluk hesabı",
+      "metin": "Yoğunluk = kütle / hacim, yani **d = m / V** biçiminde yazılır. Kütle gram (g), hacim cm³ ya da mL olarak alınırsa yoğunluk **g/cm³** (g/mL) olur. Örneğin kütlesi 54 g, hacmi 20 cm³ olan alüminyum parçanın yoğunluğu 54 / 20 = 2,7 g/cm³'tür.",
+      "gorsel": {
+       "dosya": "s6u5k3-a8b.jpg",
+       "alt": "Dereceli silindirde taşın hacmini ölçme"
+      }
+     },
+     {
+      "baslik": "Ayırt edici özellik",
+      "metin": "Aynı sıcaklıkta bir saf maddenin yoğunluğu, miktarı ne olursa olsun aynıdır. Bir demir parçası ikiye bölünürse kütle ve hacim yarıya iner, ama yoğunluk değişmez. Bu yüzden yoğunluk, madde tanımada kullanılır. Yaklaşık değerler (g/cm³): etil alkol 0,8; su 1; alüminyum 2,7; demir 7,9; gümüş 10,5; cıva 13,6; altın 19,3.",
+      "gorsel": {
+       "dosya": "s6u5k3-f4d.jpg",
+       "alt": "Büyük ve küçük demir parçasının yoğunluğu aynıdır"
+      }
+     },
+     {
+      "baslik": "Ölçme",
+      "metin": "Kütle **terazi** ile ölçülür. Hacim, sıvılarda **dereceli silindir** ile; düzgün şekilli olmayan katılarda ise su dolu dereceli silindire batırıp **su seviyesindeki yükselmeyi** okuyarak bulunur.",
+      "gorsel": {
+       "dosya": "s6u5k3-olcme.jpg",
+       "alt": "Taşın kütlesi terazide, hacmi dereceli silindirde ölçülüyor."
+      }
+     },
+     {
+      "baslik": "Sıvılar ve batma-yüzme",
+      "metin": "Birbirine karışmayan sıvılar üst üste konursa **yoğunluğu büyük olan altta, küçük olan üstte** durur. Katı bir cisim çözünmediği bir sıvıya bırakılırsa yoğunluğu sıvıdan küçükse **yüzer**, eşitse **askıda kalır**, büyükse **batar**. Gemi demirden yapılsa da içi boşluklu olduğu için geminin tamamının yoğunluğu sudan küçüktür; bu yüzden yüzer.\nSu donunca hacmi artar, yoğunluğu azalır; bu yüzden buz suyun üstünde yüzer. Göl ve denizlerde buzlanma yüzeyde olduğu için alttaki sularda canlılar yaşamını sürdürebilir.",
+      "gorsel": {
+       "dosya": "s6u5k3-katman.jpg",
+       "alt": "Kapta altta bal, ortada su, üstte yağ katmanları."
+      }
+     },
+     {
+      "baslik": "Tümdengelimle akıl yürütme",
+      "metin": "**Tümdengelim**, genel bir kuraldan özel bir duruma ulaşmaktır. Kural: 'Yoğunluğu sıvının yoğunluğundan küçük olan katı o sıvıda yüzer.' Özel durum: 'Stearik asidin yoğunluğu (0,9 g/cm³) suyunkinden (1 g/cm³) küçüktür; öyleyse stearik asit suda yüzer.' Kural önce hipotez olarak kurulur ('Hacmi büyük cisim batar' gibi), deneyle sınanır; doğrulanmazsa hipotez değiştirilir. Geçerli kural yeni durumları açıklamak için kullanılır."
+     },
+     {
+      "baslik": "Taşırma kabıyla hacim",
+      "metin": "Düzgün şekli olmayan katıların hacmi, taşırdıkları suyun hacmi ölçülerek bulunur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k3-F1.jpg",
+       "alt": "Taşırma kabıyla hacim"
+      }
+     },
+     {
+      "baslik": "Yoğunluk kulesi",
+      "metin": "Yoğunluğu büyük olan sıvı altta, küçük olan üstte durur. Cisimler yoğunluğuna uygun katmanda yüzer.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k3-F2.jpg",
+       "alt": "Yoğunluk kulesi"
+      }
+     },
+     {
+      "baslik": "Taşırma Kabı ve Terazi ile Yoğunluk Ölçümü",
+      "metin": "Bir cismin yoğunluğunu bulmak için kütlesi teraziyle, hacmi ise taşırma kabı veya dereceli silindirle ölçülür. Yoğunluk kütlenin hacme bölünmesiyle hesaplanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k3-K1.jpg",
+       "alt": "Taşırma Kabı ve Terazi ile Yoğunluk Ölçümü"
+      }
+     },
+     {
+      "baslik": "Karışmayan Sıvılar ve Yüzen-Batan Cisimler",
+      "metin": "Yoğunluğu sıvınınkinden küçük olan cisimler yüzer, eşit olanlar askıda kalır, büyük olanlar batar. Karışmayan sıvılarda yoğunluğu en büyük olan en altta yer alır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k3-K2.jpg",
+       "alt": "Karışmayan Sıvılar ve Yüzen-Batan Cisimler"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u5k4",
+    "baslik": "Suyun Katı ve Sıvı Hâlinin Yoğunluğu",
+    "kodlar": [
+     "FB.6.5.5",
+     "FB.6.5.6"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Buz neden yüzer?",
+      "metin": "Bir bardak suya buz parçaları atıldığında buzun suyun üstünde **yüzdüğü** görülür. Bu gözlem, buzun (suyun katı hâlinin) yoğunluğunun sıvı suyun yoğunluğundan **küçük** olduğunu gösterir. Yoğunluğu küçük olan madde, yoğunluğu büyük olan sıvının üstünde kalır.",
+      "gorsel": {
+       "dosya": "s6u5k4-buz.jpg",
+       "alt": "Su dolu bardakta yüzen buz küpleri."
+      }
+     },
+     {
+      "baslik": "Su donarken ne olur?",
+      "metin": "Su donarken **kütlesi değişmez**, ama **hacmi artar**. Kütle aynı kalıp hacim artınca yoğunluk azalır. Bunu, dereceli silindirdeki suyu dondurup buz seviyesini ilk işaretlenen seviyeyle karşılaştırarak gözlemleyebilirsin.",
+      "gorsel": {
+       "dosya": "s6u5k4-g4c.jpg",
+       "alt": "Dereceli silindirde su ve donmuş hali: buz seviyesi ilk işaretin üstüne çıkar"
+      }
+     },
+     {
+      "baslik": "Günlük yaşamda sonuçları",
+      "metin": "- Kışın hava çok soğuyunca su boruları patlayabilir, çünkü donan suyun hacmi artar.\n- Dondurucuya konan ağzına kadar dolu şişe, su donunca patlayabilir.",
+      "gorsel": {
+       "dosya": "s6u5k4-a8c.jpg",
+       "alt": "Donunca genleşen suyun kırdığı şişe"
+      }
+     },
+     {
+      "baslik": "Canlılar için önemi",
+      "metin": "Kış mevsiminde göllerin ve nehirlerin yüzeyi donar. Buzun yoğunluğu küçük olduğundan buzlanma yüzeyde olur. Bu sayede suyun derin kısımları **sıvı** kalır ve balıklar ile diğer su canlıları kışı geçirebilir. Buz batsaydı göller dipten yüzeye donabilir ve canlıların yaşama şansı çok azalırdı.",
+      "gorsel": {
+       "dosya": "s6u5k4-oz3.svg",
+       "alt": "Kışın donmuş göl yüzeyinde üstte buz tabakası ile altında sıvı su ve balıkların bulunduğu kesit şeması. Buz tabakasının altındaki suyu soğuktan koruduğunu gösterir."
+      }
+     },
+     {
+      "baslik": "Model tasarla: Suda yüzen tekne",
+      "metin": "**Model**, gözle göremediğimiz ya da doğrudan inceleyemediğimiz bir olayı anlamaya yarayan temsildir. Kitaptaki tasarım etkinliğinde, Karadeniz'in geleneksel teknesi **taka** gibi suda yüzebilen bir model tasarlanır. Gruplar araştırma yapar, kolay bulunan malzemelerle modeli hazırlar, suda test eder, eksikleri düzeltir ve sunar. Bu süreçte yoğunluk bilgisi kullanılır: içi boşluklu tasarlanan teknenin tamamının yoğunluğu sudan küçük olursa tekne yüzer.",
+      "gorsel": {
+       "dosya": "s6u5k4-a8d.jpg",
+       "alt": "Suda yüzen buzdağı"
+      }
+     },
+     {
+      "baslik": "Donan su borusu",
+      "metin": "Su donunca hacmi artar. Bu yüzden kışın borulardaki su donarsa borular çatlayabilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k4-F1.jpg",
+       "alt": "Donan su borusu"
+      }
+     },
+     {
+      "baslik": "Yüzeyden Donan Göl ve Su Altı Yaşamı",
+      "metin": "Su donarken hacmi artar ve yoğunluğu azalır; bu nedenle buz suyun yüzeyinde kalır. Yüzeydeki buz tabakası alttaki suyu yalıtarak su canlılarının yaşamasını sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k4-K1.jpg",
+       "alt": "Yüzeyden Donan Göl ve Su Altı Yaşamı"
+      }
+     },
+     {
+      "baslik": "Suda Yüzen Buz ve Donunca Şişen Şişe",
+      "metin": "Diğer maddelerin aksine su donduğunda hacmi büyür ve yoğunluğu suyun yoğunluğundan küçük hâle gelir. Bu yüzden buz suda yüzer ve kapalı kapları çatlatabilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u5k4-K2.jpg",
+       "alt": "Suda Yüzen Buz ve Donunca Şişen Şişe"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s6u6",
+  "sira": 6,
+  "baslik": "Elektriğin İletimi ve Direnç",
+  "emoji": "💡",
+  "konular": [
+   {
+    "id": "s6u6k1",
+    "baslik": "Elektriğin İletimi",
+    "kodlar": [
+     "FB.6.6.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Basit elektrik devresi",
+      "metin": "Bir ampulün yanması için **pil, ampul ve bağlantı kabloları** ile kapalı bir yol (devre) kurulmalıdır. Devrenin herhangi bir yeri açıksa elektrik akımı dolaşamaz ve ampul yanmaz. Pilin iki ucu da devreye bağlı olmalıdır.",
+      "gorsel": {
+       "dosya": "s6u6k1-a9a.jpg",
+       "alt": "Pil, ampul ve anahtarla basit elektrik devresi"
+      }
+     },
+     {
+      "baslik": "İletken ve yalıtkan",
+      "metin": "Elektriği ileten maddelere **iletken**, elektrik enerjisinin geçişini engelleyen maddelere **yalıtkan** denir.\n- İletkenler: alüminyum, bakır, gümüş, altın gibi katılar; tuzlu su, sirke, limon suyu gibi sıvılar.\n- Yalıtkanlar: kauçuk, mum, plastik, silgi, yün, sünger gibi katılar; şekerli su, alkollü su gibi sıvılar.\nHava normal şartlarda yalıtkandır; ancak yağışlı havalarda, şimşek ve yıldırım sırasında nem ve yüksek elektrik enerjisinin etkisiyle iletken hâle gelebilir.",
+      "gorsel": {
+       "dosya": "s6u6k1-plastik.jpg",
+       "alt": "Kablo uçları arasına konan plastik silgi elektriği iletmiyor; ampul sönük."
+      }
+     },
+     {
+      "baslik": "İletkenlik testi nasıl yapılır?",
+      "metin": "Pil ve ampulden oluşan devrenin bir yerine **test edilecek madde** konur. Madde elektriği iletiyorsa devre tamamlanır ve ampul yanar. Ampul yanmıyorsa madde bu devrede elektriği iletmiyor, yani yalıtkan kabul edilir. Hangi maddelerin ampulü yaktığı bir tabloya kaydedilir ve sonuçlar yorumlanır.",
+      "gorsel": {
+       "dosya": "s6u6k1-metal.jpg",
+       "alt": "Kablo uçları arasına konan metal anahtar elektriği iletiyor; ampul yanıyor."
+      }
+     },
+     {
+      "baslik": "Sıvılar ve su",
+      "metin": "Her sıvı elektriği iletmez. **Tuzlu su, sirke ve limon suyu** elektriği iletir; **şekerli su ve alkollü su** ise elektriği iletmez. Sıvıların iletkenliği de test devresiyle, iki iletken levha (örneğin bakır elektrot) sıvıya daldırılarak denenir.",
+      "gorsel": {
+       "dosya": "s6u6k1-a9b.jpg",
+       "alt": "Tuzlu su elektriği iletir"
+      }
+     },
+     {
+      "baslik": "Günlük yaşamda kullanım",
+      "metin": "Prizlerin, elektrik anahtarlarının ve kabloların yapısında yalıtım için **plastik, mika** gibi maddeler kullanılır; kabloların iç teli ise iletken bir metaldir. Elektrik direkleri ve trafolarda çalışan teknisyenler yalıtkan **eldiven, ayakkabı, izole halı** gibi koruyucu ekipman kullanır. Böylece elektrik çarpma tehlikesine karşı önlem alınır.",
+      "gorsel": {
+       "dosya": "s6u6k1-kablo.jpg",
+       "alt": "Elektrik kablosunda bakır teller iletken, plastik kılıf yalıtkan."
+      }
+     },
+     {
+      "baslik": "Güvenlik",
+      "metin": "Deneylerde **prizdeki elektrik (şebeke) kullanılmaz**; yalnızca piller kullanılır. Islak elle prize ya da elektrikli aletlere dokunulmaz. Pili kısa devre yapmamak, yani pilin iki ucunu doğrudan bir telle birleştirmemek gerekir.",
+      "gorsel": {
+       "dosya": "s6u6k1-guvenlik.jpg",
+       "alt": "Islak elle prize dokunmak tehlikelidir."
+      }
+     },
+     {
+      "baslik": "İletken ve yalıtkan örnekleri",
+      "metin": "Metaller elektriği iletir; plastik, tahta ve kauçuk gibi maddeler elektriği iletmez.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k1-F1.jpg",
+       "alt": "İletken ve yalıtkan örnekleri"
+      }
+     },
+     {
+      "baslik": "Kablonun yapısı",
+      "metin": "Kablonun içinde iletken bakır, dışında güvenlik için yalıtkan plastik kılıf bulunur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k1-F2.jpg",
+       "alt": "Kablonun yapısı"
+      }
+     },
+     {
+      "baslik": "Katı ve Sıvılar İçin İletkenlik Test Devresi",
+      "metin": "Test devresinin açık uçlarına dokundurulan madde elektrik enerjisini iletiyorsa ampul ışık verir, iletmiyorsa yalıtkandır ve ampul yanmaz.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k1-K1.jpg",
+       "alt": "Katı ve Sıvılar İçin İletkenlik Test Devresi"
+      }
+     },
+     {
+      "baslik": "İletken ve Yalıtkan Kullanım Alanları",
+      "metin": "Elektrikli araçlarda ve kablolarda enerjiyi taşımak için iletken metaller kullanılır. İnsanları elektrik çarpmasından korumak için ise dış kısımlar yalıtkan plastik veya kauçukla kaplanır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k1-K2.jpg",
+       "alt": "İletken ve Yalıtkan Kullanım Alanları"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u6k2",
+    "baslik": "Elektriksel Direnç ve Bağlı Olduğu Faktörler",
+    "kodlar": [
+     "FB.6.6.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Elektriksel direnç nedir?",
+      "metin": "Bir maddenin **elektrik akımına karşı gösterdiği zorluğa elektriksel direnç** denir. Birimi **ohm** (simgesi Ω) dur. İletkenlerde direnç küçüktür, yalıtkanlarda çok büyüktür. Direnç büyüdükçe devreden geçen akım azalır.",
+      "gorsel": {
+       "dosya": "s6u6k2-f5a.jpg",
+       "alt": "Elektrik kablosu: iletken bakır tel ve yalıtkan plastik kılıf"
+      }
+     },
+     {
+      "baslik": "Ampul parlaklığı ve direnç",
+      "metin": "Ampulün parlaklığı devreden geçen akıma bağlıdır. Devrenin direnci artarsa akım azalır ve ampul **sönükleşir**; direnç azalırsa akım artar ve ampul **daha parlak** yanar. Bu yüzden ampul parlaklığı, direncin değişimini gözlemek için kullanışlı bir göstergedir.",
+      "gorsel": {
+       "dosya": "s6u6k2-kalinlik.jpg",
+       "alt": "Kalın telli devrede ampul parlak, ince telli devrede sönük."
+      }
+     },
+     {
+      "baslik": "Direnci etkileyen faktörler",
+      "metin": "Bir telin direnci şunlara bağlıdır:\r\r\n- **Uzunluk:** Tel uzadıkça direnç artar.\r\r\n- **Kalınlık (kesit alanı):** Tel kalınlaştıkça direnç azalır.\r\r\n- **Maddenin cinsi:** Aynı boyut ve kalınlıkta farklı maddeler farklı dirence sahiptir (örneğin bakırın elektriksel direnci gümüşe göre fazla, demire göre azdır).",
+      "gorsel": {
+       "dosya": "s6u6k2-uzunluk.jpg",
+       "alt": "Kısa telli devrede ampul parlak, uzun telli devrede sönük."
+      }
+     },
+     {
+      "baslik": "Kontrollü deney",
+      "metin": "Bir faktörün etkisini ölçmek için **yalnızca o faktör değiştirilir**, diğerleri sabit tutulur. Telin uzunluğunun etkisini ölçerken aynı cins ve aynı kalınlıkta teller kullanılır. Değiştirilen değişken **bağımsız**, ölçülen değişken (ampul parlaklığı) **bağımlı**, sabit tutulanlar **kontrol edilen** değişkenlerdir.",
+      "gorsel": {
+       "dosya": "s6u6k2-oz3.svg",
+       "alt": "Kontrollü deneyde yalnızca bir değişkenin değiştirilip diğerlerinin sabit tutulduğunu gösteren iki düzenek şeması bulunur."
+      }
+     },
+     {
+      "baslik": "Günlük yaşamdan örnekler",
+      "metin": "Ampulün içindeki çok ince ve direnci yüksek tel (**filaman**), elektrik enerjisinin bir kısmını ısıya dönüştürür; tel ısınır ve ışık yaymaya başlar. Elektrikli ısıtıcılarda da **direnç telleri** kullanılır; ayar düğmeleri direncin büyüklüğünü değiştirerek sıcaklığı ayarlar.",
+      "gorsel": {
+       "dosya": "s6u6k2-a9c.jpg",
+       "alt": "Ütü, ekmek kızartıcı ve ısıtıcı: direnç ısı üretir"
+      }
+     },
+     {
+      "baslik": "Veri analizi",
+      "metin": "Deneyde ölçülen değerler (tel boyu, ampul parlaklığı) **tabloya** yazılır, varsa **grafik** çizilir ve ilişki yorumlanır. Örneğin 'tel uzadıkça ampul sönükleşiyor' sonucu, 'tel uzadıkça direnç artıyor' çıkarımına götürür."
+     },
+     {
+      "baslik": "Tel kalınlığı ve direnç",
+      "metin": "Aynı maddeden ve aynı uzunluktaki tellerden kalın olanın direnci küçüktür; ampul daha parlak yanar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k2-F1.jpg",
+       "alt": "Tel kalınlığı ve direnç"
+      }
+     },
+     {
+      "baslik": "Direnç Faktörleri Test Devreleri",
+      "metin": "İletkenin boyu uzadıkça ve kesit alanı küçüldükçe elektriksel direnç artar, ampul parlaklığı azalır. Ayrıca direnç iletkenin yapıldığı maddenin cinsine de bağlıdır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k2-K1.jpg",
+       "alt": "Direnç Faktörleri Test Devreleri"
+      }
+     },
+     {
+      "baslik": "Su Borusu ve Huni Direnç Benzetimi",
+      "metin": "Geniş ve kısa boruda suyun kolay akması, kalın ve kısa iletkenin düşük direncine benzer. Dar ve uzun boruda suyun zorlanması ise ince ve uzun telin büyük direncini modeller.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k2-K2.jpg",
+       "alt": "Su Borusu ve Huni Direnç Benzetimi"
+      }
+     },
+     {
+      "baslik": "Tel uzunluğu ve direnç",
+      "metin": "İletken telin uzunluğu arttıkça direnci artar; direnç artınca devreden geçen akım azalır ve ampul daha sönük yanar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k2-F23.jpg",
+       "alt": "Tel uzunluğu ve direnç"
+      }
+     },
+     {
+      "baslik": "Telin cinsi ve direnç",
+      "metin": "Direnç telin cinsine de bağlıdır. Aynı boy ve kalınlıkta bakır teli, nikel telinden daha az dirençlidir; bu yüzden bakırlı devrede ampul daha parlaktır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k2-F24.jpg",
+       "alt": "Telin cinsi ve direnç"
+      }
+     },
+     {
+      "baslik": "Ampulün yapısı ve direnç",
+      "metin": "Ampuldeki ince filaman bir dirençtir. Elektrik enerjisini ısı ve ışık enerjisine çevirir, bu yüzden ampul ısınır ve ışık verir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k2-F25.jpg",
+       "alt": "Ampulün yapısı ve direnç"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u6k3",
+    "baslik": "Ayarlanabilir Direnç (Reosta)",
+    "kodlar": [
+     "FB.6.6.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Reosta nedir?",
+      "metin": "Direnci değiştirilebilen devre elemanına **ayarlanabilir direnç** ya da **reosta (değişken direnç)** denir. Bir reostada uzun bir tel ve üzerinde kayabilen bir **sürgü** vardır. Sürgü kaydırılınca devreye giren tel uzunluğu değişir; böylece direnç ayarlanır.",
+      "gorsel": {
+       "dosya": "s6u6k3-reosta.jpg",
+       "alt": "Sürgülü ayarlanabilir direnç (reosta)."
+      }
+     },
+     {
+      "baslik": "Nasıl çalışır?",
+      "metin": "Devreye giren tel uzunluğu arttıkça **direnç artar**, akım azalır. Devreye giren tel kısaldıkça **direnç azalır**, akım artar. Reosta bir ampulle seri bağlanırsa sürgü kaydırılarak ampulün parlaklığı ayarlanabilir.",
+      "gorsel": {
+       "dosya": "s6u6k3-f5b.jpg",
+       "alt": "Pil, reosta ve ampulden oluşan devre"
+      }
+     },
+     {
+      "baslik": "Ampul parlaklığı",
+      "metin": "Reosta direncini artırdığımızda ampul sönükleşir; azalttığımızda parlaklaşır. Reosta sadece devredeki **toplam direnci** değiştirir.",
+      "gorsel": {
+       "dosya": "s6u6k3-parlaklik.jpg",
+       "alt": "Reostanın sürgü konumuna göre ampul parlak ya da sönük yanıyor."
+      }
+     },
+     {
+      "baslik": "Günlük yaşamda ayarlanabilir direnç",
+      "metin": "Eski radyolarda ses seviyesinin; ütü, elektrikli fırın, saç kurutma makinesi gibi birçok elektrikli alette sıcaklığın ayarlanmasında **değişken direnç (reosta)** kullanılır. Bu aletlerde direnç değişince ses seviyesi ya da sıcaklık değişir.",
+      "gorsel": {
+       "dosya": "s6u6k3-a9d.jpg",
+       "alt": "Işığı ayarlanabilen lamba ve döner düğme"
+      }
+     },
+     {
+      "baslik": "Veri toplama ve yorum",
+      "metin": "Reostalı devrede sürgü farklı konumlara getirilir. Her konumda devreye giren tel uzunluğu ve ampul parlaklığı **tabloya** kaydedilir. Tablodaki örüntüye bakılarak 'Direnç arttıkça ampul sönükleşir' gibi bir **çıkarım** yapılır. Bu çıkarım yeni durumlar için tahmin yapmaya da yarar."
+     },
+     {
+      "baslik": "Reostalı Elektrik Devresi",
+      "metin": "Reosta devredeki direnç büyüklüğünü değiştirmeye yarayan araçtır. Sürgü kaydırıldıkça akımın geçtiği tel uzunluğu değişir ve buna bağlı olarak ampul parlaklığı artar veya azalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k3-K1.jpg",
+       "alt": "Reostalı Elektrik Devresi"
+      }
+     },
+     {
+      "baslik": "Sürgü Konumuna Göre Parlaklık Değişimi",
+      "metin": "Reostada devreye giren iletken tel kısaldıkça direnç azalır ve ampul daha parlak yanar. Tel uzadıkça direnç artar ve ampulün parlaklığı azalır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u6k3-K2.jpg",
+       "alt": "Sürgü Konumuna Göre Parlaklık Değişimi"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s6u7",
+  "sira": 7,
+  "baslik": "Sürdürülebilir Yaşam ve Etkileşim",
+  "emoji": "🌍",
+  "konular": [
+   {
+    "id": "s6u7k1",
+    "baslik": "Biyoçeşitlilik ve Önemi",
+    "kodlar": [
+     "FB.6.7.1"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Biyoçeşitlilik nedir?",
+      "metin": "Bir bölgede yaşayan **canlı çeşidinin sayıca zenginliğine biyoçeşitlilik** denir. Kendi aralarında çiftleştiklerinde verimli yavrular meydana getirebilen benzer özellikteki bireyler topluluğuna **tür**, bir canlının doğal yaşam alanına **habitat** (örneğin hamsinin habitatı Karadeniz'dir), belirli bir alandaki canlı ve cansız varlıkların etkileşim içinde olduğu sisteme **ekosistem** denir.",
+      "gorsel": {
+       "dosya": "s6u7k1-a10a.jpg",
+       "alt": "Mercan resifinde canlı çeşitliliği"
+      }
+     },
+     {
+      "baslik": "Türkiye'nin biyoçeşitliliği",
+      "metin": "Türkiye; üç kıtanın birleştiği bir konumda, çevresi denizlerle çevrili, dağlık ve farklı iklimlere sahip bir ülkedir. Bu yüzden biyoçeşitliliği zengindir. Ülkemizdeki bitki türlerinin yaklaşık üçte biri **endemiktir**. Endemik tür, yalnızca belirli bir bölgede yaşayan ve dünyanın başka yerinde bulunmayan türdür. Ülkemizin endemik hayvanlarına inci kefali, Van kedisi, Ankara keçisi, Kangal köpeği, Denizli horozu; endemik bitkilerine kardelen, ters lale, sığla ağacı, Datça hurması, Kazdağı göknarı örnek verilebilir.",
+      "gorsel": {
+       "dosya": "s6u7k1-turkiye.jpg",
+       "alt": "Ankara keçisi, Van kedisi, kelaynak kuşu ve ters lale."
+      }
+     },
+     {
+      "baslik": "Biyoçeşitlilik neden önemli?",
+      "metin": "- **Doğal denge:** Her canlı türü doğanın dengesinde önemli bir role sahiptir; denge bozulursa insanlar ve diğer canlılar olumsuz etkilenir.\n- **Beslenme ve ekonomi:** Ormanlardan meyve, kabuklu yemiş, mantar, bal, baharat elde edilir; mobilyacılık, tarım, hayvancılık ve ilaç yapımı biyoçeşitliliğe bağlıdır.\n- **Afetlerin azaltılması:** Orman ekosistemleri heyelan ve sel gibi afetleri önlemeye yardım eder, havanın temizlenmesinde rol oynar.",
+      "gorsel": {
+       "dosya": "s6u7k1-a10b.jpg",
+       "alt": "Çiçekten besin alan arı: canlılar birbirine bağlıdır"
+      }
+     },
+     {
+      "baslik": "Bir türün kaybı herkesi etkiler",
+      "metin": "Doğada her canlı bir halkadır. Örneğin bir adadan yırtıcı hayvanlar kaldırılırsa otçul hayvanlar aşırı çoğalır, bitkiler azalır ve diğer canlılar da etkilenir. Bu yüzden 'zararlı' görünen canlılar bile ekosistemde önemli görevler üstlenir.",
+      "gorsel": {
+       "dosya": "s6u7k1-iliski.jpg",
+       "alt": "Çiçek, arı ve arıyla beslenen kuş arasındaki ilişki."
+      }
+     },
+     {
+      "baslik": "Biyoçeşitliliği korumak",
+      "metin": "Doğayı ve canlıları korumak bugünkü ve gelecek nesiller için önemlidir. Tarihimizde de bu yönde adımlar atılmıştır: **Kanuni Sultan Süleyman**, 1539'da Edirne'de dünyanın ilk kapsamlı çevre kanunlarından biri olan **Çevre Koruma ve Düzenleme Kanunu**'nu yayımlamıştır. Her birey de doğal yaşam alanlarına zarar vermeyerek ve çevresindeki canlı çeşitliliğini gözlemleyip önemsemekle sorumludur.",
+      "gorsel": {
+       "dosya": "s6u7k1-f5c.jpg",
+       "alt": "Sulak alanda flamingolar"
+      }
+     },
+     {
+      "baslik": "Sorgulama: Bilgiyi nasıl değerlendiririz?",
+      "metin": "Biyoçeşitlilik konusunda araştırma yaparken önce **soru sorulur** ('Bir türün azalması diğerlerini nasıl etkiler?'). Sonra çeşitli kaynaklardan **bilgi toplanır**. Bilgilerin doğruluğu, kaynağın güvenilirliğiyle (üniversite, bakanlık, bilimsel kuruluşlar) ve diğer kaynaklarla karşılaştırılarak **değerlendirilir**. Son olarak toplanan bilgilerden **çıkarım** yapılır."
+     },
+     {
+      "baslik": "Tohum gen bankası",
+      "metin": "Tohum gen bankalarında yerel bitkilerin tohumları saklanarak biyoçeşitlilik korunur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k1-F1.jpg",
+       "alt": "Tohum gen bankası"
+      }
+     },
+     {
+      "baslik": "Göl Ekosistemi ve Habitat İlişkisi",
+      "metin": "Canlıların doğal yaşam adresine habitat, canlıların birbirleriyle ve su, hava, toprak gibi cansız çevreyle kurduğu etkileşim sistemine ekosistem denir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k1-K1.jpg",
+       "alt": "Göl Ekosistemi ve Habitat İlişkisi"
+      }
+     },
+     {
+      "baslik": "Türkiye Endemik Türleri",
+      "metin": "Dünyanın başka hiçbir yerinde doğal olarak yaşamayan, yalnızca belirli bir coğrafi bölgeye özgü canlılara endemik tür denir. Bu türlerin yaşam alanlarının korunması büyük önem taşır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k1-K2.jpg",
+       "alt": "Türkiye Endemik Türleri"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u7k2",
+    "baslik": "Biyoçeşitliliği Tehdit Eden Faktörler",
+    "kodlar": [
+     "FB.6.7.2"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Yaşam alanlarının tahribi",
+      "metin": "Canlıların yaşadığı yerler (**habitat**) ormanların kesilmesi, bataklıkların kurutulması, tarım ve yerleşim alanlarının genişlemesi, yol yapımı gibi nedenlerle küçülüyor ya da parçalanıyor. Barınak ve besin bulamayan canlıların sayısı azalır. Biyoçeşitliliğe en büyük tehditlerden biri budur.",
+      "gorsel": {
+       "dosya": "s6u7k2-tahrip.jpg",
+       "alt": "Ağaçları kesilmiş, kütükleri kalmış orman alanı."
+      }
+     },
+     {
+      "baslik": "Kirlilik",
+      "metin": "Hava, su ve toprak kirliliği canlıların yaşamını zorlaştırır. Tarım ilaçları, sanayi atıkları, petrol sızıntıları ve plastik atıklar canlıları doğrudan zehirleyebilir ya da besin zinciri yoluyla başka canlılara geçebilir.",
+      "gorsel": {
+       "dosya": "s6u7k2-kirlilik.jpg",
+       "alt": "Boru ile dereye akan kirli su."
+      }
+     },
+     {
+      "baslik": "Aşırı avlanma ve toplama",
+      "metin": "Üreme dönemine bakılmadan yapılan yoğun avcılık, balık avı ve bitki toplama bazı türlerin sayısını hızla azaltır. Kaçak avcılık ve yasa dışı canlı ticareti de nesli tehdit eder.",
+      "gorsel": {
+       "dosya": "s6u7k2-a10c.jpg",
+       "alt": "Ağla aşırı balık avlayan gemi"
+      }
+     },
+     {
+      "baslik": "Tarım ve otlatma uygulamaları",
+      "metin": "Mera alanlarının sürülmesi, **aşırı otlatma**, **anız yakılması**, aşırı gübre ve tarım ilacı kullanımı, yerel ürün çeşitlerinin yerini yüksek verimli yerel olmayan çeşitlerin alması ve sürdürülebilir olmayan tarım yöntemleri biyoçeşitliliği tehdit eder."
+     },
+     {
+      "baslik": "Şehirleşme, sanayi ve nüfus",
+      "metin": "**Şehirleşme**, **endüstrileşme**, ihtiyaç fazlası konut yapımı, turizmdeki hızlı gelişmeler, hızlı **nüfus artışı** ve fosil yakıtların (kömür, petrol vb.) kullanımı ekosistemleri olumsuz etkiler. Orman yangınları ve doğa kaynaklı afetler de birçok canlı türünü yok olma tehlikesiyle karşı karşıya bırakır."
+     },
+     {
+      "baslik": "Verilere dayalı tahmin",
+      "metin": "Bilim insanları, geçmiş yıllara ait verileri (tür sayıları, yuva sayıları, alan büyüklükleri) inceleyerek **gelecek için tahmin** yapar. Tahmin yaparken önce bir **önerme** oluşturulur; önerme, güvenilir basılı ve dijital kaynaklardan toplanan bilgilerle karşılaştırılıp güçlendirilir; sonra bu bilgilere dayanarak tahmin yapılır."
+     },
+     {
+      "baslik": "Örnekler ve koruma",
+      "metin": "- **Ülkemizde nesli tükenenler:** Asya fili, çita, kunduz, Asya kaplanı, Kafkas bizonu, yılanboyun kuşu.\n- **Dünyada nesli tükenenler:** dinozor, dodo kuşu, moa kuşu, mamut.\n- **Ülkemizde nesli tehlikede olan hayvanlar:** deniz kaplumbağaları, flamingo, Akdeniz foku, kelaynak, alageyik, sülün, mersin balığı, turna, boz ayı, dev kertenkele.\n- **Ülkemizde nesli tehlikede olan bitkiler:** kardelen, yabani karanfil, acı çiğdem, çöven, İstanbul nazendesi gibi.\nBir vatandaş olarak tehdit eden faktörlere karşı sorumluluk almak; doğaya zarar vermemek ve kaynakları dikkatli kullanmak gerekir.",
+      "gorsel": {
+       "dosya": "s6u7k2-koruma.jpg",
+       "alt": "Koruma altındaki doğal alan ve tabela."
+      }
+     },
+     {
+      "baslik": "İstilacı tür",
+      "metin": "Bir ortama sonradan gelen istilacı türler yerli canlıların besin ve yaşam alanını ele geçirerek biyoçeşitliliği azaltabilir.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k2-F1.jpg",
+       "alt": "İstilacı tür"
+      }
+     },
+     {
+      "baslik": "Biyoçeşitliliği Tehdit Eden Faktörler",
+      "metin": "Doğal yaşam alanlarının tahrip edilmesi, çevre kirliliği, bilinçsiz tarım ilaçları ve aşırı avlanma canlı türlerinin azalmasına yol açar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k2-K1.jpg",
+       "alt": "Biyoçeşitliliği Tehdit Eden Faktörler"
+      }
+     },
+     {
+      "baslik": "Doğal Alan Tahribatı Öncesi ve Sonrası",
+      "metin": "Ormanlık ve sulak alanların yerleşim veya tarım alanına dönüştürülmesi canlıların barınma ve beslenme ortamlarını yok ederek biyoçeşitliliği azaltır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k2-K2.jpg",
+       "alt": "Doğal Alan Tahribatı Öncesi ve Sonrası"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u7k3",
+    "baslik": "Isınma Amaçlı Yakıt Kullanımının Etkileri",
+    "kodlar": [
+     "FB.6.7.3"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Isınma yakıtları",
+      "metin": "Yakıldığında çevresine enerji veren maddelere **yakıt** denir. Yakıtlar üçe ayrılır:\n- **Katı yakıtlar:** kömür, odun.\n- **Sıvı yakıtlar:** benzin, mazot, gaz yağı, fuel-oil.\n- **Gaz yakıtlar:** doğal gaz, LPG (sıvılaştırılmış petrol gazı).\nEvlerde ısınma ve sıcak su için soba, kombi, kat kaloriferi ve şofben gibi araçlarda bu yakıtlar kullanılır.",
+      "gorsel": {
+       "dosya": "s6u7k3-a11a.jpg",
+       "alt": "Soba, kombi ve odun: ısınma yakıtları"
+      }
+     },
+     {
+      "baslik": "Yanma ve açığa çıkan maddeler",
+      "metin": "Yakıtlar yanınca ısı açığa çıkar, ancak havaya duman ve gazlar da karışır. Bu gazlardan biri olan **karbon monoksit**, **renksiz ve kokusuz** bir gazdır; bu yüzden fark edilmesi zordur. Bacası iyi çekmeyen sobalar, şofbenler ve bacasız gaz sobalarının bulunduğu kapalı ortamlarda zehirlenmelere yol açar.",
+      "gorsel": {
+       "dosya": "s6u7k3-duman.jpg",
+       "alt": "Kışın bacalardan çıkan koyu duman."
+      }
+     },
+     {
+      "baslik": "İnsan sağlığına etkileri",
+      "metin": "Hava kirliliği **astım, bronşit** gibi solunum sistemi hastalıklarına yol açar. **Karbon monoksit zehirlenmesinin** belirtileri baş ağrısı, baş dönmesi, yorgunluk, hâlsizlik, bulantı ve kusmadır; uyku sırasında fark edilemediği için hayati tehlike oluşturur. Böyle bir durumda ortam havalandırılır ve tıbbi yardım istenir.\n**Önlemler:** TSE belgeli cihazlar ve standartlara uygun yakıt kullanılmalı; kombi ve şofben bakımları düzenli yaptırılmalı; bacalar çatıdan yüksek ve şapkalı olmalı, düzenli temizlenmeli; uyumadan önce sobaya kömür eklenmemeli; soba lodoslu havalarda uyumadan önce söndürülmeli; şofben banyoda olmamalı; ortam sık sık havalandırılmalıdır.",
+      "gorsel": {
+       "dosya": "s6u7k3-a11b.jpg",
+       "alt": "Kirli havada maske takan insanlar"
+      }
+     },
+     {
+      "baslik": "Çevreye etkileri",
+      "metin": "Kış aylarında şehirlerde yoğun yakıt kullanımı **hava kirliliğine** (gri duman ve sis) ve küresel ısınmaya katkıda bulunur. Odun için ormanların kesilmesi, ormanları azaltır ve orada yaşayan canlıları (biyoçeşitliliği) tehdit eder.",
+      "gorsel": {
+       "dosya": "s6u7k3-a11c.jpg",
+       "alt": "Kirlilikten zarar görmüş orman ve dere"
+      }
+     },
+     {
+      "baslik": "Neler yapılabilir?",
+      "metin": "- **Rüzgâr ve güneş enerjisi** gibi temiz enerji kaynaklarına yönelmek.\n- Yeşil alanları artırmak.\n- Fabrika ve ev bacalarına, araba egzozlarına **filtre** taktırmak.\n- Bacaları standartlara uygun ve yalıtımlı yapmak, cihazların bakımını yaptırmak.\n- Bireysel ve aile yakıt tüketimini **ekonomik açıdan** da düşünüp gereksiz tüketimden kaçınmak.",
+      "gorsel": {
+       "dosya": "s6u7k3-yalitim.jpg",
+       "alt": "Duvarına yalıtım yapılan, çatısında güneş paneli olan ev."
+      }
+     },
+     {
+      "baslik": "Tartışma becerisi",
+      "metin": "Bir konuyu tartışırken fikirler **mantıksal olarak temellendirilir** ('Çünkü... bu yüzden...'). Başkasının savındaki **çelişkiler** bulunur ('Doğal olması kirlilik yapmayacağı anlamına gelmez'). Kanıtlarla desteklenen **geçerli fikirler kabul edilir**. Tartışmada amaç kazanmak değil, doğru ve güvenli çözümlere ulaşmaktır."
+     },
+     {
+      "baslik": "Isı yalıtımı",
+      "metin": "Isı yalıtımı yakıt tüketimini ve hava kirliliğini azaltır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k3-F1.jpg",
+       "alt": "Isı yalıtımı"
+      }
+     },
+     {
+      "baslik": "Yakıtların Sınıflandırılması ve Hava Kirliliği",
+      "metin": "Fosil yakıtların bilinçsiz ve filtresiz yakılması havaya zararlı gazların karışmasına ve solunum yolu hastalıklarının artmasına neden olur.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k3-K1.jpg",
+       "alt": "Yakıtların Sınıflandırılması ve Hava Kirliliği"
+      }
+     },
+     {
+      "baslik": "Soba Güvenliği ve Karbon Monoksit Riski",
+      "metin": "Bacası temizlenmeyen ve iyi havalandırılmayan sobalı ortamlarda renksiz ve kokusuz karbon monoksit gazı birikerek zehirlenmelere yol açar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k3-K2.jpg",
+       "alt": "Soba Güvenliği ve Karbon Monoksit Riski"
+      }
+     }
+    ]
+   },
+   {
+    "id": "s6u7k4",
+    "baslik": "Çevre Sorunlarına Çözüm Üretme",
+    "kodlar": [
+     "FB.6.7.4"
+    ],
+    "bolumler": [
+     {
+      "baslik": "Çevre sorunu nedir?",
+      "metin": "İnsan faaliyetleri ve doğal olaylar sonucu çevrenin bozulmasına **çevre sorunu** denir. Hava, su ve toprak kirliliği; plastik ve evsel atıklar; ormanların azalması ve gürültü bunlara örnektir. Çevre kirliliği insan sağlığını da etkiler: su kirliliği **kolera, tifo, sarılık** gibi hastalıklara, hava kirliliği **astım, bronşit** gibi solunum sistemi hastalıklarına yol açar.",
+      "gorsel": {
+       "dosya": "s6u7k4-a11d.jpg",
+       "alt": "Plastik çöplerle dolu sahil"
+      }
+     },
+     {
+      "baslik": "Sorunu yapılandırma ve özetleme",
+      "metin": "Bir sorunu çözmek için önce onu iyi tanımlamak gerekir. Toplanan bilgiler kısa ve net bir özet hâline getirilir. Bu aşamada gözlem, anket, ölçüm ve güvenilir kaynaklardan araştırma kullanılır."
+     },
+     {
+      "baslik": "Veriye dayalı tahmin",
+      "metin": "Toplanan veriler tablo ve grafiklere dökülür. Verilerdeki eğilime bakılarak 'önlem alınmazsa ne olur?' ya da 'çözüm uygulanırsa ne olur?' sorularına **tahmin** yapılır. Örneğin bir okulda haftalık atık sayısı artıyorsa, önlem alınmadığında artışın sürmesi beklenir."
+     },
+     {
+      "baslik": "Çözüm üretme ve değerlendirme",
+      "metin": "Birden çok çözüm önerisi üretilir. Öneriler arkadaşlarla tartışılarak değerlendirilir. En uygun çözüm seçilir, uygulanır ve sonuçlar tekrar ölçülür. Çözüm işe yaramıyorsa plan gözden geçirilir."
+     },
+     {
+      "baslik": "Herkes katkı sağlayabilir",
+      "metin": "Çevredeki **atık toplama kampanyalarına** katılmak ve **ağaç dikme** etkinliklerine destek vermek daha yaşanılabilir bir dünyaya katkı sağlar. Ailenin izniyle sosyal sorumluluk çalışmalarına katılabilir, okulda kampanyalar düzenleyebilirsin. 1972'de 5 Haziran'da Stockholm'de Birleşmiş Milletler Çevre Konferansı düzenlenmiştir; bu yüzden her yıl **5 Haziran Dünya Çevre Günü** olarak kutlanır."
+     },
+     {
+      "baslik": "Sosyal sorumluluk projesi",
+      "metin": "Çevre sorunlarına çözüm yalnızca devletin işi değildir; bireylerin, okulların ve gönüllü kuruluşların katkısı büyüktür. Küçük bir **sosyal sorumluluk projesi** şu adımlarla yürütülür: sorunu belirle, veri topla, çözüm üret, uygula, sonucu ölç ve paylaş.",
+      "gorsel": {
+       "dosya": "s6u7k4-fidan.jpg",
+       "alt": "Fidan diken öğrenciler."
+      }
+     },
+     {
+      "baslik": "Kirlilik Kaynakları ve Arıtma Çözümleri",
+      "metin": "Fabrika bacalarına filtre takılması, atık suların arıtılması ve temiz enerji kaynaklarının kullanılması hava ve su kirliliğini azaltır.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k4-K1.jpg",
+       "alt": "Kirlilik Kaynakları ve Arıtma Çözümleri"
+      }
+     },
+     {
+      "baslik": "Geri Dönüşüm ve Ağaçlandırma",
+      "metin": "Atıkların kaynağında ayrıştırılıp geri dönüştürülmesi ve ağaçlandırma çalışmaları doğal kaynakların ve biyoçeşitliliğin korunmasına katkı sağlar.",
+      "ek": true,
+      "gorsel": {
+       "dosya": "s6u7k4-K2.jpg",
+       "alt": "Geri Dönüşüm ve Ağaçlandırma"
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

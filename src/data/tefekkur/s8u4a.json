@@ -1,0 +1,198 @@
+{
+  "s8u4k1": {
+    "baslik": "Düzenli Raflar",
+    "hicDusundunMu": "Bilim insanları daha hiç görmedikleri maddeleri nasıl tarif etti? Elementler atom numarasına göre dizilince benzerler aynı sütunda buluşuyor. Katman sayısı periyodu, son katmandaki elektron grubu söylüyor.\n\nMendeleyev boş yer bırakıp bilinmeyen elementlerin özelliklerini tahmin etti, sonra bulundular!\n\nDüzen olmasaydı tahmin edilebilir miydi? Raflar kimin?",
+    "temsil": {
+      "baslik": "Boş Raftaki Kitap",
+      "hikaye": "Büyük bir kütüphanede kitaplar öyle düzenli dizilmişti ki her rafın bir boyu, her sütunun bir rengi vardı. Elif boş bir yerin önünde durdu: “Buraya mavi kapaklı, ince bir kitap gelmeli.”\n\nYusuf güldü: “Görmediğin kitabı nereden bileceksin? Falcı mısın?”\n\nBir hafta sonra görevli yeni gelen kitabı o boşluğa yerleştirdi: mavi ve ince.\n\nYusuf donakaldı. “Nasıl bildin?”\n\n“Sağına, soluna, üstüne baktım. Rafları dizen kuralını hiç bozmamış.”\n\nÖğretmen periyodik tabloyu duvara astı: “Mendeleyev de böyle boşluk bıraktı. Sonra o elementler bulundu, tarifine çok yakın çıktı. Dağınık bir yığında tahmin yapılmaz.” Yusuf tabloya yaklaştı; her kutuyu özenle yerine konmuş bir kitap gibi okudu.",
+      "ders": "Elementlerin düzeni, her şeyi ölçü ve sıra ile yaratan bir Zat’ı gösterir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Sayıyla sıra", "metin": "Atom numarası birer birer artar, özellikler düzenle tekrar eder. Sayılar boşuna değil." },
+      { "baslik": "Bak: Katmanlı yerleşim", "metin": "Elektronlar katmanlara belli sayıda dizilir: 2, 8, 8. Küçücük atomda oturma planı." },
+      { "baslik": "Bak: Uysal ve kararlı", "metin": "Soygazlar son katmanı dolu, sakin; diğerleri birleşmeye istekli. Her birine bir huy." },
+      { "baslik": "Bak: Metalin hizmeti", "metin": "Metaller tel ve levha olur, iletir; ametaller nefes ve canlı yapısında görev alır." },
+      { "baslik": "Bak: Keşfedilen, icat edilmeyen", "metin": "Bilim insanı tabloyu yazdı ama düzeni kurmadı; var olanı okudu." }
+    ],
+    "birlik": "Güneş’te, denizde, vücudunda aynı tablodaki elementler.\n\nTek malzeme deposu, tek Sahip.",
+    "delil": {
+      "giris": "Bir arşivdeki düzen arşivciyi gösterir. Elementlerin arşivi?",
+      "basamaklar": [
+        "Elementler sıraya girmeyi bilmez.",
+        "Fakat özellikleri düzenle tekrar eder.",
+        "Düzen sayesinde bilinmeyeni bile tahmin ettik.",
+        "Tahmine imkân veren düzen bir bilgi eseridir.",
+        "O, her şeyi sayıp yerli yerine koyan Allah’tır."
+      ]
+    },
+    "soru": "Kendi hayatındaki “raflar” düzenli mi? Nereden başlarsın?"
+  },
+  "s8u4k2": {
+    "baslik": "Görünüş mü, Kimlik mi?",
+    "hicDusundunMu": "Yediğin ekmek nasıl senin saçın, tırnağın oluyor? Buz eriyor ama hâlâ su. Kâğıt yanınca ise kül ve gaz oluyor, artık kâğıt değil.\n\nSütten yoğurt, elmadan çürük, demirden pas, yemekten sen: kimyasal değişimler.\n\nYediğin ekmek sende kasa, göze, saça dönüşüyor. Bu dönüşümü kim yönetiyor?",
+    "temsil": {
+      "baslik": "Hamurun Sırrı",
+      "hikaye": "Nine sabah erkenden un, su ve biraz maya karıştırdı, üstünü örttü. Yusuf bir saat sonra bezi kaldırdı.\n\n“Aynı hamur, sadece şişmiş,” dedi.\n\nHamur fırına girdi. Ev mis gibi koktu, kabuk altın rengini aldı. Elif sıcak ekmeği ikiye böldü: “Artık hamur değil. Geri de dönmez. Yeni bir şey oldu.”\n\nYusuf, “Nine, ne güzel yaptın!” dedi.\n\nNine başını salladı: “Ben yoğurdum, ateşi yaktım. Mayayı ben çalıştırmadım, buğdayın içine lezzeti ben koymadım.”\n\nYusuf sıcak dilimden bir lokma aldı. “Bu da birazdan yine değişecek,” dedi. “Gözümde görme, bacağımda güç olacak.” Bunu kendisinin yapamayacağını biliyordu. Bir an durdu, sonra içten bir “Elhamdülillah” dedi.",
+      "ders": "Maddeleri belli kurallarla yeni şeylere dönüştüren Allah, rızkı bedenimize de çevirir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Korunan kimlik", "metin": "Fiziksel değişimde madde aynı kalır: buz, su, buhar. Kimliği koruyan bir düzen." },
+      { "baslik": "Bak: Yeni bir şey", "metin": "Kimyasal değişimde yeni madde oluşur; acı tohumdan tatlı meyveye uzanan yollar açılır." },
+      { "baslik": "Bak: İpuçları", "metin": "Renk, gaz, ısı, koku işaret verir ama kesin değildir. Acele hüküm vermemeyi öğretir." },
+      { "baslik": "Bak: Mutfaktaki laboratuvar", "metin": "Pişirme besini yumuşatır, sindirimi kolaylaştırır. İhtiyaca uygun bir imkân." },
+      { "baslik": "Bak: Sessiz dönüşüm", "metin": "Fotosentezde havadan ve sudan besin yapılır. Mucize gibi işi her gün görüyoruz." }
+    ],
+    "birlik": "Mumda, midede, yaprakta aynı değişim kanunları.\n\nDönüştüren kanunların Sahibi birdir.",
+    "delil": {
+      "giris": "Un, su, maya kendiliğinden ekmek olur mu? Hepsini bir araya getiren vardır.",
+      "basamaklar": [
+        "Maddeler neye dönüşeceğini bilmez.",
+        "Fakat her dönüşüm belli kurallarla olur.",
+        "Canlıda dönüşüm ihtiyaca göre gerçekleşir.",
+        "İhtiyacı gören bir yöneten gerekir.",
+        "O, rızkı veren ve dönüştüren Allah’tır."
+      ]
+    },
+    "soru": "Senin güzel yönde dönüşmesini istediğin bir huyun var mı?"
+  },
+  "s8u4k3": {
+    "baslik": "Kaybolmayan Parçalar",
+    "hicDusundunMu": "Yaktığın kâğıt gerçekten yok mu oldu? Tepkimede atomlar yer değiştiriyor ama sayıları değişmiyor. Kapalı kapta kütle aynı kalıyor.\n\nYanan kâğıdın gazı havaya gidiyor, paslanan demir oksijen alıp ağırlaşıyor.\n\nHiçbir zerre kaybolmuyorsa, her zerrenin yeri biliniyor demektir. Bilen kim?",
+    "temsil": {
+      "baslik": "Sökülen ve Yeniden Örülen",
+      "hikaye": "Elif’in küçülen eski kazağını annesi söktü, aynı iplikle bir atkı ördü. Tartıya koydular: iplik ne artmış ne eksilmişti.\n\nYusuf, “İplik kaybolmaz tabii,” dedi. “Ama bak!” Bir büyüğünün gözetiminde küçük bir kâğıt parçasını yaktı. “İşte bu yok oldu.”\n\nElif büyüğün yardımıyla alevin üstüne soğuk bir cam tuttu. Camda buğu ve siyah is belirdi. “Yok olmadı,” dedi. “Kimi gaz olup havaya karıştı, kimi is, kimi kül oldu. Hepsini kapalı bir kapta tutsaydık tartı aynı gösterirdi.”\n\nÖğretmen, “Bir örücü düşünün,” dedi, “söktüğü her ilmeğin nereye gittiğini biliyor, tek lifini kaybetmiyor. Atomlar da böyle takip ediliyor.”\n\nYusuf havaya karışan ince dumana baktı: “O zerreler şimdi nerede olursa olsun, biri biliyor,” dedi.",
+      "ders": "Maddenin kaybolmadan dönüşmesi, hiçbir zerreyi unutmayan Allah’ın ilmini hatırlatır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Kopan ve kurulan bağlar", "metin": "Bağlar çözülür, yenileri kurulur. Aynı harflerle yeni kelimeler yazılır." },
+      { "baslik": "Bak: Sayılı atomlar", "metin": "Girenlerde ne kadar atom varsa ürünlerde o kadar. Hassas bir muhasebe." },
+      { "baslik": "Bak: Sodyum ve klordan tuz", "metin": "Tehlikeli iki elementten sofranın tadı çıkar. Rahmet ince yoldan gelir." },
+      { "baslik": "Bak: Yavaş ve hızlı yanma", "metin": "Odun hızla yanar, sende besin yavaşça. Vücudun yanmadan ısınır." },
+      { "baslik": "Bak: Hesap dersi", "metin": "Zerre kaybolmuyorsa yaptığımız iyilik de unutulmaz diye düşünebiliriz." }
+    ],
+    "birlik": "Hidrojen ve oksijen her yerde aynı oranda su olur.\n\nHer yerde aynı hüküm, tek Hâkim.",
+    "delil": {
+      "giris": "Bir depodaki her parçayı sayan bir görevli vardır. Evrendeki atomları kim sayıyor?",
+      "basamaklar": [
+        "Atomlar kendilerini saymaz.",
+        "Fakat tepkimede hiçbiri kaybolmaz.",
+        "Bu kusursuz bir korunum kanunudur.",
+        "Kanunu işleten her zerreyi bilmelidir.",
+        "O, hiçbir şeyi unutmayan Allah’tır."
+      ]
+    },
+    "soru": "Kimsenin görmediği küçük bir iyiliğin kaybolmadığını düşünmek sana ne hissettirir?"
+  },
+  "s8u4k4": {
+    "baslik": "Ekşi ile Acının Dengesi",
+    "hicDusundunMu": "Limon ağzını buruşturur, sabun elinden kayar. Neden? Limon ekşi, sabun kaygan. Kırmızı lahana suyu asitte ve bazda renk değiştiriyor.\n\nMidende güçlü bir asit var, ama mide kendini koruyor. Asit ile baz birbirinin etkisini azaltıyor.\n\nZıtlar dengede tutulunca fayda çıkıyor. Dengeyi kim kurdu?",
+    "temsil": {
+      "baslik": "Aşçının İki Kavanozu",
+      "hikaye": "Lokantanın aşçısı mutfağında her şişeye etiket yapıştırırdı. Sirke ile limonun yeri ayrı, temizlik tozlarının dolabı ayrıydı.\n\nÇırağı Yusuf mor lahana haşladı, suyuna birkaç damla limon damlattı; su kırmızıya döndü. Karbonat atınca yeşil-mavi oldu. “Sihir bu!” diye bağırdı.\n\nHevesle temizlik dolabını açtı: “Şu ikisini de karıştırayım, bakalım ne renk olacak.”\n\nElif hızla kolunu tuttu: “Asla! Zehirli gaz çıkar, hastanelik oluruz.”\n\nAşçı dolabı kilitledi: “Her maddeye bir huy verilmiş evlat. Ölçüsünü bilen yemek de yapar temizlik de; bilmeyen zarar görür. Midende bile güçlü bir asit var; ama onu koruyan bir örtüyle birlikte konmuş.”\n\nYusuf karnına elini koydu, etiketleri tek tek okudu.",
+      "ders": "Zıt özellikli maddeler ölçüyle faydalıdır. Onları ölçüyle yaratan Allah’tır."
+    },
+    "sanat": [
+      { "baslik": "Bak: Renkle haber veren", "metin": "Gül yaprağı, lahana suyu ortamı renkle gösterir. Tabiatta bile ölçü aleti var." },
+      { "baslik": "Bak: Mide ve koruyucusu", "metin": "Asit sindirime yarar, sümüksü örtü midenin kendisini korur. Hikmetli bir çift tedbir." },
+      { "baslik": "Bak: Temizlik imkânı", "metin": "Sabun yağı sudan ayırmaya yardım eder. Temizlik için imkân verilmiş." },
+      { "baslik": "Bak: Güvenlik ölçüsü", "metin": "Kimyasalı tatmayız, koklamayız, karıştırmayız. Canı korumak emanettir." },
+      { "baslik": "Bak: Asit yağmuru", "metin": "Ölçüyü biz bozunca yağmur zarar verir hâle gelebiliyor. Nimeti kirletmemek görevimiz." }
+    ],
+    "birlik": "Limonda, midede, toprakta aynı asit-baz kuralı.\n\nKural birse koyan da birdir.",
+    "delil": {
+      "giris": "Eczacı ilacın dengesini ayarlar. Kanının dengesini kim ayarlıyor?",
+      "basamaklar": [
+        "Asit ve baz niyet taşımaz.",
+        "Fakat vücudun içinde denge dar bir aralıkta tutulur.",
+        "Bu aralık bozulursa hayat zorlaşır.",
+        "Hayatı koruyan ince bir ayar vardır.",
+        "O, her şeyi ölçüyle yaratan Allah’tır."
+      ]
+    },
+    "soru": "Öfken çok “asitleştiğinde” seni ne yumuşatıyor?"
+  },
+  "s8u4k5": {
+    "baslik": "Denizin Sabrı",
+    "hicDusundunMu": "Gündüz ayağını yakan kum gece neden buz gibi? Yazın sahilde kum ayağını yakıyor, deniz serin. Gece kum soğuyor, deniz ılık.\n\nSuyun öz ısısı yüksek: geç ısınıp geç soğuyor. Isı hep sıcaktan soğuğa akıyor.\n\nSuyu böyle sabırlı yapmasaydı yeryüzü ne olurdu?",
+    "temsil": {
+      "baslik": "Sabırlı Komşu",
+      "hikaye": "Deniz kıyısındaki köyde iki komşu anlatılırdı. Kum Bey çabuk kızar, çabuk soğurdu. Su Teyze ağır ağır ısınır, ısındığını uzun uzun herkesle paylaşırdı.\n\nYazın Yusuf kumda zıplayarak denize koştu. “Güneş ikisine de aynı vuruyor,” dedi. “Biri yakıyor, biri serinletiyor.”\n\nSonra ailece çöle yakın bir yere gittiler. Gündüz kavruldular, gece Yusuf iki battaniyeye sarınıp titredi. “Gündüz pişiyordum, şimdi donuyorum!”\n\nElif, “Burada Su Teyze yok,” dedi. “Sıcağı saklayacak büyük bir deniz olmayınca hava çabuk değişiyor.”\n\nDede yıldızlara baktı: “Yeryüzünün çoğunu suyla kaplayan, gece üşümeyelim diye koca bir soba, gündüz yanmayalım diye koca bir serinlik koymuş.” Yusuf denizin sesini özlediğini fark etti.",
+      "ders": "Suyun yüksek öz ısısı iklimi yumuşatır; bu rahmet Rabbimizdendir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Ayrı kavramlar", "metin": "Isı enerji, sıcaklık ise hareketin göstergesi. Doğru ayırmak doğru düşünmektir." },
+      { "baslik": "Bak: Vücudundaki su", "metin": "Bedeninde çok su var; sıcaklığın hemen değişmez. İçine bir sabır deposu konmuş." },
+      { "baslik": "Bak: Isının yönü", "metin": "Isı hep sıcaktan soğuğa gider. Şaşmayan bir yön, ölçülü bir denge sağlar." },
+      { "baslik": "Bak: Radyatörde su", "metin": "İnsan suyun huyunu evini ısıtmada kullanır. Huy verilmiş, akıl keşfetmiş." },
+      { "baslik": "Bak: Kıyının ılıman havası", "metin": "Deniz kıyısında kışlar yumuşak, yazlar serince. Deniz büyük bir iklim ayarlayıcı." }
+    ],
+    "birlik": "Okyanus, bulut ve hücrendeki su aynı öz ısıya sahip.\n\nHer yerde aynı huyu veren birdir.",
+    "delil": {
+      "giris": "Evde termostat koyan vardır. Dünyanın termostatı?",
+      "basamaklar": [
+        "Su iklimi ayarlamayı düşünemez.",
+        "Fakat özelliği sıcaklığı yumuşatır.",
+        "Bu, sayısız canlının yaşamasına yarar.",
+        "Geniş faydayı gözeten bir ilim gerekir.",
+        "O, merhametli Rabbimiz Allah’tır."
+      ]
+    },
+    "soru": "Sabırlı olmak senin çevrendeki “iklimi” nasıl değiştirir?"
+  },
+  "s8u4k6": {
+    "baslik": "Gizli Isı, Serin Rahmet",
+    "hicDusundunMu": "Terlemek sıkıcı mı? O seni koruyan gizli bir yelpaze! Terliyorsun; ter buharlaşırken senden ısı alıp seni serinletiyor.\n\nBuz erirken sıcaklığı 0 °C’de bekliyor; alınan ısı bağları çözüyor. Buhar yoğuşurken ısı veriyor.\n\nSeni sıcakta koruyan bu gizli alışverişi kim kurdu?",
+    "temsil": {
+      "baslik": "Görünmeyen Yelpaze",
+      "hikaye": "Sıcak bir öğle vakti Yusuf top oynarken kıpkırmızı kesildi, alnından ter akmaya başladı. “Öf, keşke hiç terlemesem!” dedi.\n\nTam o sırada hafif bir rüzgâr esti; ıslak teni birden serinledi.\n\nElif gölgeden seslendi: “Ter buharlaşırken senin ısını alıp götürüyor. Hiç terlemeseydin vücudun fırın gibi ısınırdı.”\n\nDede toprak testiden su doldurdu. Su buz gibiydi. “Bunu dolaba koymadın ki!” dedi Yusuf.\n\n“Testi de terliyor,” dedi dede. “Dışına sızan su buharlaşırken içini serinletiyor. İnsan bunu bulup testi yapmış. Ama senin derine sayısız ter bezini yerleştiren, hem de tam sıcakta çalıştıran kim?”\n\nYusuf alnını sildi, soğuk suyunu yudumlarken bu kez terinden şikâyet etmedi.",
+      "ders": "Hâl değişimindeki ısı alışverişi, bedenimizi ve dünyayı koruyan bir nimettir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Sabit sıcaklık", "metin": "Saf madde hâl değiştirirken sıcaklığı sabit kalır. Geçişte bile ölçü var." },
+      { "baslik": "Bak: Yavaş eriyen kar", "metin": "Kar birden erimez; dağlardaki su baharda yavaş yavaş iner. Sel yerine rızık." },
+      { "baslik": "Bak: Bardağın terlemesi", "metin": "Havadaki su buharı soğuk yüzeyde görünür olur; çiy de böyle yaprağa iner." },
+      { "baslik": "Bak: Her sıcaklıkta buharlaşma", "metin": "Çamaşır soğukta bile kurur; denizden göğe su hep yükselir." },
+      { "baslik": "Bak: Suyla donu önlemek", "metin": "Donan su ısı verir; çiftçi bunu bitkiyi korumak için kullanır." }
+    ],
+    "birlik": "Ter damlasından okyanus buharına aynı kural.\n\nDamlayı ve denizi yöneten birdir.",
+    "delil": {
+      "giris": "Klimanın mühendisi var. Derinin klimasını kim kurdu?",
+      "basamaklar": [
+        "Ter damlası serinletmeyi amaçlayamaz.",
+        "Fakat tam ihtiyaç anında çıkar ve buharlaşır.",
+        "Ter bezi ve suyun huyu birbirine uygundur.",
+        "Uygunluk ikisini de bilen birindendir.",
+        "O, koruyan Allah’tır."
+      ]
+    },
+    "soru": "Sıcakta serinlerken ya da soğukta ısınırken hatırlamak istediğin nimet ne?"
+  },
+  "s8u4k7": {
+    "baslik": "Ham Maddeden Hizmete",
+    "hicDusundunMu": "Diş fırçan bir zamanlar yerin derinliklerindeki petrol olabilir! Petrolden plastik, mineralden gübre, bitkiden ilaç. Toprak altı ve üstü, işlenmeyi bekleyen ham maddeyle dolu.\n\nİnsan bunları tanıyor, dönüştürüyor, ülkesine değer katıyor. Ama atığı da temiz tutmak gerekiyor.\n\nBu hazineleri kim depoladı, aklı kim verdi?",
+    "temsil": {
+      "baslik": "Hazineli Arazi",
+      "hikaye": "Bir baba iki çocuğuna bir arazi bıraktı. Altında madenler, üstünde türlü bitkiler vardı. “Bunlar ham,” dedi. “Aklınızla işleyin, ama komşunun suyunu kirletmeyin.”\n\nBüyük oğlu hemen kazdı, ürününü çabucak sattı, atığını da dereye döktü. Bir sabah derede ölü balıklar yüzüyordu; aşağı köyün çocukları hastalandı.\n\nKızı ise önce okudu, sordu, öğrendi: Ne nasıl işlenir, atık nasıl arıtılır? Atölyesinin bacasına filtre, çıkışına arıtma koydu. Kazancı geç geldi ama bereketli oldu.\n\nElif hikâyeyi dinleyince, “Hazine aynı, ahlak farklı,” dedi.\n\nYusuf sıra kalemine, ayakkabısına, ilaç kutusuna baktı: Hepsi topraktan gelmişti. “Araziyi veren,” diye düşündü, “nasıl kullandığımızı da sorar.”",
+      "ders": "Ham maddeler de akıl da Allah’ın ikramıdır; üretirken çevreyi ve hakkı gözetmek gerekir."
+    },
+    "sanat": [
+      { "baslik": "Bak: Depolanmış malzeme", "metin": "Yerin altında türlü mineraller ihtiyaç gelene dek bekler. Hazinenin sahibi cömerttir." },
+      { "baslik": "Bak: Dönüştürme yeteneği", "metin": "Sabun, cam, ilaç… İnsan maddeyi tanıyıp işleyebilen tek canlı gibi öne çıkar." },
+      { "baslik": "Bak: Mesleklerin ortaklığı", "metin": "Kimyager, mühendis, teknisyen birlikte çalışır. İş bölümü toplumun rahmetidir." },
+      { "baslik": "Bak: Yeşil kimya", "metin": "Daha az atık, geri dönüşen ürün hedeflenir. Temizlik seven bir üretim." },
+      { "baslik": "Bak: Çalışmanın değeri", "metin": "Ham maddeyi alıp değerli ürüne çevirmek emek ve akıl ister; helal emek kıymetlidir." }
+    ],
+    "birlik": "Ham madde, enerji ve akıl birbirine uygun.\n\nÜçünü hazırlayan birdir.",
+    "delil": {
+      "giris": "Dolu bir atölyeyi kim hazırlamışsa, ustanın geleceğini bilmiştir. Yeryüzü atölyesi?",
+      "basamaklar": [
+        "Petrol ve mineraller kime yarayacağını bilmez.",
+        "Fakat insanın ihtiyacına dönüştürülebilir özelliktedir.",
+        "Dönüştürecek akıl da insana verilmiştir.",
+        "Malzemeyi ve aklı birlikte hazırlayan vardır.",
+        "O, Allah’tır."
+      ]
+    },
+    "soru": "Kullandığın bir ürünün yolculuğunu düşünüp israfı nasıl azaltırsın?"
+  }
+}
